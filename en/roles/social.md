@@ -35,6 +35,8 @@ Turn your saved Instagram posts into a content idea bank, plan a content calenda
   Blogger, newsletter writer: One article needed to go out on Threads, Facebook and Instagram, each with a different tone and link placement.
 - [Handbook author: staggering promotion across profile, Page and groups](../cases/handbook-promo-schedule.md)  
   Digital handbook author, Facebook Page and group admin: Eight researcher handbooks needed promoting on a personal profile, a Page and groups, with copy rewritten for each channel and posts spread out over time.
+- [Trainer, author and researcher: an inspiration dashboard](../cases/inspiration-dashboard.md)  
+  Trainer, author, academic researcher: Ideas for business, writing and research were scattered across two Gmail inboxes, Threads, Facebook and Instagram. Checking each one every day took time, and good material was easy to miss.
 - [Solo business: testing demand and price before a launch](../cases/offer-validation.md)  
   One-person business owner: Planned to launch a new product in December but wasn't sure there was demand or how to price it.
 - 🧪 [Small shop owner: daily orders and replies to-do list](../scenarios/shop-orders-todo.md)  
@@ -58,6 +60,8 @@ Get a daily briefing on the topics you choose, check grant announcements, and pu
   Trainer, author: After an online talk on Teams, they needed a transcript, a summary and content they could post afterward.
 - ⭐ [Academic AI trainer: finding people on Threads asking about their thesis](../cases/threads-thesis-patrol.md)  
   Academic AI trainer, graduate student community manager: Wanted to find people asking about writing a thesis, finding literature or planning research methods, without commenting under ads.
+- [Trainer, author and researcher: an inspiration dashboard](../cases/inspiration-dashboard.md)  
+  Trainer, author, academic researcher: Ideas for business, writing and research were scattered across two Gmail inboxes, Threads, Facebook and Instagram. Checking each one every day took time, and good material was easy to miss.
 - [Solo business: testing demand and price before a launch](../cases/offer-validation.md)  
   One-person business owner: Planned to launch a new product in December but wasn't sure there was demand or how to price it.
 - 🧪 [Applicant: checking grant announcements every week](../scenarios/grant-notice-patrol.md)  

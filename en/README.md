@@ -12,7 +12,7 @@ Meta's personal AI agent Muse opened to users in Taiwan on December 10, 2026. Th
 
 Most linked resources are in Traditional Chinese.
 
-10 stations · 7 real cases · 10 Use Scenarios · 49 resources · 25 prompts you can copy · 38 authors and organizations
+10 stations · 8 real cases · 10 Use Scenarios · 50 resources · 25 prompts you can copy · 39 authors and organizations
 
 > This map is not an official Meta resource and has no affiliation with Meta. Muse and Meta are trademarks of Meta Platforms, Inc. See [muse.ai](https://muse.ai/) for current features and plans.
 
@@ -34,12 +34,12 @@ Why the map is laid out this way, and how to contribute: [On the first day Muse 
 | [01 Install, sign in, connect](stations/01-setup.md) | Set up in five minutes, give it a name, connect Gmail or your calendar, and understand how free credits and paid plans work. | 0 | 0 | 9 |
 | [02 Permissions and safety](stations/02-safety.md) | Turn off AI training, grant read-only access, and make sure it always asks before sensitive actions. Draw clear lines before you let it act on the web for you. | 1 | 1 | 11 |
 | [03 Writing good requests](stations/03-prompting.md) | State the goal, not the steps. A good request has four parts: what you want done, your constraints, the format you want back, and when it should check with you. | 0 | 0 | 3 |
-| [04 Email and calendar](stations/04-inbox.md) | Sort your morning inbox, draft replies to the emails that need one, and spot next week's meeting clashes and what to prepare, all in one go. | 1 | 2 | 10 |
+| [04 Email and calendar](stations/04-inbox.md) | Sort your morning inbox, draft replies to the emails that need one, and spot next week's meeting clashes and what to prepare, all in one go. | 2 | 2 | 10 |
 | [05 Shopping and bookings](stations/05-shopping.md) | Compare prices across momo, PChome and Shopee, track price drops, and find and book restaurants. It always checks with you before placing an order or paying. | 0 | 1 | 9 |
 | [06 Travel and business trips](stations/06-travel.md) | Keep flights, hotels and daily plans in one Space that updates itself. It can also catch places where your bookings and your itinerary don't match. | 0 | 1 | 7 |
-| [07 Social media and small shops](stations/07-social.md) | Turn your saved Instagram posts into a content idea bank, plan a content calendar, keep an eye on competitors, and sort out Shopify orders. Think carefully before handing it anything that speaks for your brand. | 5 | 2 | 12 |
-| [08 Following news and learning](stations/08-research.md) | Get a daily briefing on the topics you choose, check grant announcements, and pull scattered notes into one summary, without relying on a feed algorithm. | 4 | 3 | 7 |
-| [09 Web pages, tools and advanced use](stations/09-build.md) | Have it build event pages, small games and effects tools, design sub-agent setups, or set up a dedicated inbox for Muse. Come here once you're comfortable with the first eight stations. | 0 | 1 | 11 |
+| [07 Social media and small shops](stations/07-social.md) | Turn your saved Instagram posts into a content idea bank, plan a content calendar, keep an eye on competitors, and sort out Shopify orders. Think carefully before handing it anything that speaks for your brand. | 6 | 2 | 12 |
+| [08 Following news and learning](stations/08-research.md) | Get a daily briefing on the topics you choose, check grant announcements, and pull scattered notes into one summary, without relying on a feed algorithm. | 5 | 3 | 7 |
+| [09 Web pages, tools and advanced use](stations/09-build.md) | Have it build event pages, small games and effects tools, design sub-agent setups, or set up a dedicated inbox for Muse. Come here once you're comfortable with the first eight stations. | 0 | 1 | 12 |
 
 Also see the [real cases](CASES.md) (tested by real users, each with the persona, problem, request, result and limits), the [Use Scenarios](SCENARIOS.md) (🧪 ready-to-try requests nobody has tested yet; send us your results), the [prompt library](PROMPTS.md) and the [full resource list](RESOURCES.md).
 

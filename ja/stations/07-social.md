@@ -21,7 +21,7 @@ Instagram の保存投稿をネタ帳に、投稿カレンダー、同業のチ�
 >
 > [入門ガイド](https://www.vista.tw/ja/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=ja#%E3%82%BD%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%AB-%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC)より
 
-## 実践事例（5）
+## 実践事例（6）
 
 どの事例にも、立場、課題、任せ方、結果、限界を明記しています。
 
@@ -33,6 +33,8 @@ Instagram の保存投稿をネタ帳に、投稿カレンダー、同業のチ�
   ブロガー、ニュースレター執筆者：一本の記事を Threads、Facebook、Instagram に投稿したいものの、プラットフォームごとに口調もリンクの位置も違いました。
 - [ハンドブック著者：同じ商品群を、タイムライン、ページ、グループで時間をずらして宣伝](../cases/handbook-promo-schedule.md)  
   デジタルハンドブックの著者、Facebook ページとグループの管理者：研究者向けハンドブック八冊を、個人のタイムライン、Facebook ページ、グループで宣伝したいものの、文面はチャネルごとに書き分け、時間もずらす必要がありました。
+- [講師・作家・研究者：ひらめきダッシュボード](../cases/inspiration-dashboard.md)  
+  講師、作家、学術研究者：事業、執筆、学術研究のひらめきが二つの Gmail、Threads、Facebook、Instagram に散らばり、毎日一つずつ確認するのは時間がかかり、残すべき内容も見落としやすかった。
 - [ひとり会社：新商品を出す前に需要と価格を検証](../cases/offer-validation.md)  
   ひとり会社の経営者：12 月に新商品を出したかったものの、需要があるのか、価格をどう決めるべきか確信が持てませんでした。
 

@@ -914,5 +914,23 @@
     ],
     "takeaway": "輪流用過多家 AI 的人，整理出 Muse 比較好用的五個地方",
     "featured": false
+  },
+  {
+    "id": "chengbar-autocad-area-label",
+    "kind": "case",
+    "title": "Muse 上線第一天，我用它開發了一支 AutoCAD 面積標註程式",
+    "url": "https://www.facebook.com/chengshunyi/posts/29953207920940910",
+    "author": "Shun Yi Cheng（ChengBar）",
+    "source": "Facebook",
+    "date": "2026-12-10",
+    "stations": [
+      "build"
+    ],
+    "roles": [
+      "builder",
+      "office"
+    ],
+    "takeaway": "把自己舊的 AutoLISP 範例交給 Muse 整理出設計規則，再用對話改了 14 個版本，做出支援 AutoCAD／LT 2024 以上的面積標註程式，可換算平方公尺、坪與才，連對話方塊和教學影片也一起完成",
+    "featured": false
   }
 ]

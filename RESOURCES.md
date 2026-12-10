@@ -1,5 +1,5 @@
 <!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
-# 全部資源（49）
+# 全部資源（50）
 
 依類型排列，⭐ 是維護者精選。每一則都連回原作者，想撤下或修改請[來信](https://www.vista.tw/contact)。
 
@@ -33,7 +33,7 @@
   Lawton · unwire.hk（香港） · 2026-10-02：香港版示範：用 WhatsApp 遙控 Muse 操作電腦、每天整理成 PDF、草擬貼文（臺灣尚未開放 WhatsApp 對話）  
   站別：[09 做網頁、小工具與進階玩法](stations/09-build.md)、[07 社群經營與小店](stations/07-social.md)
 
-## 使用者案例（12）
+## 使用者案例（13）
 
 - ⭐ [林日璇的 Muse 資安設定：信箱交給唯讀子代理，回信要先經過她](https://muse.atmarketing.tw/case/11)  
   林日璇 · 台灣 Muse 應用案例網 · 2026-12-10：信箱交給只能讀取的子代理，主代理要她同意才能草擬和回覆  
@@ -65,6 +65,9 @@
 - [Clement Tang 的 Muse 應用 101：12 個上手重點](https://muse.atmarketing.tw/case/4)  
   Clement Tang · 台灣 Muse 應用案例網 · 2026-12-10：十二個上手重點，從「掃描我的信箱，列出你可以替我做的 5 件事」開始  
   站別：[03 下指令的訣竅](stations/03-prompting.md)、[01 下載、登入與連接服務](stations/01-setup.md)
+- [Muse 上線第一天，我用它開發了一支 AutoCAD 面積標註程式](https://www.facebook.com/chengshunyi/posts/29953207920940910)  
+  Shun Yi Cheng（ChengBar） · Facebook · 2026-12-10：把自己舊的 AutoLISP 範例交給 Muse 整理出設計規則，再用對話改了 14 個版本，做出支援 AutoCAD／LT 2024 以上的面積標註程式，可換算平方公尺、坪與才，連對話方塊和教學影片也一起完成  
+  站別：[09 做網頁、小工具與進階玩法](stations/09-build.md)
 - [Muse 跟 Grok Bot 比強在哪？Miula Hung 討論串的留言重點](https://muse.atmarketing.tw/case/8)  
   Miula Hung · 台灣 Muse 應用案例網 · 2026-12-10：三十則留言整理出 Muse 跟其他 AI 代理的差異  
   站別：[00 認識 Muse](stations/00-meet.md)

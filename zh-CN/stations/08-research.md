@@ -17,7 +17,7 @@
 >
 > 出自[上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn#%E4%B8%8A%E7%8F%AD%E6%97%8F%E7%AF%87)
 
-## 实战案例（4）
+## 实战案例（5）
 
 每则都写清楚身分、问题、交办方式、结果与限制。
 
@@ -25,6 +25,8 @@
   讲师、作家：Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发文的内容素材。
 - ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
   学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
+- [讲师、作家与研究者：灵感仪表板](../cases/inspiration-dashboard.md)  
+  讲师、作家、学术研究者：事业、写作与学术研究的灵感散落在两个 Gmail 信箱、Threads、Facebook 与 Instagram，每天逐一翻找既耗时，也容易错过值得保留的内容。
 - [一人公司：推新产品前，先验证需求与价格](../cases/offer-validation.md)  
   一人公司经营者：12 月想推出新产品，但不确定有没有需求、价格该怎么订。
 - [博士生：盘点自己的资料，找出可行的论文题目](../cases/phd-topic-scan.md)  

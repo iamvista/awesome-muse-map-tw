@@ -17,7 +17,7 @@ Get a daily briefing on the topics you choose, check grant announcements, and pu
 >
 > From the [getting-started guide](https://www.vista.tw/en/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=en#office-workers)
 
-## Real cases (4)
+## Real cases (5)
 
 Each one spells out the persona, the problem, how the task was given, the result and the limits.
 
@@ -25,6 +25,8 @@ Each one spells out the persona, the problem, how the task was given, the result
   Trainer, author: After an online talk on Teams, they needed a transcript, a summary and content they could post afterward.
 - ⭐ [Academic AI trainer: finding people on Threads asking about their thesis](../cases/threads-thesis-patrol.md)  
   Academic AI trainer, graduate student community manager: Wanted to find people asking about writing a thesis, finding literature or planning research methods, without commenting under ads.
+- [Trainer, author and researcher: an inspiration dashboard](../cases/inspiration-dashboard.md)  
+  Trainer, author, academic researcher: Ideas for business, writing and research were scattered across two Gmail inboxes, Threads, Facebook and Instagram. Checking each one every day took time, and good material was easy to miss.
 - [Solo business: testing demand and price before a launch](../cases/offer-validation.md)  
   One-person business owner: Planned to launch a new product in December but wasn't sure there was demand or how to price it.
 - [PhD student: finding a workable thesis topic in their own files](../cases/phd-topic-scan.md)  

@@ -20,7 +20,7 @@ Use Scenarios are requests you could try, but nobody has tested them yet. If you
 - 🧪 [Advanced user: build a small tool prototype to try out](../scenarios/tool-prototype.md)  
   Event organizer, teacher, creator, freelancer: You want a sign-up page, calculator, flashcards or a small game, but don't want to learn a whole development workflow first.
 
-## Resources for this station (11)
+## Resources for this station (12)
 
 ### Guides and roundups
 
@@ -37,6 +37,8 @@ Use Scenarios are requests you could try, but nobody has tested them yet. If you
   何佳勳 · 台灣 Muse 應用案例網 · 2026-12-10: Shared an effect video seen on social media with Muse and asked it to break it down and rebuild it as a playable web page
 - [鄭正一用 Muse 做車險桌遊線上版：實體版賣完，改成網頁闖關遊戲](https://muse.atmarketing.tw/case/7)  
   鄭正一 · 台灣 Muse 應用案例網 · 2026-12-10: The physical board game sold out, so he had Muse turn it into a web-based level game
+- [Muse 上線第一天，我用它開發了一支 AutoCAD 面積標註程式](https://www.facebook.com/chengshunyi/posts/29953207920940910)  
+  Shun Yi Cheng（ChengBar） · Facebook · 2026-12-10: Handed Muse a set of old AutoLISP samples to pull out the design rules, then iterated through 14 versions in conversation to build an area-labeling routine for AutoCAD / LT 2024 and later that converts to square meters, ping and cai, with the dialog box and a tutorial video done along the way
 
 ### Hands-on reviews
 

@@ -17,12 +17,14 @@ Sort your morning inbox, draft replies to the emails that need one, and spot nex
 >
 > From the [getting-started guide](https://www.vista.tw/en/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=en#office-workers)
 
-## Real cases (1)
+## Real cases (2)
 
 Each one spells out the persona, the problem, how the task was given, the result and the limits.
 
 - ⭐ [Trainer and consultant: adding inbox commitments to the calendar every night](../cases/inbox-to-calendar.md)  
   Trainer, consultant: Invitations, tickets and commitments were scattered across the inbox and often never made it onto the calendar.
+- [Trainer, author and researcher: an inspiration dashboard](../cases/inspiration-dashboard.md)  
+  Trainer, author, academic researcher: Ideas for business, writing and research were scattered across two Gmail inboxes, Threads, Facebook and Instagram. Checking each one every day took time, and good material was easy to miss.
 
 ## Use Scenarios: looking for testers (2)
 

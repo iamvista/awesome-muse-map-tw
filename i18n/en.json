@@ -256,6 +256,9 @@
     },
     "case-15": {
       "takeaway": "Someone who has rotated through many AI tools lists five things Muse does better"
+    },
+    "chengbar-autocad-area-label": {
+      "takeaway": "Handed Muse a set of old AutoLISP samples to pull out the design rules, then iterated through 14 versions in conversation to build an area-labeling routine for AutoCAD / LT 2024 and later that converts to square meters, ping and cai, with the dialog box and a tutorial video done along the way"
     }
   },
   "cases": {
@@ -314,6 +317,14 @@
       "how": "Asked Muse to rewrite it for each channel: lead with the point on Threads, and on Facebook make it a complete read without clicking, with the link near the end. Posted after approval, then read each post back to confirm it was live.",
       "result": "All three versions were published and checked afterward.",
       "limits": "Automatic cross-platform syncing can create duplicate posts, so check after publishing."
+    },
+    "inspiration-dashboard": {
+      "title": "Trainer, author and researcher: an inspiration dashboard",
+      "persona": "Trainer, author, academic researcher",
+      "problem": "Ideas for business, writing and research were scattered across two Gmail inboxes, Threads, Facebook and Instagram. Checking each one every day took time, and good material was easy to miss.",
+      "how": "Asked Muse to scan both Gmail inboxes, Threads, Facebook and Instagram every morning and sort new ideas into business, writing and research. After I confirm which ones to keep, they are synced to Memos with tags.",
+      "result": "A daily inspiration dashboard that gathers new ideas from every source in one place. The items kept are synced to Memos and tagged, so they are easy to find and develop later.",
+      "limits": "Inboxes and social feeds are busy, so the filtered results still need a human check. Review privacy and copyright before syncing to Memos, and the tags may need adjusting."
     }
   },
   "scenarios": {

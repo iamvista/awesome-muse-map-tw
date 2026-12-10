@@ -21,7 +21,7 @@ Turn your saved Instagram posts into a content idea bank, plan a content calenda
 >
 > From the [getting-started guide](https://www.vista.tw/en/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=en#social-operators)
 
-## Real cases (5)
+## Real cases (6)
 
 Each one spells out the persona, the problem, how the task was given, the result and the limits.
 
@@ -33,6 +33,8 @@ Each one spells out the persona, the problem, how the task was given, the result
   Blogger, newsletter writer: One article needed to go out on Threads, Facebook and Instagram, each with a different tone and link placement.
 - [Handbook author: staggering promotion across profile, Page and groups](../cases/handbook-promo-schedule.md)  
   Digital handbook author, Facebook Page and group admin: Eight researcher handbooks needed promoting on a personal profile, a Page and groups, with copy rewritten for each channel and posts spread out over time.
+- [Trainer, author and researcher: an inspiration dashboard](../cases/inspiration-dashboard.md)  
+  Trainer, author, academic researcher: Ideas for business, writing and research were scattered across two Gmail inboxes, Threads, Facebook and Instagram. Checking each one every day took time, and good material was easy to miss.
 - [Solo business: testing demand and price before a launch](../cases/offer-validation.md)  
   One-person business owner: Planned to launch a new product in December but wasn't sure there was demand or how to price it.
 

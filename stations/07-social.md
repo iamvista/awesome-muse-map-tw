@@ -21,7 +21,7 @@ IG 收藏變選題庫、內容行事曆、同業追蹤、Shopify 訂單整理。
 >
 > 出自[上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh#%E7%A4%BE%E7%BE%A4%E7%B6%93%E7%87%9F%E8%80%85%E7%AF%87)
 
-## 實戰案例（5）
+## 實戰案例（6）
 
 每則都寫清楚身分、問題、交辦方式、結果與限制。
 
@@ -33,6 +33,8 @@ IG 收藏變選題庫、內容行事曆、同業追蹤、Shopify 訂單整理。
   部落格作者、電子報作者：一篇文章要發到 Threads、Facebook、Instagram，各平臺的語氣和連結位置都不一樣。
 - [手冊作者：同一批商品，在塗鴉牆、專頁、社團錯開推廣](../cases/handbook-promo-schedule.md)  
   數位手冊作者、Facebook 專頁與社團管理者：八本研究者手冊要在個人塗鴉牆、粉絲專頁、社團推廣，文案要依渠道改寫，時間也要錯開。
+- [講師、作家與研究者：靈感儀表板](../cases/inspiration-dashboard.md)  
+  講師、作家、學術研究者：事業、寫作與學術研究的靈感散落在兩個 Gmail 信箱、Threads、Facebook 與 Instagram，每天逐一翻找既耗時，也容易錯過值得保留的內容。
 - [一人公司：推新產品前，先驗證需求與價格](../cases/offer-validation.md)  
   一人公司經營者：12 月想推出新產品，但不確定有沒有需求、價格該怎麼訂。
 

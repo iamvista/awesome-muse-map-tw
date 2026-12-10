@@ -35,6 +35,8 @@ IG 收藏變選題庫、內容行事曆、同業追蹤、Shopify 訂單整理。
   部落格作者、電子報作者：一篇文章要發到 Threads、Facebook、Instagram，各平臺的語氣和連結位置都不一樣。
 - [手冊作者：同一批商品，在塗鴉牆、專頁、社團錯開推廣](../cases/handbook-promo-schedule.md)  
   數位手冊作者、Facebook 專頁與社團管理者：八本研究者手冊要在個人塗鴉牆、粉絲專頁、社團推廣，文案要依渠道改寫，時間也要錯開。
+- [講師、作家與研究者：靈感儀表板](../cases/inspiration-dashboard.md)  
+  講師、作家、學術研究者：事業、寫作與學術研究的靈感散落在兩個 Gmail 信箱、Threads、Facebook 與 Instagram，每天逐一翻找既耗時，也容易錯過值得保留的內容。
 - [一人公司：推新產品前，先驗證需求與價格](../cases/offer-validation.md)  
   一人公司經營者：12 月想推出新產品，但不確定有沒有需求、價格該怎麼訂。
 - 🧪 [小店老闆：每天的訂單與待回覆清單](../scenarios/shop-orders-todo.md)  
@@ -58,6 +60,8 @@ IG 收藏變選題庫、內容行事曆、同業追蹤、Shopify 訂單整理。
   講師、作家：Teams 線上演講結束後，需要逐字稿、摘要，還有後續可以發文的內容素材。
 - ⭐ [學術 AI 講師：在 Threads 找正在問論文問題的人](../cases/threads-thesis-patrol.md)  
   學術 AI 講師、研究生社群經營者：想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。
+- [講師、作家與研究者：靈感儀表板](../cases/inspiration-dashboard.md)  
+  講師、作家、學術研究者：事業、寫作與學術研究的靈感散落在兩個 Gmail 信箱、Threads、Facebook 與 Instagram，每天逐一翻找既耗時，也容易錯過值得保留的內容。
 - [一人公司：推新產品前，先驗證需求與價格](../cases/offer-validation.md)  
   一人公司經營者：12 月想推出新產品，但不確定有沒有需求、價格該怎麼訂。
 - 🧪 [申請者：每週巡補助公告](../scenarios/grant-notice-patrol.md)  

@@ -17,12 +17,14 @@
 >
 > [入門ガイド](https://www.vista.tw/ja/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=ja#%E4%BC%9A%E7%A4%BE%E5%93%A1)より
 
-## 実践事例（1）
+## 実践事例（2）
 
 どの事例にも、立場、課題、任せ方、結果、限界を明記しています。
 
 - ⭐ [講師とコンサルタント：毎晩、受信箱の約束をカレンダーに登録](../cases/inbox-to-calendar.md)  
   講師、コンサルタント：招待メール、チケット、約束がメールに散らばっていて、カレンダーへの登録をよく忘れていました。
+- [講師・作家・研究者：ひらめきダッシュボード](../cases/inspiration-dashboard.md)  
+  講師、作家、学術研究者：事業、執筆、学術研究のひらめきが二つの Gmail、Threads、Facebook、Instagram に散らばり、毎日一つずつ確認するのは時間がかかり、残すべき内容も見落としやすかった。
 
 ## 利用シーン：試してくれる方を募集中（2）
 

@@ -24,6 +24,8 @@ Sort your morning inbox, draft replies to the emails that need one, and spot nex
 
 - ⭐ [Trainer and consultant: adding inbox commitments to the calendar every night](../cases/inbox-to-calendar.md)  
   Trainer, consultant: Invitations, tickets and commitments were scattered across the inbox and often never made it onto the calendar.
+- [Trainer, author and researcher: an inspiration dashboard](../cases/inspiration-dashboard.md)  
+  Trainer, author, academic researcher: Ideas for business, writing and research were scattered across two Gmail inboxes, Threads, Facebook and Instagram. Checking each one every day took time, and good material was easy to miss.
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=en)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10: Everything in one article: what Muse is, installing and connecting, the four parts of a good request, eleven copy-and-paste scenarios, permission settings and a first-week trial checklist
 - ⭐ [Muse 台灣開放！免費交辦 AI 代理，老師 3 個情境與 5 項安全設定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
@@ -37,6 +39,8 @@ Get a daily briefing on the topics you choose, check grant announcements, and pu
   Trainer, author: After an online talk on Teams, they needed a transcript, a summary and content they could post afterward.
 - ⭐ [Academic AI trainer: finding people on Threads asking about their thesis](../cases/threads-thesis-patrol.md)  
   Academic AI trainer, graduate student community manager: Wanted to find people asking about writing a thesis, finding literature or planning research methods, without commenting under ads.
+- [Trainer, author and researcher: an inspiration dashboard](../cases/inspiration-dashboard.md)  
+  Trainer, author, academic researcher: Ideas for business, writing and research were scattered across two Gmail inboxes, Threads, Facebook and Instagram. Checking each one every day took time, and good material was easy to miss.
 - [PhD student: finding a workable thesis topic in their own files](../cases/phd-topic-scan.md)  
   PhD student: Wanted a thesis topic that tied in with a partner institution, had academic value and was actually doable.
 - 🧪 [Teacher: lesson prep and grading rubrics](../scenarios/lesson-plan-rubric.md)  
