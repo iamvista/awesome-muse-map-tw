@@ -13,6 +13,13 @@
 >
 > 出自[上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh#%E4%B8%8A%E7%8F%AD%E6%97%8F%E7%AF%87)
 
+## 使用場景：徵求實測（1）
+
+使用場景是「可以這樣試」的交辦方式，還沒有人實測。你試過了，歡迎投稿實測結果，收到後會改成正式案例。
+
+- 🧪 [旅客：出發前檢查行程衝突](../scenarios/trip-conflict-check.md)  
+  自由行旅客、出差工作者：機票、住宿、餐廳與景點資訊分散，常常到出發前才發現時間或地點對不上。
+
 ## 這一站的資源（7）
 
 ### 教學與整理

@@ -35,6 +35,8 @@ Muse 是什么、跟 Meta AI 差在哪、台湾版还不能做什么。先知道
 
 先关掉 AI 训练、只给读取权限、敏感动作一定先问你。让它代你上网动手之前，先把界线画清楚。
 
+- 🧪 [一般使用者：看诊前整理健康纪录](../scenarios/health-log-summary.md)  
+  重视睡眠、运动或饮食纪录的人：纪录散在手表、手机与笔记里，看诊或回顾时很难快速说明变化。
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 - ⭐ [Muse 怎么关掉 AI 训练：3 步骤截图教学](https://muse.atmarketing.tw/guide/ai-training)  
@@ -59,6 +61,8 @@ Muse 是什么、跟 Meta AI 差在哪、台湾版还不能做什么。先知道
 
 跨 momo、PChome、虾皮比价、追踪降价，找餐厅订位。下单付款前，它都会先回来问你。
 
+- 🧪 [消费者：比总价，不只比售价](../scenarios/price-compare-total.md)  
+  一般消费者、采购人员：同一个型号在不同平台的价格、规格与保固都不一样，只看售价容易买错。
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 - [Meta Muse 台湾开放了！免 VPN 注册教学、邀请码与 4 个实测用法](https://gretatsai.com/meta-muse/)  

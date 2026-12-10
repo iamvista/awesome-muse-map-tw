@@ -23,6 +23,10 @@
 >
 > 地圖整理的範例句
 
+> 請整理我提供的睡眠、運動與飲食紀錄，列出期間、缺漏與明顯變化，並幫我寫一份要問醫師的問題清單。不要做診斷，也不要建議停藥或改藥。
+>
+> 🧪 出自使用場景[一般使用者：看診前整理健康紀錄](scenarios/health-log-summary.md)（徵求實測）
+
 ## [03 下指令的訣竅](stations/03-prompting.md)
 
 > 我預計在 2027 年 1 月 15 日要去大阪出差三天，幫我找 15 日早上出發、17 日晚上回來的班次，經濟艙、預算一萬五以內，優先長榮。列出三個選項比較價格和時間，訂票前先問我。
@@ -39,6 +43,14 @@
 >
 > 出自[上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh#%E4%B8%8A%E7%8F%AD%E6%97%8F%E7%AF%87)
 
+> 請依會議筆記整理決議、負責人、期限與待確認事項，再寫一封追蹤信草稿。筆記裡沒寫明的負責人或日期，不要自行補上。
+>
+> 🧪 出自使用場景[上班族：會後整理決議與追蹤信](scenarios/meeting-follow-up.md)（徵求實測）
+
+> 請整理本週的學校通知與家人行程，標出時間衝突、需要報名或繳費的期限，以及出門前要準備的物品。不要自行報名或付款。
+>
+> 🧪 出自使用場景[家長：協調一週家庭行程](scenarios/family-weekly-schedule.md)（徵求實測）
+
 ## [05 購物比價與訂位](stations/05-shopping.md)
 
 > 部門要買 5 臺 27 吋 4K 螢幕，預算每臺八千以內，幫我在 momo、PChome、蝦皮比價，列出規格、價格、出貨時間的比較表。
@@ -49,11 +61,19 @@
 >
 > 出自[上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh#%E4%B8%8A%E7%8F%AD%E6%97%8F%E7%AF%87)
 
+> 請比較這三個平臺的同型號商品，列出含運費總價、規格差異、保固與退貨條件，並附來源連結。下單前先回來問我。
+>
+> 🧪 出自使用場景[消費者：比總價，不只比售價](scenarios/price-compare-total.md)（徵求實測）
+
 ## [06 旅行與出差](stations/06-travel.md)
 
 > 幫我規劃 2 月 3 日到 5 日的新加坡出差：去程早上、回程晚上的長榮班機，住宿要在濱海灣附近、一晚預算五千以內、評價 8 分以上。做成一個出差空間，把航班、飯店和每天行程放在一起。
 >
 > 出自[上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh#%E4%B8%8A%E7%8F%AD%E6%97%8F%E7%AF%87)
+
+> 請把我的機票、住宿與已訂活動整理成每日行程，標出時間重疊、交通太趕、訂單姓名或日期不一致的地方。不要自行改訂或取消。
+>
+> 🧪 出自使用場景[旅客：出發前檢查行程衝突](scenarios/trip-conflict-check.md)（徵求實測）
 
 ## [07 社群經營與小店](stations/07-social.md)
 
@@ -69,6 +89,14 @@
 >
 > 出自[上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh#%E7%A4%BE%E7%BE%A4%E7%B6%93%E7%87%9F%E8%80%85%E7%AF%87)
 
+> 請整理今天的新訂單與客人訊息，分成待出貨、缺貨、需回覆、需我決定四類。不要自行回覆客人，也不要處理付款或退款。
+>
+> 🧪 出自使用場景[小店老闆：每天的訂單與待回覆清單](scenarios/shop-orders-todo.md)（徵求實測）
+
+> 請整理本週客人的問題，歸納成常見問題，並依我提供的範本各寫一則回覆草稿。涉及退款、補償或交期承諾時，只標成需我決定，不要自行送出。
+>
+> 🧪 出自使用場景[客服人員：整理常見問題與回覆草稿](scenarios/customer-faq-drafts.md)（徵求實測）
+
 ## [08 追蹤資訊與學習](stations/08-research.md)
 
 > 每天幫我整理半導體與 AI 產業的重要新聞，只要有實質內容的，不要轉載和評論文，每則三行摘要。
@@ -79,10 +107,26 @@
 >
 > 出自[上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh#%E4%B8%8A%E7%8F%AD%E6%97%8F%E7%AF%87)
 
+> 請依這份課綱與教材，幫我做一個單元的教學大綱、兩種課堂活動、作業說明與評量規準。先列出你依據的教材段落，不要自行補不存在的內容；不確定處標成待確認。
+>
+> 🧪 出自使用場景[老師：備課與評量規準](scenarios/lesson-plan-rubric.md)（徵求實測）
+
+> 請每週巡我指定領域的補助公告，只列我可能符合資格的，寫明截止日、金額、必備文件與官方連結；資格不確定時標明原因，不要替我判斷一定符合。
+>
+> 🧪 出自使用場景[申請者：每週巡補助公告](scenarios/grant-notice-patrol.md)（徵求實測）
+
+> 請整理我提供的睡眠、運動與飲食紀錄，列出期間、缺漏與明顯變化，並幫我寫一份要問醫師的問題清單。不要做診斷，也不要建議停藥或改藥。
+>
+> 🧪 出自使用場景[一般使用者：看診前整理健康紀錄](scenarios/health-log-summary.md)（徵求實測）
+
 ## [09 做網頁、小工具與進階玩法](stations/09-build.md)
 
 > 把這份活動資訊做成一頁報名說明網頁，手機上要好讀，先給我預覽連結，我確認之前不要公開分享。
 >
 > 地圖整理的範例句
+
+> 請先做一個可以操作的原型，寫明輸入、輸出與資料會存在哪裡。不要蒐集不必要的個資；發布前先讓我檢查內容、連結與隱私設定。
+>
+> 🧪 出自使用場景[進階玩家：先做一個可以試用的小工具原型](scenarios/tool-prototype.md)（徵求實測）
 
 [回地圖首頁](README.md)

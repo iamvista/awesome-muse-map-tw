@@ -39,6 +39,10 @@
   講師、作家：Teams 線上演講結束後，需要逐字稿、摘要，還有後續可以發文的內容素材。
 - [博士生：盤點自己的資料，找出可行的論文題目](../cases/phd-topic-scan.md)  
   博士生：想找一個能跟合作機構接軌、有學術價值又做得出來的論文題目。
+- 🧪 [老師：備課與評量規準](../scenarios/lesson-plan-rubric.md)  
+  國中、高中或大學老師：課綱、教材與學生程度散在不同檔案，備課時要反覆整理單元目標、活動與作業。
+- 🧪 [申請者：每週巡補助公告](../scenarios/grant-notice-patrol.md)  
+  藝文工作者、教師、創業者、非營利組織工作者：補助公告分散，資格與截止日難追蹤，看到時常常已經來不及準備文件。
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：從 Muse 是什麼、下載連接、下指令四要素、十一個照抄情境、權限開法，到第一週試用表，一篇走完
 - ⭐ [Muse 台灣開放！免費交辦 AI 代理，老師 3 個情境與 5 項安全設定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
@@ -57,6 +61,8 @@
 
 請它做活動網頁、小遊戲、特效工具，或設計子代理分工、幫 Muse 開專屬信箱。熟悉前八站之後再來玩。
 
+- 🧪 [進階玩家：先做一個可以試用的小工具原型](../scenarios/tool-prototype.md)  
+  活動主辦者、老師、創作者、自由工作者：想做報名頁、計算機、學習卡或小遊戲，但不想先學完整套開發流程。
 - ⭐ [台灣 Muse 應用案例網](https://muse.atmarketing.tw/)  
   圭話行銷（何佳勳） · muse.atmarketing.tw · 2026-12-10：臺灣使用者的真實案例牆，每則附上對 Muse 說的原句，也開放免費投稿
 - [鄭正一用 Muse 做車險桌遊線上版：實體版賣完，改成網頁闖關遊戲](https://muse.atmarketing.tw/case/7)  

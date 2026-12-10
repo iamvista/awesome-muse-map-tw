@@ -39,6 +39,10 @@
   讲师、作家：Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发文的内容素材。
 - [博士生：盘点自己的资料，找出可行的论文题目](../cases/phd-topic-scan.md)  
   博士生：想找一个能跟合作机构接轨、有学术价值又做得出来的论文题目。
+- 🧪 [老师：备课与评量规准](../scenarios/lesson-plan-rubric.md)  
+  国中、高中或大学老师：课纲、教材与学生程度散在不同档案，备课时要反复整理单元目标、活动与作业。
+- 🧪 [申请者：每周巡补助公告](../scenarios/grant-notice-patrol.md)  
+  艺文工作者、教师、创业者、非营利组织工作者：补助公告分散，资格与截止日难追踪，看到时常常已经来不及准备文件。
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 - ⭐ [Muse 台湾开放！免费交办 AI 代理，老师 3 个情境与 5 项安全设定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
@@ -57,6 +61,8 @@
 
 请它做活动网页、小游戏、特效工具，或设计子代理分工、帮 Muse 开专属信箱。熟悉前八站之后再来玩。
 
+- 🧪 [进阶玩家：先做一个可以试用的小工具原型](../scenarios/tool-prototype.md)  
+  活动主办者、老师、创作者、自由工作者：想做报名页、计算机、学习卡或小游戏，但不想先学完整套开发流程。
 - ⭐ [台湾 Muse 应用案例网](https://muse.atmarketing.tw/)  
   圭话行销（何佳勋） · muse.atmarketing.tw · 2026-12-10：台湾使用者的真实案例墙，每则附上对 Muse 说的原句，也开放免费投稿
 - [郑正一用 Muse 做车险桌游线上版：实体版卖完，改成网页闯关游戏](https://muse.atmarketing.tw/case/7)  

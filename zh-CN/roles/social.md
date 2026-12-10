@@ -37,6 +37,10 @@ IG 收藏变选题库、内容行事历、同业追踪、Shopify 订单整理。
   部落格作者、电子报作者：一篇文章要发到 Threads、Facebook、Instagram，各平台的语气和连结位置都不一样。
 - [手册作者：同一批商品，在涂鸦墙、专页、社团错开推广](../cases/handbook-promo-schedule.md)  
   数位手册作者、Facebook 专页与社团管理者：八本研究者手册要在个人涂鸦墙、粉丝专页、社团推广，文案要依渠道改写，时间也要错开。
+- 🧪 [小店老板：每天的订单与待回复清单](../scenarios/shop-orders-todo.md)  
+  网路小店、团购或手作卖家：订单来自表单、讯息与电商平台，容易漏掉待出货、缺货与客人的问题。
+- 🧪 [客服人员：整理常见问题与回复草稿](../scenarios/customer-faq-drafts.md)  
+  小店老板、社群小编、客服人员：每天重复回答相似的问题，但每一则回复都牵涉品牌语气与承诺。
 - ⭐ [台湾 Muse 应用案例网](https://muse.atmarketing.tw/)  
   圭话行销（何佳勋） · muse.atmarketing.tw · 2026-12-10：台湾使用者的真实案例墙，每则附上对 Muse 说的原句，也开放免费投稿
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
@@ -56,6 +60,8 @@ IG 收藏变选题库、内容行事历、同业追踪、Shopify 订单整理。
   讲师、作家：Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发文的内容素材。
 - [一人公司：推新产品前，先验证需求与价格](../cases/offer-validation.md)  
   一人公司经营者：12 月想推出新产品，但不确定有没有需求、价格该怎么订。
+- 🧪 [申请者：每周巡补助公告](../scenarios/grant-notice-patrol.md)  
+  艺文工作者、教师、创业者、非营利组织工作者：补助公告分散，资格与截止日难追踪，看到时常常已经来不及准备文件。
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 

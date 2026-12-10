@@ -17,6 +17,13 @@
 >
 > 出自[上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn#%E4%B8%8A%E7%8F%AD%E6%97%8F%E7%AF%87)
 
+## 使用场景：征求实测（1）
+
+使用场景是「可以这样试」的交办方式，还没有人实测。你试过了，欢迎投稿实测结果，收到后会改成正式案例。
+
+- 🧪 [消费者：比总价，不只比售价](../scenarios/price-compare-total.md)  
+  一般消费者、采购人员：同一个型号在不同平台的价格、规格与保固都不一样，只看售价容易买错。
+
 ## 这一站的资源（9）
 
 ### 教学与整理

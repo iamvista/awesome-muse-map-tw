@@ -33,6 +33,8 @@
 
 - ⭐ [讲师与顾问：每晚把信箱里的约定加进行事历](../cases/inbox-to-calendar.md)  
   讲师、顾问：邀请信、票券与约定散在信箱里，常常漏加到行事历。
+- 🧪 [上班族：会后整理决议与追踪信](../scenarios/meeting-follow-up.md)  
+  专案经理、行政人员、顾问：会议谈了很多，决议、负责人与期限却没有整理，后续容易没人跟进。
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 - ⭐ [林日璇的 Muse 资安设定：信箱交给唯读子代理，回信要先经过她](https://muse.atmarketing.tw/case/11)  
@@ -46,6 +48,8 @@
 
 机票、住宿、每日行程放进同一个「空间」，资讯会自动更新，也能帮你抓出订单与行程对不上的地方。
 
+- 🧪 [旅客：出发前检查行程冲突](../scenarios/trip-conflict-check.md)  
+  自由行旅客、出差工作者：机票、住宿、餐厅与景点资讯分散，常常到出发前才发现时间或地点对不上。
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 - [实测Meta Muse！比ChatGPT Dot还好用？下载门槛低、功能完整度高](https://www.nownews.com/news/6899672)  

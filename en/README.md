@@ -29,7 +29,7 @@ Read the maintainer's hands-on guide first: [Meta Muse is now open in Taiwan: a 
 | [08 Following news and learning](../stations/08-research.md) | Daily topic briefings and collecting scattered notes into one place |
 | [09 Web pages, tools and advanced use](../stations/09-build.md) | Event pages, small games, sub-agent setups and a dedicated inbox for Muse |
 
-Also see the [prompt library](../PROMPTS.md) and the [full resource list](../RESOURCES.md).
+Also see the [real cases](../CASES.md) (tested by real users, each with the persona, problem, request, result and limits), the [Use Scenarios](../SCENARIOS.md) (🧪 ready-to-try requests nobody has tested yet; send us your results), the [prompt library](../PROMPTS.md) and the [full resource list](../RESOURCES.md).
 
 ## Thanks
 

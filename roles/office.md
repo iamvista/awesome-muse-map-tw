@@ -33,6 +33,8 @@
 
 - ⭐ [講師與顧問：每晚把信箱裡的約定加進行事曆](../cases/inbox-to-calendar.md)  
   講師、顧問：邀請信、票券與約定散在信箱裡，常常漏加到行事曆。
+- 🧪 [上班族：會後整理決議與追蹤信](../scenarios/meeting-follow-up.md)  
+  專案經理、行政人員、顧問：會議談了很多，決議、負責人與期限卻沒有整理，後續容易沒人跟進。
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：從 Muse 是什麼、下載連接、下指令四要素、十一個照抄情境、權限開法，到第一週試用表，一篇走完
 - ⭐ [林日璇的 Muse 資安設定：信箱交給唯讀子代理，回信要先經過她](https://muse.atmarketing.tw/case/11)  
@@ -46,6 +48,8 @@
 
 機票、住宿、每日行程放進同一個「空間」，資訊會自動更新，也能幫你抓出訂單與行程對不上的地方。
 
+- 🧪 [旅客：出發前檢查行程衝突](../scenarios/trip-conflict-check.md)  
+  自由行旅客、出差工作者：機票、住宿、餐廳與景點資訊分散，常常到出發前才發現時間或地點對不上。
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：從 Muse 是什麼、下載連接、下指令四要素、十一個照抄情境、權限開法，到第一週試用表，一篇走完
 - [實測Meta Muse！比ChatGPT Dot還好用？下載門檻低、功能完整度高](https://www.nownews.com/news/6899672)  

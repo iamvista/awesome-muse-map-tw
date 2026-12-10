@@ -17,6 +17,13 @@
 >
 > 出自[上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh#%E4%B8%8A%E7%8F%AD%E6%97%8F%E7%AF%87)
 
+## 使用場景：徵求實測（1）
+
+使用場景是「可以這樣試」的交辦方式，還沒有人實測。你試過了，歡迎投稿實測結果，收到後會改成正式案例。
+
+- 🧪 [消費者：比總價，不只比售價](../scenarios/price-compare-total.md)  
+  一般消費者、採購人員：同一個型號在不同平臺的價格、規格與保固都不一樣，只看售價容易買錯。
+
 ## 這一站的資源（9）
 
 ### 教學與整理
