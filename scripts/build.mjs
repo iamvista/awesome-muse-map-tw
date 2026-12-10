@@ -164,6 +164,11 @@ const cn = OpenCC.Converter({ from: "tw", to: "cn" });
 for (const [f, md] of Object.entries(out)) {
   const name = f.replace("__src__/", "");
   let s = cn(md).replace(/utm_campaign=zh(?=[)&#\s])/g, "utm_campaign=zh-cn");
+  // zh-CN 在子目錄：連到 en/ja/LICENSE 與語言切換列要往上一層
+  s = s
+    .replace("[简体中文](zh-CN/README.md)", "[繁體中文](../README.md)")
+    .replace(/\]\((en|ja)\/README\.md\)/g, "](../$1/README.md)")
+    .replace(/\]\(LICENSE\)/g, "](../LICENSE)");
   // 站內連結相對路徑不變，連到 repo 根目錄的手寫頁也一併有 zh-CN 版
   out[`zh-CN/${name}`] = s;
 }

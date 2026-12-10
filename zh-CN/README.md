@@ -5,7 +5,7 @@ Meta 的个人 AI 代理 Muse 在 2026 年 12 月 10 日开放台湾使用。装
 
 10 站路线 · 49 则资源 · 15 句可以照抄的说法 · 38 位作者与单位
 
-[English](en/README.md) ｜ [日本语](ja/README.md) ｜ [简体中文](zh-CN/README.md)
+[English](../en/README.md) ｜ [日本语](../ja/README.md) ｜ [繁體中文](../README.md)
 
 > 本地图不是 Meta 官方资源，跟 Meta 没有合作关系。Muse、Meta 是 Meta Platforms, Inc. 的商标，实际功能与方案以 [muse.ai](https://muse.ai/) 官方说明为准。
 
@@ -77,7 +77,7 @@ Meta 的个人 AI 代理 Muse 在 2026 年 12 月 10 日开放台湾使用。装
 
 ## 授权
 
-文字内容以 [CC BY 4.0](LICENSE) 释出。各资源的著作权属于原作者。
+文字内容以 [CC BY 4.0](../LICENSE) 释出。各资源的著作权属于原作者。
 
 ## 维护者
 
