@@ -18,6 +18,8 @@ Wrote a Muse tutorial, filmed a test, or built something with Muse? **Paste one 
 
 Read the maintainer's hands-on guide first: [Meta Muse is now open in Taiwan: a getting-started guide for office workers and social media managers]({{GUIDE}}).
 
+Why the map is laid out this way, and how to contribute: [On the first day Muse opened in Taiwan, I made a learning resource map]({{INTRO}}).
+
 ## The ten stations
 
 {{STATIONS}}

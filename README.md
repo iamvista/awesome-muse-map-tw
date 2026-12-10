@@ -33,6 +33,8 @@ Meta 的個人 AI 代理 Muse 在 2026 年 12 月 10 日開放臺灣使用。裝
 
 從 Muse 是什麼、下載與連接服務、下指令的四個訣竅、十一個可以照抄的工作情境、權限怎麼開才安全，到臺灣版的限制，一篇走完。不知道第一週要試什麼，照[第一週試用表](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh#%E4%B8%83%E7%AC%AC%E4%B8%80%E9%80%B1%E5%8F%AF%E4%BB%A5%E9%80%99%E6%A8%A3%E8%A9%A6)一天試一件就好。
 
+想知道這張地圖為什麼這樣排、怎麼投稿，可以讀介紹文〈[Muse 開放臺灣的第一天，我做了一張學習資源地圖，也想請你一起來畫](https://www.vista.tw/blog/taiwan-muse-learning-map?utm_source=github&utm_medium=muse-map&utm_campaign=zh)〉。
+
 ## Muse 特別擅長的事
 
 跟一般聊天機器人比，Muse 的強項在「替你動手」，而且動手前會先問你。下面四類最值得先試，每一類都附上實際用過的案例：

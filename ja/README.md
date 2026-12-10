@@ -24,6 +24,8 @@ Muse の使い方を書いた、動画で試した、Muse で何かを作った�
 
 管理者による入門ガイド：[Meta Muse が台湾で利用開始：会社員と SNS 運用者のための入門ガイド](https://www.vista.tw/ja/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=ja)
 
+このマップの構成と投稿方法の紹介記事：[Muse が台湾で使えるようになった初日に、学習リソースマップを作りました](https://www.vista.tw/ja/blog/taiwan-muse-learning-map?utm_source=github&utm_medium=muse-map&utm_campaign=ja)
+
 ## 十のステップ
 
 | ステップ | 内容 | 事例 | シーン | リソース |
