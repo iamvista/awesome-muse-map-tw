@@ -9,6 +9,8 @@
 
 先关掉 AI 训练、只给读取权限、敏感动作一定先问你。让它代你上网动手之前，先把界线画清楚。
 
+- ⭐ [讲师与顾问：每晚把信箱里的约定加进行事历](../cases/inbox-to-calendar.md)  
+  讲师、顾问：邀请信、票券与约定散在信箱里，常常漏加到行事历。
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 - ⭐ [Muse 台湾开放！免费交办 AI 代理，老师 3 个情境与 5 项安全设定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
@@ -20,6 +22,8 @@
 
 每天早上的信件分类、需要回的先写草稿、下周会议撞期与该准备的东西，一次整理好。
 
+- ⭐ [讲师与顾问：每晚把信箱里的约定加进行事历](../cases/inbox-to-calendar.md)  
+  讲师、顾问：邀请信、票券与约定散在信箱里，常常漏加到行事历。
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 - ⭐ [Muse 台湾开放！免费交办 AI 代理，老师 3 个情境与 5 项安全设定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
@@ -29,6 +33,12 @@
 
 每天整理你指定主题的新闻、巡补助公告、把散落各处的心得汇整成一份，不受动态消息演算法左右。
 
+- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
+  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
+- ⭐ [讲师：把演讲录音变成逐字稿与内容素材](../cases/talk-recording-to-transcript.md)  
+  讲师、作家：Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发文的内容素材。
+- [博士生：盘点自己的资料，找出可行的论文题目](../cases/phd-topic-scan.md)  
+  博士生：想找一个能跟合作机构接轨、有学术价值又做得出来的论文题目。
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 - ⭐ [Muse 台湾开放！免费交办 AI 代理，老师 3 个情境与 5 项安全设定一次看懂](https://flipedu.parenting.com.tw/article/011267)  

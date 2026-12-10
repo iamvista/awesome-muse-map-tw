@@ -16,6 +16,7 @@ const read = (p) => JSON.parse(readFileSync(join(root, p), "utf8"));
 const stations = read("data/stations.json");
 const roles = read("data/roles.json");
 const resources = read("data/resources.json");
+const cases = existsSync(join(root, "data/cases.json")) ? read("data/cases.json") : [];
 
 const REPO = "https://github.com/iamvista/awesome-muse-map-tw";
 const FORM = "https://tally.so/r/LDb8lj";
@@ -50,6 +51,15 @@ for (const x of resources) {
   for (const r of x.roles ?? []) if (!rIds.has(r)) errors.push(`${x.id}：期望身分存在，實際 ${r}`);
   if (x.date && !/^\d{4}-\d{2}(-\d{2})?$/.test(x.date)) errors.push(`${x.id}：期望日期 YYYY-MM-DD，實際 ${x.date}`);
 }
+const cSeen = new Set();
+for (const c of cases) {
+  for (const k of ["id", "title", "persona", "problem", "how", "result", "limits", "stations", "roles", "author", "date"])
+    if (c[k] === undefined || c[k] === "") errors.push(`案例 ${c.id ?? "?"}：期望有 ${k}，實際缺少`);
+  if (cSeen.has(c.id) || seen.has(c.id)) errors.push(`案例 ${c.id}：期望 id 唯一，實際重複`);
+  cSeen.add(c.id);
+  for (const s of c.stations ?? []) if (!sIds.has(s)) errors.push(`案例 ${c.id}：期望站別存在，實際 ${s}`);
+  for (const r of c.roles ?? []) if (!rIds.has(r)) errors.push(`案例 ${c.id}：期望身分存在，實際 ${r}`);
+}
 for (const r of roles) for (const s of r.stations) if (!sIds.has(s)) errors.push(`身分 ${r.id}：期望站別存在，實際 ${s}`);
 if (errors.length) {
   console.error(errors.join("\n"));
@@ -76,6 +86,9 @@ const item = (x, up = "") =>
   `- ${x.featured ? "⭐ " : ""}[${esc(x.title)}](${track(x.url)})  \n  ${meta(x)}：${x.takeaway}`;
 const quote = (t) => t.split("\n").map((l) => `> ${l}`).join("\n");
 const note = "<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->\n";
+const caseFile = (c) => `cases/${c.id}.md`;
+const casesIn = (id) => cases.filter((c) => c.stations.includes(id)).sort((a, b) => (b.featured - a.featured) || a.title.localeCompare(b.title, "zh-Hant"));
+const caseItem = (c, up) => `- ${c.featured ? "⭐ " : ""}[${c.title}](${up}${caseFile(c)})  \n  ${c.persona}：${c.problem}`;
 const free = (s) => s.prompts.map((p) => `${quote(p.text)}\n>\n> ${p.from === "vista" ? `出自[上手教學](${guideAt(s.start.anchor)})` : "地圖整理的範例句"}`).join("\n\n");
 
 const out = {};
@@ -92,6 +105,8 @@ stations.forEach((s, i) => {
   md += `## 從這裡開始\n\n📖 先讀 Vista 上手教學的這一段：[${s.start.label}](${guideAt(s.start.anchor)})`;
   if (s.also) md += `\n\n📖 也一起看：[${s.also.label}](${guideAt(s.also.anchor)})`;
   md += `\n\n## 可以照抄的說法\n\n${free(s)}\n\n`;
+  const cs = casesIn(s.id);
+  if (cs.length) md += `## 實戰案例（${cs.length}）\n\n每則都寫清楚身分、問題、交辦方式、結果與限制。\n\n${cs.map((c) => caseItem(c, "../")).join("\n")}\n\n`;
   md += `## 這一站的資源（${list.length}）\n\n`;
   for (const [k, l] of groups) md += `### ${KINDS[k]}\n\n${l.map((x) => item(x)).join("\n")}\n\n`;
   md += `## 你有這一站的用法嗎？\n\n貼一個網址就能投稿：[30 秒投稿表單](${form(`station-${s.id}`)})。教學、實測、踩雷心得都歡迎。\n\n---\n\n`;
@@ -106,7 +121,8 @@ for (const r of roles) {
     const s = byId[id];
     const picks = inStation(id).filter((x) => x.roles.includes(r.id)).slice(0, 4);
     md += `### ${i + 1}. [${s.no} ${s.title}](../${stationFile(s)})\n\n${s.solves}\n\n`;
-    if (picks.length) md += picks.map((x) => item(x)).join("\n") + "\n\n";
+    const rc = casesIn(id).filter((c) => c.roles.includes(r.id));
+    if (picks.length || rc.length) md += [...rc.map((c) => caseItem(c, "../")), ...picks.map((x) => item(x))].join("\n") + "\n\n";
   });
   md += `---\n\n[回地圖首頁](../README.md)　｜　[投稿你的用法](${form(`role-${r.id}`)})\n`;
   out[`roles/${r.id}.md`] = md;
@@ -134,17 +150,35 @@ for (const r of roles) {
   out["PROMPTS.md"] = md;
 }
 
+// ---------- 實戰案例 ----------
+for (const c of cases) {
+  const st = c.stations.map((id) => `[${byId[id].no} ${byId[id].title}](../${stationFile(byId[id])})`).join("、");
+  let md = `${note}# ${c.title}\n\n${c.author} · ${c.date}　｜　站別：${st}\n\n`;
+  md += `## 身分\n\n${c.persona}\n\n## 問題\n\n${c.problem}\n\n## 交辦方式\n\n${c.how}\n\n## 結果\n\n${c.result}\n\n## 限制\n\n${c.limits}\n\n`;
+  md += `---\n\n你也有類似的用法嗎？[30 秒投稿](${form(`case-${c.id}`)})　｜　[全部實戰案例](../CASES.md)　｜　[回地圖首頁](../README.md)\n`;
+  out[caseFile(c)] = md;
+}
+{
+  let md = `${note}# 實戰案例（${cases.length}）\n\n真實用過的情境，每則都寫清楚五件事：身分、問題、交辦方式、結果與限制。限制跟結果一樣重要，照抄之前先看。\n\n`;
+  md += `你也可以照這個格式分享自己的用法：[30 秒投稿](${form("cases")})。\n\n`;
+  md += "| 案例 | 身分 | 站別 |\n|---|---|---|\n";
+  md += [...cases].sort((a, b) => a.stations[0].localeCompare(b.stations[0]) || 0).sort((a, b) => byId[a.stations[0]].no.localeCompare(byId[b.stations[0]].no))
+    .map((c) => `| ${c.featured ? "⭐ " : ""}[${c.title}](${caseFile(c)}) | ${c.persona} | ${c.stations.map((id) => byId[id].no).join("、")} |`).join("\n");
+  md += `\n\n[回地圖首頁](README.md)\n`;
+  out["CASES.md"] = md;
+}
+
 // ---------- README ----------
 {
   const tpl = readFileSync(join(root, "templates/README.md"), "utf8");
   const table =
-    "| 站 | 解決什麼 | 資源 |\n|---|---|---|\n" +
-    stations.map((s) => `| [${s.no} ${s.title}](${stationFile(s)}) | ${s.solves} | ${inStation(s.id).length} |`).join("\n");
+    "| 站 | 解決什麼 | 案例 | 資源 |\n|---|---|---|---|\n" +
+    stations.map((s) => `| [${s.no} ${s.title}](${stationFile(s)}) | ${s.solves} | ${casesIn(s.id).length} | ${inStation(s.id).length} |`).join("\n");
   const roleList = roles.map((r) => `- [${r.title}](roles/${r.id}.md)：${r.intro}`).join("\n");
   const prompts = stations.reduce((n, s) => n + s.prompts.length, 0);
   const authors = new Set(resources.map((x) => x.author)).size;
   out["README.md"] = note + tpl
-    .replace("{{STATS}}", `${stations.length} 站路線 · ${resources.length} 則資源 · ${prompts} 句可以照抄的說法 · ${authors} 位作者與單位`)
+    .replace("{{STATS}}", `${stations.length} 站路線 · ${cases.length} 則實戰案例 · ${resources.length} 則資源 · ${prompts} 句可以照抄的說法 · ${authors} 位作者與單位`)
     .replace("{{STATIONS}}", table)
     .replace("{{ROLES}}", roleList)
     .replaceAll("{{FORM}}", form("readme"))
@@ -189,4 +223,4 @@ for (const [f, content] of Object.entries(out)) {
   }
 }
 if (CHECK && diff) process.exit(1);
-console.log(`${CHECK ? "檢查" : "產生"}完成：${stations.length} 站、${roles.length} 種身分、${resources.length} 則資源、${Object.keys(out).length} 個檔案`);
+console.log(`${CHECK ? "檢查" : "產生"}完成：${stations.length} 站、${roles.length} 種身分、${cases.length} 則案例、${resources.length} 則資源、${Object.keys(out).length} 個檔案`);

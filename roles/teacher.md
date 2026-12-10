@@ -9,6 +9,8 @@
 
 先關掉 AI 訓練、只給讀取權限、敏感動作一定先問你。讓它代你上網動手之前，先把界線畫清楚。
 
+- ⭐ [講師與顧問：每晚把信箱裡的約定加進行事曆](../cases/inbox-to-calendar.md)  
+  講師、顧問：邀請信、票券與約定散在信箱裡，常常漏加到行事曆。
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：從 Muse 是什麼、下載連接、下指令四要素、十一個照抄情境、權限開法，到第一週試用表，一篇走完
 - ⭐ [Muse 台灣開放！免費交辦 AI 代理，老師 3 個情境與 5 項安全設定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
@@ -20,6 +22,8 @@
 
 每天早上的信件分類、需要回的先寫草稿、下週會議撞期與該準備的東西，一次整理好。
 
+- ⭐ [講師與顧問：每晚把信箱裡的約定加進行事曆](../cases/inbox-to-calendar.md)  
+  講師、顧問：邀請信、票券與約定散在信箱裡，常常漏加到行事曆。
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：從 Muse 是什麼、下載連接、下指令四要素、十一個照抄情境、權限開法，到第一週試用表，一篇走完
 - ⭐ [Muse 台灣開放！免費交辦 AI 代理，老師 3 個情境與 5 項安全設定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
@@ -29,6 +33,12 @@
 
 每天整理你指定主題的新聞、巡補助公告、把散落各處的心得彙整成一份，不受動態消息演算法左右。
 
+- ⭐ [學術 AI 講師：在 Threads 找正在問論文問題的人](../cases/threads-thesis-patrol.md)  
+  學術 AI 講師、研究生社群經營者：想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。
+- ⭐ [講師：把演講錄音變成逐字稿與內容素材](../cases/talk-recording-to-transcript.md)  
+  講師、作家：Teams 線上演講結束後，需要逐字稿、摘要，還有後續可以發文的內容素材。
+- [博士生：盤點自己的資料，找出可行的論文題目](../cases/phd-topic-scan.md)  
+  博士生：想找一個能跟合作機構接軌、有學術價值又做得出來的論文題目。
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：從 Muse 是什麼、下載連接、下指令四要素、十一個照抄情境、權限開法，到第一週試用表，一篇走完
 - ⭐ [Muse 台灣開放！免費交辦 AI 代理，老師 3 個情境與 5 項安全設定一次看懂](https://flipedu.parenting.com.tw/article/011267)  

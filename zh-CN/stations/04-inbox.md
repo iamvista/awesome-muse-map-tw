@@ -17,6 +17,13 @@
 >
 > 出自[上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn#%E4%B8%8A%E7%8F%AD%E6%97%8F%E7%AF%87)
 
+## 实战案例（1）
+
+每则都写清楚身分、问题、交办方式、结果与限制。
+
+- ⭐ [讲师与顾问：每晚把信箱里的约定加进行事历](../cases/inbox-to-calendar.md)  
+  讲师、顾问：邀请信、票券与约定散在信箱里，常常漏加到行事历。
+
 ## 这一站的资源（10）
 
 ### 教学与整理

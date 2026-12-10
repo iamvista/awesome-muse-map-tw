@@ -21,6 +21,21 @@ IG 收藏变选题库、内容行事历、同业追踪、Shopify 订单整理。
 >
 > 出自[上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn#%E7%A4%BE%E7%BE%A4%E7%B6%93%E7%87%9F%E8%80%85%E7%AF%87)
 
+## 实战案例（5）
+
+每则都写清楚身分、问题、交办方式、结果与限制。
+
+- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
+  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
+- ⭐ [讲师：把演讲录音变成逐字稿与内容素材](../cases/talk-recording-to-transcript.md)  
+  讲师、作家：Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发文的内容素材。
+- [一人公司：推新产品前，先验证需求与价格](../cases/offer-validation.md)  
+  一人公司经营者：12 月想推出新产品，但不确定有没有需求、价格该怎么订。
+- [内容创作者：一篇文章，改写成 Threads、Facebook、Instagram 三种版本](../cases/cross-platform-publish.md)  
+  部落格作者、电子报作者：一篇文章要发到 Threads、Facebook、Instagram，各平台的语气和连结位置都不一样。
+- [手册作者：同一批商品，在涂鸦墙、专页、社团错开推广](../cases/handbook-promo-schedule.md)  
+  数位手册作者、Facebook 专页与社团管理者：八本研究者手册要在个人涂鸦墙、粉丝专页、社团推广，文案要依渠道改写，时间也要错开。
+
 ## 这一站的资源（12）
 
 ### 教学与整理

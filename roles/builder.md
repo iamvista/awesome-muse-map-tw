@@ -42,6 +42,8 @@
 
 IG 收藏變選題庫、內容行事曆、同業追蹤、Shopify 訂單整理。代表品牌發聲的事，要想清楚再交給它。
 
+- [一人公司：推新產品前，先驗證需求與價格](../cases/offer-validation.md)  
+  一人公司經營者：12 月想推出新產品，但不確定有沒有需求、價格該怎麼訂。
 - ⭐ [台灣 Muse 應用案例網](https://muse.atmarketing.tw/)  
   圭話行銷（何佳勳） · muse.atmarketing.tw · 2026-12-10：臺灣使用者的真實案例牆，每則附上對 Muse 說的原句，也開放免費投稿
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  

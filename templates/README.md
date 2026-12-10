@@ -27,6 +27,15 @@ Meta 的個人 AI 代理 Muse 在 2026 年 12 月 10 日開放臺灣使用。裝
 
 從 Muse 是什麼、下載與連接服務、下指令的四個訣竅、十一個可以照抄的工作情境、權限怎麼開才安全，到臺灣版的限制，一篇走完。不知道第一週要試什麼，照[第一週試用表]({{WEEK1}})一天試一件就好。
 
+## Muse 特別擅長的事
+
+跟一般聊天機器人比，Muse 的強項在「替你動手」，而且動手前會先問你。下面四類最值得先試，每一類都附上實際用過的案例：
+
+1. **連著 Meta 帳號經營社群**：用 Facebook、Instagram、Threads 帳號直接登入，專頁、社團、IG 收藏都看得到。適合[在 Threads 找正在問問題的人](cases/threads-thesis-patrol.md)、[同一批商品在塗鴉牆、專頁、社團錯開推廣](cases/handbook-promo-schedule.md)、[一篇文章改寫成三個平臺的版本](cases/cross-platform-publish.md)。發文和回覆前，都先讓它列給你確認。
+2. **在背景定時巡、有事才通知**：關掉 App 它還在做，適合每天巡一次的工作，像[每晚把信箱裡的約定加進行事曆](cases/inbox-to-calendar.md)、盯空位、等降價。
+3. **開瀏覽器替你跑腿**：在專屬雲端電腦上查、比、填，臺灣已有 momo、PChome、蝦皮、長榮、inline 等合作夥伴，見 [05 購物比價與訂位](stations/05-shopping.md)、[06 旅行與出差](stations/06-travel.md)。
+4. **把一堆素材整理成可以用的成品**：例如[把演講錄音變成逐字稿與內容素材](cases/talk-recording-to-transcript.md)、[推新產品前先設計驗證方案](cases/offer-validation.md)，或用「空間」把行程、內容行事曆做成會自動更新的頁面。
+
 ## 十站路線
 
 {{STATIONS}}
@@ -39,6 +48,7 @@ Meta 的個人 AI 代理 Muse 在 2026 年 12 月 10 日開放臺灣使用。裝
 
 ## 其他清單
 
+- [實戰案例](CASES.md)：真實用過的情境，每則都寫清楚身分、問題、交辦方式、結果與限制
 - [Muse 指令庫](PROMPTS.md)：所有可以照抄的說法，依站別排好
 - [全部資源](RESOURCES.md)：依類型列出全部資源，⭐ 是維護者精選
 

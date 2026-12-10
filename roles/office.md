@@ -9,6 +9,8 @@
 
 先關掉 AI 訓練、只給讀取權限、敏感動作一定先問你。讓它代你上網動手之前，先把界線畫清楚。
 
+- ⭐ [講師與顧問：每晚把信箱裡的約定加進行事曆](../cases/inbox-to-calendar.md)  
+  講師、顧問：邀請信、票券與約定散在信箱裡，常常漏加到行事曆。
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：從 Muse 是什麼、下載連接、下指令四要素、十一個照抄情境、權限開法，到第一週試用表，一篇走完
 - ⭐ [林日璇的 Muse 資安設定：信箱交給唯讀子代理，回信要先經過她](https://muse.atmarketing.tw/case/11)  
@@ -29,6 +31,8 @@
 
 每天早上的信件分類、需要回的先寫草稿、下週會議撞期與該準備的東西，一次整理好。
 
+- ⭐ [講師與顧問：每晚把信箱裡的約定加進行事曆](../cases/inbox-to-calendar.md)  
+  講師、顧問：邀請信、票券與約定散在信箱裡，常常漏加到行事曆。
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：從 Muse 是什麼、下載連接、下指令四要素、十一個照抄情境、權限開法，到第一週試用表，一篇走完
 - ⭐ [林日璇的 Muse 資安設定：信箱交給唯讀子代理，回信要先經過她](https://muse.atmarketing.tw/case/11)  

@@ -1,0 +1,136 @@
+[
+  {
+    "id": "talk-recording-to-transcript",
+    "title": "講師：把演講錄音變成逐字稿與內容素材",
+    "persona": "講師、作家",
+    "problem": "Teams 線上演講結束後，需要逐字稿、摘要，還有後續可以發文的內容素材。",
+    "how": "用 Mac 語音備忘錄錄音，請 Muse 讀取錄音並轉成逐字稿，整理摘要與章節，再做成 Threads、Facebook、電子報用的素材包。",
+    "result": "大約 60 分鐘的錄音，完成逐字稿、重點摘要、章節，以及內容再利用的素材包。",
+    "limits": "自動轉錄可能有同音誤字，正式引用前要回聽，校對人名、書名與數字。錄音前要先確認主辦單位與聽眾同意。",
+    "stations": [
+      "research",
+      "social"
+    ],
+    "roles": [
+      "teacher",
+      "social"
+    ],
+    "author": "Vista Cheng（鄭緯筌）",
+    "date": "2026-12-10",
+    "featured": true
+  },
+  {
+    "id": "threads-thesis-patrol",
+    "title": "學術 AI 講師：在 Threads 找正在問論文問題的人",
+    "persona": "學術 AI 講師、研究生社群經營者",
+    "problem": "想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。",
+    "how": "請 Muse 用關鍵字搜尋，只挑本人提問或邀請大家留言的貼文。先做成清單，列出網址、內容、值得回的理由，以及 200 字以內的預計回覆，我確認後才回。",
+    "result": "建立海巡清單與每日通知流程，沒有符合條件的貼文就不打擾。",
+    "limits": "搜尋結果品質不穩定，每一則都要人工確認後才回覆。",
+    "stations": [
+      "social",
+      "research"
+    ],
+    "roles": [
+      "social",
+      "teacher"
+    ],
+    "author": "Vista Cheng（鄭緯筌）",
+    "date": "2026-12-10",
+    "featured": true
+  },
+  {
+    "id": "handbook-promo-schedule",
+    "title": "手冊作者：同一批商品，在塗鴉牆、專頁、社團錯開推廣",
+    "persona": "數位手冊作者、Facebook 專頁與社團管理者",
+    "problem": "八本研究者手冊要在個人塗鴉牆、粉絲專頁、社團推廣，文案要依渠道改寫，時間也要錯開。",
+    "how": "請 Muse 盤點我管理的專頁與社團，準備主圖與各渠道文案，確認後排程專頁版、安排社團版的發布時間。",
+    "result": "個人版先發布，專頁版排入排程，社團版安排在後續發布。",
+    "limits": "每一篇都要確認確切的文案、圖片、渠道與時間；連結放在哪裡會影響觸及。",
+    "stations": [
+      "social"
+    ],
+    "roles": [
+      "social"
+    ],
+    "author": "Vista Cheng（鄭緯筌）",
+    "date": "2026-12-10",
+    "featured": false
+  },
+  {
+    "id": "offer-validation",
+    "title": "一人公司：推新產品前，先驗證需求與價格",
+    "persona": "一人公司經營者",
+    "problem": "12 月想推出新產品，但不確定有沒有需求、價格該怎麼訂。",
+    "how": "請 Muse 設計意願調查、付費試聽場、年票方案，以及「達到多少才投入」的決策門檻，先驗證再投入。",
+    "result": "完成調查表、年票提案、銷售頁大綱與付費試聽設計。",
+    "limits": "調查回覆太少時，不能據此推論市場需求；價格與名額還是要自己決定。",
+    "stations": [
+      "social",
+      "research"
+    ],
+    "roles": [
+      "social",
+      "builder"
+    ],
+    "author": "Vista Cheng（鄭緯筌）",
+    "date": "2026-12-10",
+    "featured": false
+  },
+  {
+    "id": "phd-topic-scan",
+    "title": "博士生：盤點自己的資料，找出可行的論文題目",
+    "persona": "博士生",
+    "problem": "想找一個能跟合作機構接軌、有學術價值又做得出來的論文題目。",
+    "how": "請 Muse 掃描電腦與信箱裡的相關資料，整理每個題目的問題意識、研究方法與研究價值，寫進 Memos。",
+    "result": "產出十個候選主題，優先題目同時連結 AI、機構成員與產業政策。",
+    "limits": "選題還要經過文獻查證、研究倫理審查，以及指導教授確認。",
+    "stations": [
+      "research"
+    ],
+    "roles": [
+      "teacher"
+    ],
+    "author": "Vista Cheng（鄭緯筌）",
+    "date": "2026-12-10",
+    "featured": false
+  },
+  {
+    "id": "inbox-to-calendar",
+    "title": "講師與顧問：每晚把信箱裡的約定加進行事曆",
+    "persona": "講師、顧問",
+    "problem": "邀請信、票券與約定散在信箱裡，常常漏加到行事曆。",
+    "how": "請 Muse 每天晚上檢查新郵件，把已經確認的行程加進 Google 日曆，還沒回覆的邀請另外通知我。",
+    "result": "建立晚間檢查流程，只有新增行程或有待回覆的邀請時才通知。",
+    "limits": "還沒確認的邀請不能直接加進行事曆；私人行程的細節不應外流。",
+    "stations": [
+      "inbox",
+      "safety"
+    ],
+    "roles": [
+      "office",
+      "teacher"
+    ],
+    "author": "Vista Cheng（鄭緯筌）",
+    "date": "2026-12-10",
+    "featured": true
+  },
+  {
+    "id": "cross-platform-publish",
+    "title": "內容創作者：一篇文章，改寫成 Threads、Facebook、Instagram 三種版本",
+    "persona": "部落格作者、電子報作者",
+    "problem": "一篇文章要發到 Threads、Facebook、Instagram，各平臺的語氣和連結位置都不一樣。",
+    "how": "請 Muse 依渠道改寫：Threads 觀點先行，Facebook 一篇讀完不用點連結、連結放後段。我確認後再發布，發完回頭讀取一次，確認真的上線。",
+    "result": "三個平臺的版本都完成發布，也回頭驗證過。",
+    "limits": "跨平臺自動同步可能產生重複貼文，發完要檢查。",
+    "stations": [
+      "social"
+    ],
+    "roles": [
+      "social"
+    ],
+    "author": "Vista Cheng（鄭緯筌）",
+    "date": "2026-12-10",
+    "featured": false
+  }
+]
