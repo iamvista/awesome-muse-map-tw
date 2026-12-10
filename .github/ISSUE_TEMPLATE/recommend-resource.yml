@@ -1,0 +1,48 @@
+name: 推薦 Muse 資源
+description: 推薦一篇 Muse 教學、實測、案例或影片
+title: "[推薦] "
+labels: ["recommend"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝推薦！收錄標準見 [CONTRIBUTING.md](https://github.com/iamvista/awesome-muse-map-tw/blob/main/CONTRIBUTING.md)。送出的內容會公開在這個 issue 裡。
+  - type: input
+    id: url
+    attributes:
+      label: 網址
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者
+      description: 你自己寫的就填自己的名字
+    validations:
+      required: true
+  - type: dropdown
+    id: station
+    attributes:
+      label: 適合哪一站
+      multiple: true
+      options:
+        - 00 認識 Muse
+        - 01 下載、登入與連接服務
+        - 02 權限與安全
+        - 03 下指令的訣竅
+        - 04 信件與行事曆
+        - 05 購物比價與訂位
+        - 06 旅行與出差
+        - 07 社群經營與小店
+        - 08 追蹤資訊與學習
+        - 09 做網頁、小工具與進階玩法
+        - 不確定
+  - type: textarea
+    id: prompt
+    attributes:
+      label: 對 Muse 說的原句（選填）
+      description: 記得拿掉電話、地址、訂單編號
+  - type: textarea
+    id: why
+    attributes:
+      label: 一句話重點（選填）

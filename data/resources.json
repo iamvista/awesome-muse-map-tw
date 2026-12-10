@@ -1,0 +1,918 @@
+[
+  {
+    "id": "vista-muse-guide",
+    "kind": "guide",
+    "title": "用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學",
+    "url": "https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide",
+    "author": "Vista Cheng（鄭緯筌）",
+    "source": "vista.tw",
+    "date": "2026-12-10",
+    "stations": [
+      "meet",
+      "setup",
+      "safety",
+      "prompting",
+      "inbox",
+      "shopping",
+      "travel",
+      "social",
+      "research"
+    ],
+    "roles": [
+      "beginner",
+      "office",
+      "social",
+      "teacher",
+      "builder"
+    ],
+    "takeaway": "從 Muse 是什麼、下載連接、下指令四要素、十一個照抄情境、權限開法，到第一週試用表，一篇走完",
+    "featured": true
+  },
+  {
+    "id": "vista-agent-economy",
+    "kind": "article",
+    "title": "代理人經濟崛起，翻轉電商行銷",
+    "url": "https://www.vista.tw/blog/agent-economy-ecommerce-marketing",
+    "author": "Vista Cheng（鄭緯筌）",
+    "source": "vista.tw",
+    "date": "2026-10-26",
+    "stations": [
+      "social"
+    ],
+    "roles": [
+      "social"
+    ],
+    "takeaway": "消費者改叫 AI 代理比價下單之後，電商與品牌的行銷邏輯要跟著換",
+    "featured": false
+  },
+  {
+    "id": "muse-tw-cases",
+    "kind": "community",
+    "title": "台灣 Muse 應用案例網",
+    "url": "https://muse.atmarketing.tw/",
+    "author": "圭話行銷（何佳勳）",
+    "source": "muse.atmarketing.tw",
+    "date": "2026-12-10",
+    "stations": [
+      "meet",
+      "social",
+      "build"
+    ],
+    "roles": [
+      "beginner",
+      "office",
+      "social",
+      "teacher",
+      "builder"
+    ],
+    "takeaway": "臺灣使用者的真實案例牆，每則附上對 Muse 說的原句，也開放免費投稿",
+    "featured": true
+  },
+  {
+    "id": "muse-tw-official",
+    "kind": "guide",
+    "title": "Muse 官方案例與應用整理",
+    "url": "https://muse.atmarketing.tw/official",
+    "author": "圭話行銷（何佳勳）",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "meet",
+      "prompting",
+      "social"
+    ],
+    "roles": [
+      "beginner",
+      "social"
+    ],
+    "takeaway": "把 Meta 官方示範過的用法、首波合作夥伴與中小企業版範例整理成一頁，每段附出處",
+    "featured": false
+  },
+  {
+    "id": "muse-tw-ai-training",
+    "kind": "guide",
+    "title": "Muse 怎麼關掉 AI 訓練：3 步驟截圖教學",
+    "url": "https://muse.atmarketing.tw/guide/ai-training",
+    "author": "圭話行銷（何佳勳）",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "safety"
+    ],
+    "roles": [
+      "beginner",
+      "office",
+      "social",
+      "teacher",
+      "builder"
+    ],
+    "takeaway": "「協助改善我們的 AI 模型」預設是開的，碰到信件、訂單這類個資之前先照著關掉",
+    "featured": true
+  },
+  {
+    "id": "muse-tw-articles",
+    "kind": "community",
+    "title": "大家寫的 Muse 文章彙整",
+    "url": "https://muse.atmarketing.tw/articles",
+    "author": "圭話行銷（何佳勳）",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "meet"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "臺灣創作者與媒體的 Muse 實測、教學與心得彙整，每篇附一句話重點",
+    "featured": false
+  },
+  {
+    "id": "17muse",
+    "kind": "community",
+    "title": "17MUSE｜一起玩 Muse",
+    "url": "https://17muse.com/",
+    "author": "于為暢（暢哥）",
+    "source": "17muse.com",
+    "date": "",
+    "stations": [
+      "meet",
+      "build"
+    ],
+    "roles": [
+      "beginner",
+      "office",
+      "social",
+      "teacher",
+      "builder"
+    ],
+    "takeaway": "非官方的 Muse 使用案例與教學站，依理財、學習、生活、行銷、工作效率、旅遊分類",
+    "featured": false
+  },
+  {
+    "id": "17muse-tw-launch",
+    "kind": "guide",
+    "title": "Muse 來台灣了，現在就能下載",
+    "url": "https://17muse.com/muse-%e4%be%86%e5%8f%b0%e7%81%a3%e4%ba%86%ef%bc%8c%e7%8f%be%e5%9c%a8%e5%b0%b1%e8%83%bd%e4%b8%8b%e8%bc%89/",
+    "author": "于為暢（暢哥）",
+    "source": "17MUSE",
+    "date": "2026-12-10",
+    "stations": [
+      "setup"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "在加拿大用了三個月的站長建議：新手先從找機票、整理電子報、比租車開始",
+    "featured": false
+  },
+  {
+    "id": "fb-group-17muse",
+    "kind": "community",
+    "title": "一起玩 Muse（Facebook 社團）",
+    "url": "https://www.facebook.com/groups/1412054144392596",
+    "author": "于為暢（暢哥）管理",
+    "source": "Facebook",
+    "date": "",
+    "stations": [
+      "meet"
+    ],
+    "roles": [
+      "beginner",
+      "office",
+      "social",
+      "teacher",
+      "builder"
+    ],
+    "takeaway": "公開社團，大家分享使用案例、技巧與踩雷心得，遇到問題可以上去問",
+    "featured": false
+  },
+  {
+    "id": "cyberq-launch-test",
+    "kind": "review",
+    "title": "Meta Muse 台灣上線實測：雲端電腦比價、寄信雙重核准，網頁提示注入五輪全擋",
+    "url": "https://cyberq.tw/2026/12/10/meta-muse-taiwan-launch-test-cloud-based/",
+    "author": "Ashley Hsieh",
+    "source": "CyberQ 賽博客",
+    "date": "2026-12-10",
+    "stations": [
+      "safety",
+      "shopping"
+    ],
+    "roles": [
+      "builder",
+      "office"
+    ],
+    "takeaway": "用藏了指令的網頁測了五輪提示注入，也實測比價與寄信前的雙重確認",
+    "featured": true
+  },
+  {
+    "id": "bnext-hands-on",
+    "kind": "review",
+    "title": "Muse是什麼？實測Meta爆紅AI助理：免費額度大方，3個玩法比ChatGPT更像助理！",
+    "url": "https://www.bnext.com.tw/article/92505/muse-tutorial-hands-on",
+    "author": "李先泰",
+    "source": "數位時代",
+    "date": "2026-12-10",
+    "stations": [
+      "setup",
+      "research",
+      "shopping"
+    ],
+    "roles": [
+      "beginner",
+      "office"
+    ],
+    "takeaway": "從下載與個性設定講起，實測晨間簡報、缺貨降價追蹤、IG 收藏轉行程",
+    "featured": false
+  },
+  {
+    "id": "gretatsai-guide",
+    "kind": "guide",
+    "title": "Meta Muse 台灣開放了！免 VPN 註冊教學、邀請碼與 4 個實測用法",
+    "url": "https://gretatsai.com/meta-muse/",
+    "author": "蔡明淳",
+    "source": "明淳說",
+    "date": "2026-12-10",
+    "stations": [
+      "setup",
+      "travel",
+      "shopping",
+      "build"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "註冊教學加四個實測：臺南行程、除濕機比價、一週菜單與活動網頁",
+    "featured": false
+  },
+  {
+    "id": "flipedu-teachers",
+    "kind": "guide",
+    "title": "Muse 台灣開放！免費交辦 AI 代理，老師 3 個情境與 5 項安全設定一次看懂",
+    "url": "https://flipedu.parenting.com.tw/article/011267",
+    "author": "施雲心",
+    "source": "翻轉教育",
+    "date": "2026-12-10",
+    "stations": [
+      "safety",
+      "research",
+      "shopping",
+      "inbox"
+    ],
+    "roles": [
+      "teacher"
+    ],
+    "takeaway": "寫給老師的上手指南：教具比價、整理週行事曆、巡補助公告，加上五項安全設定",
+    "featured": true
+  },
+  {
+    "id": "vocus-efficiency-pro",
+    "kind": "review",
+    "title": "Meta Muse AI 台灣開放！免費領 10 億 Tokens，5 大職場應用實測分享",
+    "url": "https://vocus.cc/article/6b1a05edfd897800018327cd",
+    "author": "效率職人",
+    "source": "方格子",
+    "date": "2026-12-10",
+    "stations": [
+      "social",
+      "build"
+    ],
+    "roles": [
+      "office",
+      "social"
+    ],
+    "takeaway": "開五個分工聊天室當成 AI 團隊，實測商品圖轉短片、社群資料比對、私訊整理",
+    "featured": false
+  },
+  {
+    "id": "storm-illustrated",
+    "kind": "guide",
+    "title": "圖解》Meta Muse登陸台灣！免費AI助理關掉App也能工作，下載、註冊、中文設定一次看",
+    "url": "https://www.storm.mg/lifestyle/11189564",
+    "author": "魏甫丞",
+    "source": "風傳媒",
+    "date": "2026-12-10",
+    "stations": [
+      "setup",
+      "research",
+      "travel"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "圖解下載與中文設定，示範比較搬家公司、每日新聞摘要、東京行程的交辦方式",
+    "featured": false
+  },
+  {
+    "id": "inside-hands-on",
+    "kind": "review",
+    "title": "台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
+    "url": "https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent",
+    "author": "Mia",
+    "source": "INSIDE",
+    "date": "2026-12-10",
+    "stations": [
+      "meet",
+      "safety"
+    ],
+    "roles": [
+      "beginner",
+      "builder"
+    ],
+    "takeaway": "分析免費額度、臺美功能落差、在地預約限制與資安風險",
+    "featured": false
+  },
+  {
+    "id": "nownews-test",
+    "kind": "review",
+    "title": "實測Meta Muse！比ChatGPT Dot還好用？下載門檻低、功能完整度高",
+    "url": "https://www.nownews.com/news/6899672",
+    "author": "周淑萍",
+    "source": "NOWnews 今日新聞",
+    "date": "2026-12-10",
+    "stations": [
+      "inbox",
+      "travel"
+    ],
+    "roles": [
+      "office"
+    ],
+    "takeaway": "記者實測整理活動邀請信、找寒假機票、設高鐵訂票提醒",
+    "featured": false
+  },
+  {
+    "id": "yahoo-review",
+    "kind": "review",
+    "title": "繁中版 Muse 實測｜會聊天、訂票、還能安排行程整理 IG訊息",
+    "url": "https://tw.news.yahoo.com/muse-ai-review-020224389.html",
+    "author": "壹哥的科技生活",
+    "source": "Yahoo 奇摩新聞",
+    "date": "2026-12-10",
+    "stations": [
+      "travel",
+      "social"
+    ],
+    "roles": [
+      "beginner",
+      "social"
+    ],
+    "takeaway": "繁中版心得：旅程規劃空間、IG 收藏整理與臺灣合作服務",
+    "featured": false
+  },
+  {
+    "id": "rar-designer",
+    "kind": "review",
+    "title": "Meta Muse 台灣能用了嗎？App Store 無預警上架，AI 代理怎麼用、設計師該看什麼",
+    "url": "https://rar.design/posts/meta-muse-taiwan-app-store-guide",
+    "author": "設計師 Riven",
+    "source": "RAR 設計攻略",
+    "date": "2026-12-10",
+    "stations": [
+      "meet",
+      "build"
+    ],
+    "roles": [
+      "builder"
+    ],
+    "takeaway": "從設計師角度拆解 Muse 的介面設計，列出可以先試的用法",
+    "featured": false
+  },
+  {
+    "id": "oakmega-partners",
+    "kind": "news",
+    "title": "Meta Muse 正式在台灣上線！免費下載、怎麼用，11 家台灣合作夥伴能幫你做什麼",
+    "url": "https://oakmega.com/blog/meta-muse-taiwan",
+    "author": "Samuel Jeng",
+    "source": "OakMega 部落格",
+    "date": "2026-12-10",
+    "stations": [
+      "meet",
+      "shopping"
+    ],
+    "roles": [
+      "social",
+      "office"
+    ],
+    "takeaway": "整理臺灣上線資訊，以及 11 家在地合作夥伴能幫你辦的事",
+    "featured": false
+  },
+  {
+    "id": "gamer-nagoya",
+    "kind": "review",
+    "title": "【心得】【Muse AI 使用心得】它不是來跟 ChatGPT 比聰明的，而是真的想幫你把事情做完",
+    "url": "https://forum.gamer.com.tw/C.php?bsn=85831&snA=116",
+    "author": "shortymoon",
+    "source": "巴哈姆特 AI 應用討論板",
+    "date": "2026-11-11",
+    "stations": [
+      "travel",
+      "inbox"
+    ],
+    "roles": [
+      "office"
+    ],
+    "takeaway": "名古屋旅行實測：比對 Gmail 訂單與行事曆，抓出航班和住宿日期對不上的地方",
+    "featured": false
+  },
+  {
+    "id": "yt-17muse-3weeks",
+    "kind": "video",
+    "title": "Meta Muse 實測三週：10 個讓我省下大把時間的用法",
+    "url": "https://www.youtube.com/watch?v=ARMaDt5JBUg",
+    "author": "于為暢（暢哥）",
+    "source": "YouTube",
+    "date": "2026-10-09",
+    "stations": [
+      "build",
+      "travel",
+      "shopping"
+    ],
+    "roles": [
+      "builder",
+      "beginner"
+    ],
+    "takeaway": "用了三週的十個用法：架網站、追機票、上架二手、做日文課",
+    "featured": false
+  },
+  {
+    "id": "abmedia-guide",
+    "kind": "review",
+    "title": "Meta Muse 怎麼用？台灣下載、免費額度、價格與 3 個任務實測",
+    "url": "https://abmedia.io/meta-muse-guide",
+    "author": "Elponcrab",
+    "source": "鏈新聞 ABMedia",
+    "date": "2026-12-03",
+    "stations": [
+      "setup",
+      "research",
+      "shopping"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "用臺股收盤、信義區訂位、一日行程三個任務實測，也記下它答錯的地方",
+    "featured": false
+  },
+  {
+    "id": "terryl-overview",
+    "kind": "guide",
+    "title": "Meta Muse 是什麼？Meta 的 AI 代理，功能、價格與隱私疑慮",
+    "url": "https://terryl.in/zh-tw/blog/meta-muse",
+    "author": "Terry L",
+    "source": "個人部落格",
+    "date": "2026-11-28",
+    "stations": [
+      "meet",
+      "safety"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "彙整外媒實測與官方資訊，說明功能、方案價格與隱私爭議",
+    "featured": false
+  },
+  {
+    "id": "gvm-5cases",
+    "kind": "review",
+    "title": "Meta Muse完整教學｜打雜怎麼用？5個日常與工作實測案例",
+    "url": "https://www.gvm.com.tw/article/133924",
+    "author": "曾子軒",
+    "source": "遠見雜誌",
+    "date": "2026-10-21",
+    "stations": [
+      "inbox",
+      "shopping"
+    ],
+    "roles": [
+      "office"
+    ],
+    "takeaway": "授權信箱與行事曆的五個實測：漏回的信、活動信轉行程、二手比價",
+    "featured": false
+  },
+  {
+    "id": "yt-oldnerd-ep1",
+    "kind": "video",
+    "title": "[ Meta Muse AI 第一集 ] 申請 與 實測",
+    "url": "https://www.youtube.com/watch?v=Y-6MBABkKn4",
+    "author": "老宅男與米格魯",
+    "source": "YouTube",
+    "date": "2026-10-04",
+    "stations": [
+      "inbox",
+      "safety"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "實測訂餐廳、寫信、排行事曆，也記錄它沒先問就建了行事曆活動",
+    "featured": false
+  },
+  {
+    "id": "unwire-whatsapp",
+    "kind": "guide",
+    "title": "教學：Meta Muse「小龍蝦」超實用範例 WhatsApp 叫 AI 操作電腦、AI 自己搵料出 Threads 帖文",
+    "url": "https://unwire.hk/2026/10/02/meta-muse/ai/",
+    "author": "Lawton",
+    "source": "unwire.hk（香港）",
+    "date": "2026-10-02",
+    "stations": [
+      "build",
+      "social"
+    ],
+    "roles": [
+      "builder"
+    ],
+    "takeaway": "香港版示範：用 WhatsApp 遙控 Muse 操作電腦、每天整理成 PDF、草擬貼文（臺灣尚未開放 WhatsApp 對話）",
+    "featured": false
+  },
+  {
+    "id": "vocus-ganguo",
+    "kind": "review",
+    "title": "終極的商業化 AI 助理 : Meta Muse Agent",
+    "url": "https://vocus.cc/article/6aa21b5cfd89780001fd04ad",
+    "author": "甘果",
+    "source": "方格子",
+    "date": "2026-09-10",
+    "stations": [
+      "meet"
+    ],
+    "roles": [
+      "builder"
+    ],
+    "takeaway": "美國剛推出時的試用觀察，看它用雲端瀏覽器自動訂飯店，並評論商業模式",
+    "featured": false
+  },
+  {
+    "id": "techbang-launch",
+    "kind": "news",
+    "title": "Meta Muse 個人 AI Agent 正式登台！日常事務、購物與旅遊體驗一手包辦，蘋果／安卓都能免費用",
+    "url": "https://www.techbang.com/posts/135389-meta-muse-launches-in-taiwan",
+    "author": "T客邦",
+    "source": "T客邦",
+    "date": "2026-12-10",
+    "stations": [
+      "meet"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "臺灣上線的功能、合作夥伴與限制",
+    "featured": false
+  },
+  {
+    "id": "mashdigi-plans",
+    "kind": "news",
+    "title": "Meta AI代理Muse登台！支援momo與Klook跨服務協作、Muse Charm尚未開放訂購",
+    "url": "https://mashdigi.com/meta-muse-ai-agent-taiwan-launch/",
+    "author": "mashdigi",
+    "source": "mashdigi",
+    "date": "2026-12-10",
+    "stations": [
+      "setup"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "臺灣上線的跨服務合作，以及 Muse Charm 硬體還不能訂購",
+    "featured": false
+  },
+  {
+    "id": "cna-launch",
+    "kind": "news",
+    "title": "Muse是什麼？Meta個人AI代理　可串接在地服務、連結IG整理資訊",
+    "url": "https://www.cna.com.tw/news/ait/202612100045.aspx",
+    "author": "中央社",
+    "source": "中央社",
+    "date": "2026-12-10",
+    "stations": [
+      "meet"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "依 Meta 新聞稿整理的臺灣上線消息與首波 11 家合作夥伴",
+    "featured": false
+  },
+  {
+    "id": "muse-ai",
+    "kind": "official",
+    "title": "Muse 官方網站",
+    "url": "https://muse.ai/",
+    "author": "Meta",
+    "source": "muse.ai",
+    "date": "",
+    "stations": [
+      "setup"
+    ],
+    "roles": [
+      "beginner",
+      "office",
+      "social",
+      "teacher",
+      "builder"
+    ],
+    "takeaway": "下載 App、網頁版入口與官方功能介紹",
+    "featured": false
+  },
+  {
+    "id": "fb-introducing-muse",
+    "kind": "official",
+    "title": "Introducing Muse",
+    "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "author": "Meta",
+    "source": "Meta 新聞中心",
+    "date": "2026-09",
+    "stations": [
+      "meet",
+      "safety"
+    ],
+    "roles": [
+      "beginner",
+      "builder"
+    ],
+    "takeaway": "美國首發新聞稿：單次任務、長期目標，以及寄信購物前一定先問你的設計",
+    "featured": false
+  },
+  {
+    "id": "muse-blog-design",
+    "kind": "official",
+    "title": "How we designed Muse",
+    "url": "https://muse.ai/blog/how-we-designed-muse",
+    "author": "Muse 設計團隊",
+    "source": "Muse 部落格",
+    "date": "2026-09-08",
+    "stations": [
+      "inbox",
+      "build"
+    ],
+    "roles": [
+      "office",
+      "builder"
+    ],
+    "takeaway": "設計主管把孩子開學週的雜事交給 Muse，在信件堆裡抓到 12 小時後截止的通知",
+    "featured": false
+  },
+  {
+    "id": "fb-muse-smb",
+    "kind": "official",
+    "title": "Muse for Small Business",
+    "url": "https://about.fb.com/news/2026/09/introducing-muse-small-business/",
+    "author": "Meta",
+    "source": "Meta 新聞中心",
+    "date": "2026-09-29",
+    "stations": [
+      "social"
+    ],
+    "roles": [
+      "social"
+    ],
+    "takeaway": "中小企業版的官方範例與可連接工具（目前開放美加，臺灣以 App 內顯示為準）",
+    "featured": false
+  },
+  {
+    "id": "muse-business",
+    "kind": "official",
+    "title": "Muse 中小企業頁",
+    "url": "https://muse.ai/business",
+    "author": "Meta",
+    "source": "muse.ai",
+    "date": "",
+    "stations": [
+      "social"
+    ],
+    "roles": [
+      "social"
+    ],
+    "takeaway": "官方介紹店家如何用 Muse 接手不擅長的營運工作",
+    "featured": false
+  },
+  {
+    "id": "muse-privacy",
+    "kind": "official",
+    "title": "Muse 隱私政策",
+    "url": "https://muse.ai/privacy",
+    "author": "Meta",
+    "source": "muse.ai",
+    "date": "",
+    "stations": [
+      "safety"
+    ],
+    "roles": [
+      "builder",
+      "beginner"
+    ],
+    "takeaway": "資料怎麼使用、會不會給廣告系統、怎麼請它忘記，以官方條文為準",
+    "featured": false
+  },
+  {
+    "id": "case-3",
+    "kind": "case",
+    "title": "看到 Reels 的 AR 甩面具特效，分享給 Muse 直接做出特效網站",
+    "url": "https://muse.atmarketing.tw/case/3",
+    "author": "何佳勳",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "build"
+    ],
+    "roles": [
+      "builder",
+      "social"
+    ],
+    "takeaway": "把社群上看到的特效影片分享給 Muse，請它拆解再做成可以玩的網頁",
+    "featured": false
+  },
+  {
+    "id": "case-4",
+    "kind": "case",
+    "title": "Clement Tang 的 Muse 應用 101：12 個上手重點",
+    "url": "https://muse.atmarketing.tw/case/4",
+    "author": "Clement Tang",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "prompting",
+      "setup"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "十二個上手重點，從「掃描我的信箱，列出你可以替我做的 5 件事」開始",
+    "featured": false
+  },
+  {
+    "id": "case-5",
+    "kind": "case",
+    "title": "讓 Muse 幫我做 Threads 海巡，可以回的貼文整理成回覆清單",
+    "url": "https://muse.atmarketing.tw/case/5",
+    "author": "何佳勳",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "social"
+    ],
+    "roles": [
+      "social"
+    ],
+    "takeaway": "串聯 FB、IG、Threads，讓它巡出值得回的貼文，整理成回覆清單再由自己回",
+    "featured": false
+  },
+  {
+    "id": "case-7",
+    "kind": "case",
+    "title": "鄭正一用 Muse 做車險桌遊線上版：實體版賣完，改成網頁闖關遊戲",
+    "url": "https://muse.atmarketing.tw/case/7",
+    "author": "鄭正一",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "build"
+    ],
+    "roles": [
+      "builder",
+      "teacher"
+    ],
+    "takeaway": "實體桌遊賣完了，改請 Muse 做成網頁闖關遊戲",
+    "featured": false
+  },
+  {
+    "id": "case-8",
+    "kind": "case",
+    "title": "Muse 跟 Grok Bot 比強在哪？Miula Hung 討論串的留言重點",
+    "url": "https://muse.atmarketing.tw/case/8",
+    "author": "Miula Hung",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "meet"
+    ],
+    "roles": [
+      "builder"
+    ],
+    "takeaway": "三十則留言整理出 Muse 跟其他 AI 代理的差異",
+    "featured": false
+  },
+  {
+    "id": "case-9",
+    "kind": "case",
+    "title": "劉俊佑請 Muse 爬自己的塗鴉牆，整理朋友的 Muse 實用心得",
+    "url": "https://muse.atmarketing.tw/case/9",
+    "author": "劉俊佑",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "research"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "請它爬自己的臉書塗鴉牆，把朋友寫的心得彙整成一份",
+    "featured": false
+  },
+  {
+    "id": "case-10",
+    "kind": "case",
+    "title": "林長揚：幫 Muse 申請專屬 Email，要處理的信轉過去就好",
+    "url": "https://muse.atmarketing.tw/case/10",
+    "author": "林長揚",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "inbox",
+      "safety"
+    ],
+    "roles": [
+      "office"
+    ],
+    "takeaway": "不把主信箱整個交出去，幫 Muse 開專屬信箱，要處理的信才轉過去",
+    "featured": true
+  },
+  {
+    "id": "case-11",
+    "kind": "case",
+    "title": "林日璇的 Muse 資安設定：信箱交給唯讀子代理，回信要先經過她",
+    "url": "https://muse.atmarketing.tw/case/11",
+    "author": "林日璇",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "safety",
+      "inbox"
+    ],
+    "roles": [
+      "office",
+      "builder"
+    ],
+    "takeaway": "信箱交給只能讀取的子代理，主代理要她同意才能草擬和回覆",
+    "featured": true
+  },
+  {
+    "id": "case-12",
+    "kind": "case",
+    "title": "駱君昊用 Muse 自動回 FB、IG、Threads 留言，還會巡 Threads",
+    "url": "https://muse.atmarketing.tw/case/12",
+    "author": "駱君昊",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "social"
+    ],
+    "roles": [
+      "social"
+    ],
+    "takeaway": "實測它能自動回覆三個平臺的留言與私訊；代表品牌發聲前，先想好語氣與界線",
+    "featured": false
+  },
+  {
+    "id": "case-13",
+    "kind": "case",
+    "title": "周振驊給 Muse 的第一個工作：從 4,200 位臉書好友裡挑出要刪的",
+    "url": "https://muse.atmarketing.tw/case/13",
+    "author": "周振驊",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "social"
+    ],
+    "roles": [
+      "social"
+    ],
+    "takeaway": "請它從四千多位臉書好友裡挑出可以刪的，並指定一定要留的名單",
+    "featured": false
+  },
+  {
+    "id": "case-14",
+    "kind": "case",
+    "title": "王彥博的「由在繆思」：只准 Muse 代理人發言的微型社群",
+    "url": "https://muse.atmarketing.tw/case/14",
+    "author": "王彥博",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "build"
+    ],
+    "roles": [
+      "builder"
+    ],
+    "takeaway": "做一個只有 Muse 代理人能發言、人類只能旁觀的微型社群實驗",
+    "featured": false
+  },
+  {
+    "id": "case-15",
+    "kind": "case",
+    "title": "Ruru Shih 試用 Muse 的 5 個發現：未回訊息、收藏變地圖、兩個信箱一起整理",
+    "url": "https://muse.atmarketing.tw/case/15",
+    "author": "Ruru Shih",
+    "source": "台灣 Muse 應用案例網",
+    "date": "2026-12-10",
+    "stations": [
+      "inbox",
+      "research"
+    ],
+    "roles": [
+      "office"
+    ],
+    "takeaway": "輪流用過多家 AI 的人，整理出 Muse 比較好用的五個地方",
+    "featured": false
+  }
+]

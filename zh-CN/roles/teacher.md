@@ -1,0 +1,59 @@
+<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+# 老师与讲师的 Muse 路线
+
+要备课、找教具、巡补助公告、排行事历。先看老师写的上手指南，再挑一件最花时间的杂事交给它。
+
+照这个顺序走：
+
+### 1. [02 权限与安全](../stations/02-safety.md)
+
+先关掉 AI 训练、只给读取权限、敏感动作一定先问你。让它代你上网动手之前，先把界线画清楚。
+
+- ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
+  Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
+- ⭐ [Muse 台湾开放！免费交办 AI 代理，老师 3 个情境与 5 项安全设定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
+  施云心 · 翻转教育 · 2026-12-10：写给老师的上手指南：教具比价、整理周行事历、巡补助公告，加上五项安全设定
+- ⭐ [Muse 怎么关掉 AI 训练：3 步骤截图教学](https://muse.atmarketing.tw/guide/ai-training)  
+  圭话行销（何佳勋） · 台湾 Muse 应用案例网 · 2026-12-10：「协助改善我们的 AI 模型」预设是开的，碰到信件、订单这类个资之前先照着关掉
+
+### 2. [04 信件与行事历](../stations/04-inbox.md)
+
+每天早上的信件分类、需要回的先写草稿、下周会议撞期与该准备的东西，一次整理好。
+
+- ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
+  Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
+- ⭐ [Muse 台湾开放！免费交办 AI 代理，老师 3 个情境与 5 项安全设定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
+  施云心 · 翻转教育 · 2026-12-10：写给老师的上手指南：教具比价、整理周行事历、巡补助公告，加上五项安全设定
+
+### 3. [08 追踪资讯与学习](../stations/08-research.md)
+
+每天整理你指定主题的新闻、巡补助公告、把散落各处的心得汇整成一份，不受动态消息演算法左右。
+
+- ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
+  Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
+- ⭐ [Muse 台湾开放！免费交办 AI 代理，老师 3 个情境与 5 项安全设定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
+  施云心 · 翻转教育 · 2026-12-10：写给老师的上手指南：教具比价、整理周行事历、巡补助公告，加上五项安全设定
+
+### 4. [05 购物比价与订位](../stations/05-shopping.md)
+
+跨 momo、PChome、虾皮比价、追踪降价，找餐厅订位。下单付款前，它都会先回来问你。
+
+- ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
+  Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
+- ⭐ [Muse 台湾开放！免费交办 AI 代理，老师 3 个情境与 5 项安全设定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
+  施云心 · 翻转教育 · 2026-12-10：写给老师的上手指南：教具比价、整理周行事历、巡补助公告，加上五项安全设定
+
+### 5. [09 做网页、小工具与进阶玩法](../stations/09-build.md)
+
+请它做活动网页、小游戏、特效工具，或设计子代理分工、帮 Muse 开专属信箱。熟悉前八站之后再来玩。
+
+- ⭐ [台湾 Muse 应用案例网](https://muse.atmarketing.tw/)  
+  圭话行销（何佳勋） · muse.atmarketing.tw · 2026-12-10：台湾使用者的真实案例墙，每则附上对 Muse 说的原句，也开放免费投稿
+- [郑正一用 Muse 做车险桌游线上版：实体版卖完，改成网页闯关游戏](https://muse.atmarketing.tw/case/7)  
+  郑正一 · 台湾 Muse 应用案例网 · 2026-12-10：实体桌游卖完了，改请 Muse 做成网页闯关游戏
+- [17MUSE｜一起玩 Muse](https://17muse.com/)  
+  于为畅（畅哥） · 17muse.com：非官方的 Muse 使用案例与教学站，依理财、学习、生活、行销、工作效率、旅游分类
+
+---
+
+[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-teacher)

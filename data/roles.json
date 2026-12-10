@@ -1,0 +1,7 @@
+[
+  {"id": "beginner", "title": "第一次用 AI 代理的人", "intro": "用過 ChatGPT 聊天，但還沒讓 AI 替你上網動手做事。先把安全設定做好，再從一件小事開始。", "stations": ["meet", "setup", "safety", "prompting", "shopping"]},
+  {"id": "office", "title": "上班族", "intro": "每天被信件、會議、出差、採購追著跑。讓 Muse 先接手整理與比價，關鍵決定留給自己。", "stations": ["safety", "prompting", "inbox", "travel", "research"]},
+  {"id": "social", "title": "社群經營者與小店老闆", "intro": "要顧粉專、Instagram、Threads 或網路小店。用它整理選題、追同業、排內容，品牌發聲還是自己來。", "stations": ["safety", "prompting", "social", "research", "shopping"]},
+  {"id": "teacher", "title": "老師與講師", "intro": "要備課、找教具、巡補助公告、排行事曆。先看老師寫的上手指南，再挑一件最花時間的雜事交給它。", "stations": ["safety", "inbox", "research", "shopping", "build"]},
+  {"id": "builder", "title": "想做工具的進階玩家", "intro": "已經會下指令，想讓 Muse 做網頁、小遊戲，或設計子代理分工。先把權限界線想清楚，再放手玩。", "stations": ["prompting", "safety", "build", "social"]}
+]
