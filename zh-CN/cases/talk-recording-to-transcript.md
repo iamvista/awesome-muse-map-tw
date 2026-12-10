@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 讲师：把演讲录音变成逐字稿与内容素材
 
 Vista Cheng（郑纬筌） · 2026-12-10　｜　站别：[08 追踪资讯与学习](../stations/08-research.md)、[07 社群经营与小店](../stations/07-social.md)
@@ -25,4 +25,4 @@ Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发�
 
 ---
 
-你也有类似的用法吗？[30 秒投稿](https://tally.so/r/LDb8lj?src=case-talk-recording-to-transcript)　｜　[全部实战案例](../CASES.md)　｜　[回地图首页](../README.md)
+你也有类似的用法吗？[30 秒投稿](https://tally.so/r/LDb8lj?src=case-talk-recording-to-transcript-cn)　｜　[全部实战案例](../CASES.md)　｜　[回地图首页](../README.md)

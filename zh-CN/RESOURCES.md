@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 全部资源（49）
 
 依类型排列，⭐ 是维护者精选。每一则都连回原作者，想撤下或修改请[来信](https://www.vista.tw/contact)。

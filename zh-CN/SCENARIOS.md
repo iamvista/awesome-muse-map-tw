@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 使用场景（10）
 
 使用场景是「可以这样试」的交办方式，还没有人实测。你试过了，欢迎投稿实测结果，收到后会改成正式案例。
@@ -18,6 +18,6 @@
 | 🧪 [一般使用者：看诊前整理健康纪录](scenarios/health-log-summary.md) | 重视睡眠、运动或饮食纪录的人 | 08、02 |
 | 🧪 [进阶玩家：先做一个可以试用的小工具原型](scenarios/tool-prototype.md) | 活动主办者、老师、创作者、自由工作者 | 09 |
 
-试过其中一则？[投稿实测结果](https://tally.so/r/LDb8lj?src=scenarios)。
+试过其中一则？[投稿实测结果](https://tally.so/r/LDb8lj?src=scenarios-cn)。
 
 [回地图首页](README.md)

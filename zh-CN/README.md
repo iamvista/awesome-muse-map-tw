@@ -1,11 +1,16 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 台湾 Muse 学习资源地图
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](../LICENSE)
+[![语言：简体中文](https://img.shields.io/badge/语言-简体中文-blue.svg)](README.md)
+
+<!-- BEGIN:lang -->
+[繁體中文](../README.md)｜**简体中文**｜[English](../en/README.md)｜[日本語](../ja/README.md)
+<!-- END:lang -->
 
 Meta 的个人 AI 代理 Muse 在 2026 年 12 月 10 日开放台湾使用。装好之后要叫它做什么？这张地图把台湾使用者写的教学、实测、案例与官方资料，排成从认识、安全设定到进阶玩法的十站路线，每一站都附上可以直接照抄的说法。
 
 10 站路线 · 7 则实战案例 · 10 则使用场景 · 49 则资源 · 25 句可以照抄的说法 · 38 位作者与单位
-
-[English](../en/README.md) ｜ [日本语](../ja/README.md) ｜ [繁體中文](../README.md)
 
 > 本地图不是 Meta 官方资源，跟 Meta 没有合作关系。Muse、Meta 是 Meta Platforms, Inc. 的商标，实际功能与方案以 [muse.ai](https://muse.ai/) 官方说明为准。
 
@@ -13,7 +18,7 @@ Meta 的个人 AI 代理 Muse 在 2026 年 12 月 10 日开放台湾使用。装
 
 你写了 Muse 教学、拍了实测影片，或用 Muse 做出了什么？**贴一个网址就能投稿**，不用登入，也不用会 GitHub：
 
-**👉 [填投稿表单](https://tally.so/r/LDb8lj?src=readme)**
+**👉 [填投稿表单](https://tally.so/r/LDb8lj?src=readme-cn)**
 
 - 必填只有两栏：网址、你的名字或暱称。标题与摘要由我们整理
 - Threads、Facebook 公开贴文、部落格、方格子、YouTube 都收，踩雷心得一样有价值

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 中文用字檢查：掃所有繁中 .md 與 .json（package 檔、zh-CN、en、ja 除外）。
+ * 中文用字檢查：掃所有繁中 .md 與 .json（package 檔、zh-CN、en、ja 與英日譯文檔除外）。
  * 原文標題、作者與平臺名稱照原文，不檢查：json 的 title/author/source 行，md 的連結文字。
  * 失敗訊息用「期望 vs 實際」格式，CI 與本機共用。
  */
@@ -14,7 +14,7 @@ const files = [];
     if ((f.startsWith(".") && f !== ".github") || ["node_modules", "zh-CN", "en", "ja"].includes(f)) continue;
     const p = join(d, f);
     if (statSync(p).isDirectory()) walk(p);
-    else if (/\.(md|json|yml)$/.test(f) && !/package(-lock)?\.json$/.test(f)) files.push(p);
+    else if (/\.(md|json|yml)$/.test(f) && !/package(-lock)?\.json$/.test(f) && !/^(ja|en)\.json$|^README\.(en|ja)\.md$/.test(f)) files.push(p);
   }
 })(root);
 

@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 博士生：盘点自己的资料，找出可行的论文题目
 
 Vista Cheng（郑纬筌） · 2026-12-10　｜　站别：[08 追踪资讯与学习](../stations/08-research.md)
@@ -25,4 +25,4 @@ Vista Cheng（郑纬筌） · 2026-12-10　｜　站别：[08 追踪资讯与学
 
 ---
 
-你也有类似的用法吗？[30 秒投稿](https://tally.so/r/LDb8lj?src=case-phd-topic-scan)　｜　[全部实战案例](../CASES.md)　｜　[回地图首页](../README.md)
+你也有类似的用法吗？[30 秒投稿](https://tally.so/r/LDb8lj?src=case-phd-topic-scan-cn)　｜　[全部实战案例](../CASES.md)　｜　[回地图首页](../README.md)

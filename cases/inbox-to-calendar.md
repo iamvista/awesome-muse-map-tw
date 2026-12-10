@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 講師與顧問：每晚把信箱裡的約定加進行事曆
 
 Vista Cheng（鄭緯筌） · 2026-12-10　｜　站別：[04 信件與行事曆](../stations/04-inbox.md)、[02 權限與安全](../stations/02-safety.md)

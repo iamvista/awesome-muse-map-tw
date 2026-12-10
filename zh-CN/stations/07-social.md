@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 07 社群经营与小店
 
 IG 收藏变选题库、内容行事历、同业追踪、Shopify 订单整理。代表品牌发声的事，要想清楚再交给它。
@@ -25,16 +25,16 @@ IG 收藏变选题库、内容行事历、同业追踪、Shopify 订单整理。
 
 每则都写清楚身分、问题、交办方式、结果与限制。
 
-- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
-  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
 - ⭐ [讲师：把演讲录音变成逐字稿与内容素材](../cases/talk-recording-to-transcript.md)  
   讲师、作家：Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发文的内容素材。
-- [一人公司：推新产品前，先验证需求与价格](../cases/offer-validation.md)  
-  一人公司经营者：12 月想推出新产品，但不确定有没有需求、价格该怎么订。
+- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
+  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
 - [内容创作者：一篇文章，改写成 Threads、Facebook、Instagram 三种版本](../cases/cross-platform-publish.md)  
   部落格作者、电子报作者：一篇文章要发到 Threads、Facebook、Instagram，各平台的语气和连结位置都不一样。
 - [手册作者：同一批商品，在涂鸦墙、专页、社团错开推广](../cases/handbook-promo-schedule.md)  
   数位手册作者、Facebook 专页与社团管理者：八本研究者手册要在个人涂鸦墙、粉丝专页、社团推广，文案要依渠道改写，时间也要错开。
+- [一人公司：推新产品前，先验证需求与价格](../cases/offer-validation.md)  
+  一人公司经营者：12 月想推出新产品，但不确定有没有需求、价格该怎么订。
 
 ## 使用场景：征求实测（2）
 
@@ -91,7 +91,7 @@ IG 收藏变选题库、内容行事历、同业追踪、Shopify 订单整理。
 
 ## 你有这一站的用法吗？
 
-贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-social)。教学、实测、踩雷心得都欢迎。
+贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-social-cn)。教学、实测、踩雷心得都欢迎。
 
 ---
 

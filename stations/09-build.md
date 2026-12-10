@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 09 做網頁、小工具與進階玩法
 
 請它做活動網頁、小遊戲、特效工具，或設計子代理分工、幫 Muse 開專屬信箱。熟悉前八站之後再來玩。

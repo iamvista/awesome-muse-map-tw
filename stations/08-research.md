@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 08 追蹤資訊與學習
 
 每天整理你指定主題的新聞、巡補助公告、把散落各處的心得彙整成一份，不受動態消息演算法左右。
@@ -21,10 +21,10 @@
 
 每則都寫清楚身分、問題、交辦方式、結果與限制。
 
-- ⭐ [學術 AI 講師：在 Threads 找正在問論文問題的人](../cases/threads-thesis-patrol.md)  
-  學術 AI 講師、研究生社群經營者：想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。
 - ⭐ [講師：把演講錄音變成逐字稿與內容素材](../cases/talk-recording-to-transcript.md)  
   講師、作家：Teams 線上演講結束後，需要逐字稿、摘要，還有後續可以發文的內容素材。
+- ⭐ [學術 AI 講師：在 Threads 找正在問論文問題的人](../cases/threads-thesis-patrol.md)  
+  學術 AI 講師、研究生社群經營者：想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。
 - [一人公司：推新產品前，先驗證需求與價格](../cases/offer-validation.md)  
   一人公司經營者：12 月想推出新產品，但不確定有沒有需求、價格該怎麼訂。
 - [博士生：盤點自己的資料，找出可行的論文題目](../cases/phd-topic-scan.md)  

@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 06 旅行与出差
 
 机票、住宿、每日行程放进同一个「空间」，资讯会自动更新，也能帮你抓出订单与行程对不上的地方。
@@ -47,7 +47,7 @@
 
 ## 你有这一站的用法吗？
 
-贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-travel)。教学、实测、踩雷心得都欢迎。
+贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-travel-cn)。教学、实测、踩雷心得都欢迎。
 
 ---
 

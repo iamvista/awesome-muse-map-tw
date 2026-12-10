@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 03 下指令的诀窍
 
 讲目标，不要讲步骤。一个好指令有四个部分：要达成什么、条件限制、交付形式、什么时候要问你。
@@ -29,7 +29,7 @@
 
 ## 你有这一站的用法吗？
 
-贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-prompting)。教学、实测、踩雷心得都欢迎。
+贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-prompting-cn)。教学、实测、踩雷心得都欢迎。
 
 ---
 

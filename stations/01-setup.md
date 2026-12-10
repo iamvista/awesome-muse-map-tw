@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 01 下載、登入與連接服務
 
 五分鐘裝好、取名字、連上 Gmail 或行事曆，也搞懂免費額度和付費方案怎麼算。

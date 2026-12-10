@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 02 權限與安全
 
 先關掉 AI 訓練、只給讀取權限、敏感動作一定先問你。讓它代你上網動手之前，先把界線畫清楚。

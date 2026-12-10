@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 第一次用 AI 代理的人的 Muse 路线
 
 用过 ChatGPT 聊天，但还没让 AI 替你上网动手做事。先把安全设定做好，再从一件小事开始。
@@ -74,4 +74,4 @@ Muse 是什么、跟 Meta AI 差在哪、台湾版还不能做什么。先知道
 
 ---
 
-[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-beginner)
+[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-beginner-cn)

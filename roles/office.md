@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 上班族的 Muse 路線
 
 每天被信件、會議、出差、採購追著跑。讓 Muse 先接手整理與比價，關鍵決定留給自己。

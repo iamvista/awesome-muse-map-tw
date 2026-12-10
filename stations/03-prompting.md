@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 03 下指令的訣竅
 
 講目標，不要講步驟。一個好指令有四個部分：要達成什麼、條件限制、交付形式、什麼時候要問你。

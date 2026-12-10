@@ -18,7 +18,7 @@ AI 代理会替你动手，所以我特别把权限与安全排在前面。欢�
 
 | 想做的事 | 请到这里 |
 |---|---|
-| 投稿你的 Muse 用法 | [30 秒投稿表单](https://tally.so/r/LDb8lj?src=maintainer) |
+| 投稿你的 Muse 用法 | [30 秒投稿表单](https://tally.so/r/LDb8lj?src=maintainer-cn) |
 | 补正资料、回报失效连结 | [参与贡献](CONTRIBUTING.md) |
 | 职场 AI 应用一对一咨询 | https://www.vista.tw/consulting |
 | 邀请演讲、企业内训 | https://www.vista.tw/speaking |

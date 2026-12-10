@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 社群经营者与小店老板的 Muse 路线
 
 要顾粉专、Instagram、Threads 或网路小店。用它整理选题、追同业、排内容，品牌发声还是自己来。
@@ -27,16 +27,16 @@
 
 IG 收藏变选题库、内容行事历、同业追踪、Shopify 订单整理。代表品牌发声的事，要想清楚再交给它。
 
-- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
-  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
 - ⭐ [讲师：把演讲录音变成逐字稿与内容素材](../cases/talk-recording-to-transcript.md)  
   讲师、作家：Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发文的内容素材。
-- [一人公司：推新产品前，先验证需求与价格](../cases/offer-validation.md)  
-  一人公司经营者：12 月想推出新产品，但不确定有没有需求、价格该怎么订。
+- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
+  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
 - [内容创作者：一篇文章，改写成 Threads、Facebook、Instagram 三种版本](../cases/cross-platform-publish.md)  
   部落格作者、电子报作者：一篇文章要发到 Threads、Facebook、Instagram，各平台的语气和连结位置都不一样。
 - [手册作者：同一批商品，在涂鸦墙、专页、社团错开推广](../cases/handbook-promo-schedule.md)  
   数位手册作者、Facebook 专页与社团管理者：八本研究者手册要在个人涂鸦墙、粉丝专页、社团推广，文案要依渠道改写，时间也要错开。
+- [一人公司：推新产品前，先验证需求与价格](../cases/offer-validation.md)  
+  一人公司经营者：12 月想推出新产品，但不确定有没有需求、价格该怎么订。
 - 🧪 [小店老板：每天的订单与待回复清单](../scenarios/shop-orders-todo.md)  
   网路小店、团购或手作卖家：订单来自表单、讯息与电商平台，容易漏掉待出货、缺货与客人的问题。
 - 🧪 [客服人员：整理常见问题与回复草稿](../scenarios/customer-faq-drafts.md)  
@@ -54,10 +54,10 @@ IG 收藏变选题库、内容行事历、同业追踪、Shopify 订单整理。
 
 每天整理你指定主题的新闻、巡补助公告、把散落各处的心得汇整成一份，不受动态消息演算法左右。
 
-- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
-  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
 - ⭐ [讲师：把演讲录音变成逐字稿与内容素材](../cases/talk-recording-to-transcript.md)  
   讲师、作家：Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发文的内容素材。
+- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
+  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
 - [一人公司：推新产品前，先验证需求与价格](../cases/offer-validation.md)  
   一人公司经营者：12 月想推出新产品，但不确定有没有需求、价格该怎么订。
 - 🧪 [申请者：每周巡补助公告](../scenarios/grant-notice-patrol.md)  
@@ -76,4 +76,4 @@ IG 收藏变选题库、内容行事历、同业追踪、Shopify 订单整理。
 
 ---
 
-[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-social)
+[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-social-cn)

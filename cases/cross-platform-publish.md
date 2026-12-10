@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 內容創作者：一篇文章，改寫成 Threads、Facebook、Instagram 三種版本
 
 Vista Cheng（鄭緯筌） · 2026-12-10　｜　站別：[07 社群經營與小店](../stations/07-social.md)

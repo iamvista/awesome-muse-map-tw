@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 講師：把演講錄音變成逐字稿與內容素材
 
 Vista Cheng（鄭緯筌） · 2026-12-10　｜　站別：[08 追蹤資訊與學習](../stations/08-research.md)、[07 社群經營與小店](../stations/07-social.md)

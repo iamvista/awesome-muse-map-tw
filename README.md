@@ -1,11 +1,16 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 臺灣 Muse 學習資源地圖
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![語言：繁體中文](https://img.shields.io/badge/語言-繁體中文-blue.svg)](README.md)
+
+<!-- BEGIN:lang -->
+**繁體中文**｜[简体中文](zh-CN/README.md)｜[English](en/README.md)｜[日本語](ja/README.md)
+<!-- END:lang -->
 
 Meta 的個人 AI 代理 Muse 在 2026 年 12 月 10 日開放臺灣使用。裝好之後要叫它做什麼？這張地圖把臺灣使用者寫的教學、實測、案例與官方資料，排成從認識、安全設定到進階玩法的十站路線，每一站都附上可以直接照抄的說法。
 
 10 站路線 · 7 則實戰案例 · 10 則使用場景 · 49 則資源 · 25 句可以照抄的說法 · 38 位作者與單位
-
-[English](en/README.md) ｜ [日本語](ja/README.md) ｜ [简体中文](zh-CN/README.md)
 
 > 本地圖不是 Meta 官方資源，跟 Meta 沒有合作關係。Muse、Meta 是 Meta Platforms, Inc. 的商標，實際功能與方案以 [muse.ai](https://muse.ai/) 官方說明為準。
 

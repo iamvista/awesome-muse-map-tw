@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 06 旅行與出差
 
 機票、住宿、每日行程放進同一個「空間」，資訊會自動更新，也能幫你抓出訂單與行程對不上的地方。

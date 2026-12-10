@@ -1,9 +1,9 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 实战案例（7）
 
 真实用过的情境，每则都写清楚五件事：身分、问题、交办方式、结果与限制。限制跟结果一样重要，照抄之前先看。
 
-你也可以照这个格式分享自己的用法：[30 秒投稿](https://tally.so/r/LDb8lj?src=cases)。
+你也可以照这个格式分享自己的用法：[30 秒投稿](https://tally.so/r/LDb8lj?src=cases-cn)。
 
 | 案例 | 身分 | 站别 |
 |---|---|---|

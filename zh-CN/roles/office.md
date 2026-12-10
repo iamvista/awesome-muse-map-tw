@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 上班族的 Muse 路线
 
 每天被信件、会议、出差、采购追着跑。让 Muse 先接手整理与比价，关键决定留给自己。
@@ -70,4 +70,4 @@
 
 ---
 
-[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-office)
+[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-office-cn)

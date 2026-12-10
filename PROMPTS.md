@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # Muse 指令庫
 
 可以直接複製去試的說法，依站別排列。好指令有四個部分：要達成什麼、條件限制、交付形式、什麼時候要問你（見[下指令的訣竅](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh#%E4%B8%89%E4%B8%8B%E6%8C%87%E4%BB%A4%E7%9A%84%E8%A8%A3%E7%AB%85%E8%AC%9B%E7%9B%AE%E6%A8%99%E4%B8%8D%E8%A6%81%E8%AC%9B%E6%AD%A5%E9%A9%9F)）。

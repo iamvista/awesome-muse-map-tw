@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 老师与讲师的 Muse 路线
 
 要备课、找教具、巡补助公告、排行事历。先看老师写的上手指南，再挑一件最花时间的杂事交给它。
@@ -33,10 +33,10 @@
 
 每天整理你指定主题的新闻、巡补助公告、把散落各处的心得汇整成一份，不受动态消息演算法左右。
 
-- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
-  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
 - ⭐ [讲师：把演讲录音变成逐字稿与内容素材](../cases/talk-recording-to-transcript.md)  
   讲师、作家：Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发文的内容素材。
+- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
+  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
 - [博士生：盘点自己的资料，找出可行的论文题目](../cases/phd-topic-scan.md)  
   博士生：想找一个能跟合作机构接轨、有学术价值又做得出来的论文题目。
 - 🧪 [老师：备课与评量规准](../scenarios/lesson-plan-rubric.md)  
@@ -72,4 +72,4 @@
 
 ---
 
-[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-teacher)
+[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-teacher-cn)

@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 實戰案例（7）
 
 真實用過的情境，每則都寫清楚五件事：身分、問題、交辦方式、結果與限制。限制跟結果一樣重要，照抄之前先看。

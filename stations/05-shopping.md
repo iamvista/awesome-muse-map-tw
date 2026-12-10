@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 05 購物比價與訂位
 
 跨 momo、PChome、蝦皮比價、追蹤降價，找餐廳訂位。下單付款前，它都會先回來問你。

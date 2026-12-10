@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 进阶玩家：先做一个可以试用的小工具原型
 
 > 🧪 **使用场景：征求实测**。使用场景是「可以这样试」的交办方式，还没有人实测。你试过了，欢迎投稿实测结果，收到后会改成正式案例。
@@ -31,6 +31,6 @@
 
 ---
 
-**你试过了吗？** [投稿实测结果](https://tally.so/r/LDb8lj?src=scenario-tool-prototype)，附上你的原文或贴文网址，写下实际结果与踩雷的地方。
+**你试过了吗？** [投稿实测结果](https://tally.so/r/LDb8lj?src=scenario-tool-prototype-cn)，附上你的原文或贴文网址，写下实际结果与踩雷的地方。
 
 [全部使用场景](../SCENARIOS.md)　｜　[回地图首页](../README.md)

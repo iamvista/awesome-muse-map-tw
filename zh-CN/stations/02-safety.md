@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 02 权限与安全
 
 先关掉 AI 训练、只给读取权限、敏感动作一定先问你。让它代你上网动手之前，先把界线画清楚。
@@ -68,7 +68,7 @@
 
 ## 你有这一站的用法吗？
 
-贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-safety)。教学、实测、踩雷心得都欢迎。
+贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-safety-cn)。教学、实测、踩雷心得都欢迎。
 
 ---
 

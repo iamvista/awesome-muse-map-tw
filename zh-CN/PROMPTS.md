@@ -1,9 +1,9 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # Muse 指令库
 
 可以直接复制去试的说法，依站别排列。好指令有四个部分：要达成什么、条件限制、交付形式、什么时候要问你（见[下指令的诀窍](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn#%E4%B8%89%E4%B8%8B%E6%8C%87%E4%BB%A4%E7%9A%84%E8%A8%A3%E7%AB%85%E8%AC%9B%E7%9B%AE%E6%A8%99%E4%B8%8D%E8%A6%81%E8%AC%9B%E6%AD%A5%E9%A9%9F)）。
 
-试过觉得好用、或改出更好的版本？[投稿你的说法](https://tally.so/r/LDb8lj?src=prompts)。
+试过觉得好用、或改出更好的版本？[投稿你的说法](https://tally.so/r/LDb8lj?src=prompts-cn)。
 
 ## [00 认识 Muse](stations/00-meet.md)
 

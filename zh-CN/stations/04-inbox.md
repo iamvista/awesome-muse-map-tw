@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 04 信件与行事历
 
 每天早上的信件分类、需要回的先写草稿、下周会议撞期与该准备的东西，一次整理好。
@@ -72,7 +72,7 @@
 
 ## 你有这一站的用法吗？
 
-贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-inbox)。教学、实测、踩雷心得都欢迎。
+贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-inbox-cn)。教学、实测、踩雷心得都欢迎。
 
 ---
 

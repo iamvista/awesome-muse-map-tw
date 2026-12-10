@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 消費者：比總價，不只比售價
 
 > 🧪 **使用場景：徵求實測**。使用場景是「可以這樣試」的交辦方式，還沒有人實測。你試過了，歡迎投稿實測結果，收到後會改成正式案例。

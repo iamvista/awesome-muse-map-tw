@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 第一次用 AI 代理的人的 Muse 路線
 
 用過 ChatGPT 聊天，但還沒讓 AI 替你上網動手做事。先把安全設定做好，再從一件小事開始。

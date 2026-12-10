@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 00 認識 Muse
 
 Muse 是什麼、跟 Meta AI 差在哪、臺灣版還不能做什麼。先知道它的邊界，才不會白忙。

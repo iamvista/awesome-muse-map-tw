@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 老師與講師的 Muse 路線
 
 要備課、找教具、巡補助公告、排行事曆。先看老師寫的上手指南，再挑一件最花時間的雜事交給它。
@@ -33,10 +33,10 @@
 
 每天整理你指定主題的新聞、巡補助公告、把散落各處的心得彙整成一份，不受動態消息演算法左右。
 
-- ⭐ [學術 AI 講師：在 Threads 找正在問論文問題的人](../cases/threads-thesis-patrol.md)  
-  學術 AI 講師、研究生社群經營者：想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。
 - ⭐ [講師：把演講錄音變成逐字稿與內容素材](../cases/talk-recording-to-transcript.md)  
   講師、作家：Teams 線上演講結束後，需要逐字稿、摘要，還有後續可以發文的內容素材。
+- ⭐ [學術 AI 講師：在 Threads 找正在問論文問題的人](../cases/threads-thesis-patrol.md)  
+  學術 AI 講師、研究生社群經營者：想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。
 - [博士生：盤點自己的資料，找出可行的論文題目](../cases/phd-topic-scan.md)  
   博士生：想找一個能跟合作機構接軌、有學術價值又做得出來的論文題目。
 - 🧪 [老師：備課與評量規準](../scenarios/lesson-plan-rubric.md)  

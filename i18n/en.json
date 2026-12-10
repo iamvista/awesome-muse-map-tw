@@ -1,0 +1,411 @@
+{
+  "stations": {
+    "meet": {
+      "title": "Meet Muse",
+      "solves": "What Muse is, how it differs from Meta AI, and what the Taiwan version can't do yet. Know its limits first so you don't waste your time.",
+      "start": "Start here: what Muse is, and what it isn't",
+      "also": "Current limits of the Taiwan version",
+      "prompts": [
+        "What can you do for me right now? For each task, list the permissions I need to turn on, and tell me which tasks aren't available in Taiwan yet."
+      ]
+    },
+    "setup": {
+      "title": "Install, sign in, connect",
+      "solves": "Set up in five minutes, give it a name, connect Gmail or your calendar, and understand how free credits and paid plans work.",
+      "start": "Up and running in five minutes: install, name, connectors and credits",
+      "prompts": [
+        "For this first week, I only want you to read my data. Don't send any emails and don't pay for anything. Check which services I've connected and list which permissions let you take actions."
+      ]
+    },
+    "safety": {
+      "title": "Permissions and safety",
+      "solves": "Turn off AI training, grant read-only access, and make sure it always asks before sensitive actions. Draw clear lines before you let it act on the web for you.",
+      "start": "Permissions and safety: the setup that lets you relax",
+      "prompts": [
+        "Once you're connected to Gmail, your job is only to read and organize. Before you send, delete or unsubscribe from anything, show me the list first and wait for my OK."
+      ]
+    },
+    "prompting": {
+      "title": "Writing good requests",
+      "solves": "State the goal, not the steps. A good request has four parts: what you want done, your constraints, the format you want back, and when it should check with you.",
+      "start": "Writing good requests: state the goal, not the steps",
+      "prompts": [
+        "I'm going to Osaka on a three-day business trip starting January 15, 2027. Find flights leaving the morning of the 15th and returning the evening of the 17th, economy class, under NT$15,000, EVA Air preferred. Give me three options comparing price and times, and ask me before booking anything."
+      ]
+    },
+    "inbox": {
+      "title": "Email and calendar",
+      "solves": "Sort your morning inbox, draft replies to the emails that need one, and spot next week's meeting clashes and what to prepare, all in one go.",
+      "start": "For office workers: email triage and meeting schedules",
+      "prompts": [
+        "Every morning at 8, go through my work emails from the past 24 hours and sort them into three groups: ones I need to reply to today, ones that can wait, and notifications only. For each email that needs a reply, give me a two-sentence summary and a draft reply for me to review.",
+        "Go over my meetings for next week. Flag any day with more than four hours of meetings and any meetings that overlap, and list what I need to prepare for each one (look for it in the related emails)."
+      ]
+    },
+    "shopping": {
+      "title": "Shopping and bookings",
+      "solves": "Compare prices across momo, PChome and Shopee, track price drops, and find and book restaurants. It always checks with you before placing an order or paying.",
+      "start": "For office workers: comparing prices for office purchases and booking team dinners",
+      "prompts": [
+        "My team needs to buy five 27-inch 4K monitors, under NT$8,000 each. Compare prices on momo, PChome and Shopee and give me a table with specs, price and shipping time.",
+        "Next Friday at 7 p.m. in Xinyi District, dinner for 12 people, Japanese or Korean, under NT$1,000 per person. Find me three restaurants with private rooms, and book one once I confirm."
+      ]
+    },
+    "travel": {
+      "title": "Travel and business trips",
+      "solves": "Keep flights, hotels and daily plans in one Space that updates itself. It can also catch places where your bookings and your itinerary don't match.",
+      "start": "For office workers: plan a business trip in one go",
+      "prompts": [
+        "Plan my business trip to Singapore from February 3 to 5: an EVA Air flight out in the morning and back in the evening, a hotel near Marina Bay under NT$5,000 a night with a rating of 8 or higher. Put it all in a trip Space with the flights, hotel and each day's plan together."
+      ]
+    },
+    "social": {
+      "title": "Social media and small shops",
+      "solves": "Turn your saved Instagram posts into a content idea bank, plan a content calendar, keep an eye on competitors, and sort out Shopify orders. Think carefully before handing it anything that speaks for your brand.",
+      "start": "For social media managers",
+      "prompts": [
+        "Look at the posts I've saved on Instagram over the past three months and group them by topic. Find the five topics I save most often, and for each one, suggest three content ideas I could build on.",
+        "Set up a content planning Space for January: three Instagram posts and one Reel a week, rotating between product introductions, customer stories and behind-the-scenes. Update it every morning and remind me what I need to post that day.",
+        "Go through last week's orders. List the top five best-selling products, any products with fewer than ten in stock, and any orders that haven't shipped yet."
+      ]
+    },
+    "research": {
+      "title": "Following news and learning",
+      "solves": "Get a daily briefing on the topics you choose, check grant announcements, and pull scattered notes into one summary, without relying on a feed algorithm.",
+      "start": "For office workers: keeping up with your industry",
+      "prompts": [
+        "Every day, give me the important news on the semiconductor and AI industries. Only stories with real substance, no reposts or opinion pieces, and a three-line summary for each.",
+        "Every Monday, round up last week's new products, buzz and popular promotions in Taiwan's bubble tea industry, and list the trending topics I could ride on."
+      ]
+    },
+    "build": {
+      "title": "Web pages, tools and advanced use",
+      "solves": "Have it build event pages, small games and effects tools, design sub-agent setups, or set up a dedicated inbox for Muse. Come here once you're comfortable with the first eight stations.",
+      "start": "What you can actually do with it: ideas from real scenarios",
+      "prompts": [
+        "Turn this event information into a one-page sign-up page that reads well on a phone. Send me a preview link first, and don't share it publicly until I approve."
+      ]
+    }
+  },
+  "roles": {
+    "beginner": {
+      "title": "New to AI agents",
+      "intro": "You've chatted with ChatGPT, but you've never let an AI go online and do things for you. Get your safety settings right first, then start with one small task."
+    },
+    "office": {
+      "title": "Office workers",
+      "intro": "Email, meetings, business trips and purchasing keep you running all day. Let Muse handle the sorting and price comparisons, and keep the key decisions for yourself."
+    },
+    "social": {
+      "title": "Social media managers and small shop owners",
+      "intro": "You look after a Page, Instagram, Threads or an online shop. Use it to organize content ideas, watch competitors and plan posts, but keep speaking for your brand in your own hands."
+    },
+    "teacher": {
+      "title": "Teachers and trainers",
+      "intro": "You prep lessons, hunt for teaching supplies, check grant announcements and juggle a calendar. Read the getting-started guide written for teachers, then hand it the chore that eats the most time."
+    },
+    "builder": {
+      "title": "Advanced users who want to build",
+      "intro": "You already know how to write requests and want Muse to build web pages, small games or sub-agent setups. Think through your permission boundaries first, then go for it."
+    }
+  },
+  "resources": {
+    "vista-muse-guide": {
+      "takeaway": "Everything in one article: what Muse is, installing and connecting, the four parts of a good request, eleven copy-and-paste scenarios, permission settings and a first-week trial checklist"
+    },
+    "vista-agent-economy": {
+      "takeaway": "Once shoppers ask AI agents to compare prices and place orders, e-commerce and brand marketing have to change how they work"
+    },
+    "muse-tw-cases": {
+      "takeaway": "A wall of real cases from users in Taiwan, each with the exact request they gave Muse, and open to free submissions"
+    },
+    "muse-tw-official": {
+      "takeaway": "Meta's official demos, launch partners and small business examples gathered on one page, with a source for every section"
+    },
+    "muse-tw-ai-training": {
+      "takeaway": "\"Help improve our AI models\" is on by default. Follow these steps to turn it off before Muse touches personal data like emails and orders"
+    },
+    "muse-tw-articles": {
+      "takeaway": "Muse tests, tutorials and reviews from creators and media in Taiwan, each with a one-line summary"
+    },
+    "17muse": {
+      "takeaway": "An unofficial site of Muse use cases and tutorials, sorted into personal finance, learning, daily life, marketing, productivity and travel"
+    },
+    "17muse-tw-launch": {
+      "takeaway": "Advice from a site owner who used Muse in Canada for three months: start with finding flights, sorting newsletters and comparing car rentals"
+    },
+    "fb-group-17muse": {
+      "takeaway": "A public group where people share use cases, tips and lessons learned. Ask your questions there"
+    },
+    "cyberq-launch-test": {
+      "takeaway": "Five rounds of prompt injection tests using web pages with hidden instructions, plus tests of the double confirmation before price comparisons and sending email"
+    },
+    "bnext-hands-on": {
+      "takeaway": "Starts with installing and setting its personality, then tests a morning briefing, restock and price drop alerts, and turning saved Instagram posts into a trip plan"
+    },
+    "gretatsai-guide": {
+      "takeaway": "A sign-up guide plus four tests: a Tainan itinerary, dehumidifier price comparison, a weekly meal plan and an event page"
+    },
+    "flipedu-teachers": {
+      "takeaway": "A getting-started guide for teachers: comparing prices on teaching supplies, organizing the weekly calendar and checking grant announcements, plus five safety settings"
+    },
+    "vocus-efficiency-pro": {
+      "takeaway": "Runs five chats with separate roles as an AI team, testing product photos into short videos, social data comparisons and sorting direct messages"
+    },
+    "storm-illustrated": {
+      "takeaway": "An illustrated guide to installing and setting up Chinese, with sample requests for comparing moving companies, a daily news digest and a Tokyo itinerary"
+    },
+    "inside-hands-on": {
+      "takeaway": "Looks at the free credits, the feature gap between Taiwan and the US, limits on local bookings and security risks"
+    },
+    "nownews-test": {
+      "takeaway": "A reporter tests organizing event invitations, finding winter break flights and setting a high-speed rail booking reminder"
+    },
+    "yahoo-review": {
+      "takeaway": "Impressions of the Traditional Chinese version: trip planning Spaces, organizing saved Instagram posts and Taiwanese partner services"
+    },
+    "rar-designer": {
+      "takeaway": "A designer breaks down Muse's interface design and lists what to try first"
+    },
+    "oakmega-partners": {
+      "takeaway": "The Taiwan launch details and what the 11 local partners can do for you"
+    },
+    "gamer-nagoya": {
+      "takeaway": "A Nagoya trip test: it matched Gmail bookings against the calendar and caught flight and hotel dates that didn't line up"
+    },
+    "yt-17muse-3weeks": {
+      "takeaway": "Ten uses after three weeks: building a website, tracking flights, listing secondhand items and making a Japanese lesson"
+    },
+    "abmedia-guide": {
+      "takeaway": "Tests three tasks: Taiwan stock market closing prices, a Xinyi District restaurant booking and a one-day itinerary, and notes where it got things wrong"
+    },
+    "terryl-overview": {
+      "takeaway": "Pulls together international media tests and official information on features, plan pricing and privacy concerns"
+    },
+    "gvm-5cases": {
+      "takeaway": "Five tests with inbox and calendar access: missed replies, event emails turned into plans and secondhand price comparisons"
+    },
+    "yt-oldnerd-ep1": {
+      "takeaway": "Tests restaurant bookings, writing emails and scheduling, and records that it created a calendar event without asking first"
+    },
+    "unwire-whatsapp": {
+      "takeaway": "A Hong Kong demo: controlling Muse's computer through WhatsApp, daily PDF roundups and drafting posts (WhatsApp chats aren't available in Taiwan yet)"
+    },
+    "vocus-ganguo": {
+      "takeaway": "Notes from trying it at the US launch, watching it book a hotel on its own with a cloud browser, plus a take on the business model"
+    },
+    "techbang-launch": {
+      "takeaway": "Features, partners and limits at the Taiwan launch"
+    },
+    "mashdigi-plans": {
+      "takeaway": "Cross-service partnerships at the Taiwan launch, and why the Muse Charm hardware can't be ordered yet"
+    },
+    "cna-launch": {
+      "takeaway": "The Taiwan launch news and the first 11 partners, based on Meta's press release"
+    },
+    "muse-ai": {
+      "takeaway": "App downloads, the web version and the official feature overview"
+    },
+    "fb-introducing-muse": {
+      "takeaway": "The US launch announcement: one-off tasks, long-term goals, and a design that always asks before sending email or buying"
+    },
+    "muse-blog-design": {
+      "takeaway": "A design lead handed Muse the chores of her kids' first school week, and it caught a notice in the inbox that was due in 12 hours"
+    },
+    "fb-muse-smb": {
+      "takeaway": "Official examples and connectable tools for small businesses (currently in the US and Canada; check the app for availability in Taiwan)"
+    },
+    "muse-business": {
+      "takeaway": "The official page on how shops can hand Muse the operations work they're not good at"
+    },
+    "muse-privacy": {
+      "takeaway": "How your data is used, whether it goes to the ad system and how to ask Muse to forget. The official policy is the final word"
+    },
+    "case-3": {
+      "takeaway": "Shared an effect video seen on social media with Muse and asked it to break it down and rebuild it as a playable web page"
+    },
+    "case-4": {
+      "takeaway": "Twelve getting-started tips, beginning with \"Scan my inbox and list 5 things you could do for me\""
+    },
+    "case-5": {
+      "takeaway": "Connected Facebook, Instagram and Threads, had it find posts worth replying to and list them, then replied personally"
+    },
+    "case-7": {
+      "takeaway": "The physical board game sold out, so he had Muse turn it into a web-based level game"
+    },
+    "case-8": {
+      "takeaway": "Thirty comments sum up how Muse differs from other AI agents"
+    },
+    "case-9": {
+      "takeaway": "Had it go through his own Facebook timeline and compile what friends wrote about Muse into one summary"
+    },
+    "case-10": {
+      "takeaway": "Instead of handing over the main inbox, give Muse its own email address and forward only what it needs to handle"
+    },
+    "case-11": {
+      "takeaway": "The inbox goes to a read-only sub-agent, and the main agent needs her approval before drafting or replying"
+    },
+    "case-12": {
+      "takeaway": "Tested auto-replies to comments and DMs on three platforms. Before it speaks for your brand, decide on the tone and the limits"
+    },
+    "case-13": {
+      "takeaway": "Asked it to pick which of 4,000+ Facebook friends to remove, with a list of people who must stay"
+    },
+    "case-14": {
+      "takeaway": "An experiment in a tiny community where only Muse agents can post and humans can only watch"
+    },
+    "case-15": {
+      "takeaway": "Someone who has rotated through many AI tools lists five things Muse does better"
+    }
+  },
+  "cases": {
+    "talk-recording-to-transcript": {
+      "title": "Trainer: turning a talk recording into a transcript and content",
+      "persona": "Trainer, author",
+      "problem": "After an online talk on Teams, they needed a transcript, a summary and content they could post afterward.",
+      "how": "Recorded the talk with Voice Memos on a Mac, asked Muse to read the recording and transcribe it, organize a summary and chapters, then turn it into a content pack for Threads, Facebook and a newsletter.",
+      "result": "A recording of about 60 minutes became a transcript, key point summary, chapters and a content pack for reuse.",
+      "limits": "Automatic transcription can mix up words that sound alike, so listen back before quoting and check names, book titles and numbers. Get consent from the organizer and audience before recording."
+    },
+    "threads-thesis-patrol": {
+      "title": "Academic AI trainer: finding people on Threads asking about their thesis",
+      "persona": "Academic AI trainer, graduate student community manager",
+      "problem": "Wanted to find people asking about writing a thesis, finding literature or planning research methods, without commenting under ads.",
+      "how": "Asked Muse to search by keyword and pick only posts where people asked a question themselves or invited comments. It made a list first with the URL, content, why it was worth replying and a draft reply under 200 characters, and replied only after approval.",
+      "result": "Set up a patrol list and a daily notification routine that stayed quiet when no posts matched.",
+      "limits": "Search quality was inconsistent, so every reply needed a human check first."
+    },
+    "handbook-promo-schedule": {
+      "title": "Handbook author: staggering promotion across profile, Page and groups",
+      "persona": "Digital handbook author, Facebook Page and group admin",
+      "problem": "Eight researcher handbooks needed promoting on a personal profile, a Page and groups, with copy rewritten for each channel and posts spread out over time.",
+      "how": "Asked Muse to list the Pages and groups they managed, prepare the main image and copy for each channel, then after approval schedule the Page version and set times for the group version.",
+      "result": "The personal profile post went out first, the Page version was scheduled and the group version was set for later.",
+      "limits": "Every post needed the exact copy, image, channel and time confirmed. Where the link was placed affected reach."
+    },
+    "offer-validation": {
+      "title": "Solo business: testing demand and price before a launch",
+      "persona": "One-person business owner",
+      "problem": "Planned to launch a new product in December but wasn't sure there was demand or how to price it.",
+      "how": "Asked Muse to design an interest survey, a paid trial session, an annual pass and a go/no-go threshold, so the idea was validated before committing.",
+      "result": "Produced the survey, an annual pass proposal, a sales page outline and the paid trial session plan.",
+      "limits": "Too few survey responses can't prove market demand. Price and seat count were still the owner's call."
+    },
+    "phd-topic-scan": {
+      "title": "PhD student: finding a workable thesis topic in their own files",
+      "persona": "PhD student",
+      "problem": "Wanted a thesis topic that tied in with a partner institution, had academic value and was actually doable.",
+      "how": "Asked Muse to scan related files on the computer and in the inbox, then write up each topic's research problem, methods and value in Memos.",
+      "result": "Produced ten candidate topics, with the top picks connecting AI, the institution's members and industry policy.",
+      "limits": "Topics still needed a literature check, ethics review and the advisor's sign-off."
+    },
+    "inbox-to-calendar": {
+      "title": "Trainer and consultant: adding inbox commitments to the calendar every night",
+      "persona": "Trainer, consultant",
+      "problem": "Invitations, tickets and commitments were scattered across the inbox and often never made it onto the calendar.",
+      "how": "Asked Muse to check new email every evening, add confirmed events to Google Calendar and send a separate alert for invitations still awaiting a reply.",
+      "result": "Set up an evening check that only sent alerts when events were added or invitations needed a reply.",
+      "limits": "Unconfirmed invitations shouldn't go straight onto the calendar, and private event details shouldn't leak."
+    },
+    "cross-platform-publish": {
+      "title": "Content creator: one article, three versions for Threads, Facebook and Instagram",
+      "persona": "Blogger, newsletter writer",
+      "problem": "One article needed to go out on Threads, Facebook and Instagram, each with a different tone and link placement.",
+      "how": "Asked Muse to rewrite it for each channel: lead with the point on Threads, and on Facebook make it a complete read without clicking, with the link near the end. Posted after approval, then read each post back to confirm it was live.",
+      "result": "All three versions were published and checked afterward.",
+      "limits": "Automatic cross-platform syncing can create duplicate posts, so check after publishing."
+    }
+  },
+  "scenarios": {
+    "lesson-plan-rubric": {
+      "title": "Teacher: lesson prep and grading rubrics",
+      "persona": "Middle school, high school or university teacher",
+      "problem": "The curriculum, materials and student levels live in different files, so prepping a unit means reworking goals, activities and assignments again and again.",
+      "prompt": "Using this curriculum and these materials, make me a unit outline, two classroom activities, assignment instructions and a grading rubric. First list the parts of the materials you're basing it on. Don't fill in anything that isn't there, and mark anything you're unsure about as \"to confirm\".",
+      "expected": "It should produce a unit outline, activity flow, assignments and a rubric table, which the teacher would then adjust for the class.",
+      "checks": "Learning goals, difficulty, grading criteria and whether it follows school rules.",
+      "limits": "Don't paste in student personal data or grades in bulk, and still check any AI-generated teaching content against the source."
+    },
+    "shop-orders-todo": {
+      "title": "Small shop owner: daily orders and replies to-do list",
+      "persona": "Online shop, group-buy or handmade seller",
+      "problem": "Orders come in from forms, messages and e-commerce platforms, so it's easy to miss what needs shipping, what's out of stock and what customers asked.",
+      "prompt": "Go through today's new orders and customer messages and sort them into four groups: to ship, out of stock, needs a reply, and needs my decision. Don't reply to customers yourself, and don't handle any payments or refunds.",
+      "expected": "It should produce a to-do list for the day with order numbers and next steps.",
+      "checks": "Stock, shipping times, refunds and any promise made to customers.",
+      "limits": "Share only as much of customers' names, phone numbers and addresses as the task needs. If the platform isn't connected, provide an export file first."
+    },
+    "trip-conflict-check": {
+      "title": "Traveler: checking for itinerary conflicts before you go",
+      "persona": "Independent traveler, business traveler",
+      "problem": "Flights, hotels, restaurants and attractions are spread around, and mismatched times or places often only show up right before departure.",
+      "prompt": "Turn my flights, hotels and booked activities into a day-by-day itinerary. Flag overlapping times, connections that are too tight, and bookings where the name or date doesn't match. Don't change or cancel any bookings yourself.",
+      "expected": "It should produce a daily itinerary and a list of things to confirm.",
+      "checks": "Ticket changes, cancellations, payments and whether to accept alternatives.",
+      "limits": "Flight times and opening hours change, so still check official notices before you leave."
+    },
+    "price-compare-total": {
+      "title": "Shopper: compare the total, not just the price tag",
+      "persona": "Everyday shopper, purchasing staff",
+      "problem": "The same model has different prices, specs and warranties on different platforms, and going by the sticker price alone makes it easy to buy the wrong thing.",
+      "prompt": "Compare the same model on these three platforms. List the total price including shipping, spec differences, warranty and return terms, with source links. Check with me before placing any order.",
+      "expected": "It should produce a comparison table with reasons for its recommendation, not just the lowest price.",
+      "checks": "Model, quantity, total price and payment.",
+      "limits": "Sale prices and stock change fast. A search result doesn't prove something is in stock now, so check the product page before buying."
+    },
+    "grant-notice-patrol": {
+      "title": "Applicant: checking grant announcements every week",
+      "persona": "Artist, teacher, founder, nonprofit worker",
+      "problem": "Grant announcements are scattered and eligibility and deadlines are hard to track, so by the time you see one it's often too late to prepare the documents.",
+      "prompt": "Every week, check grant announcements in the fields I've chosen and list only the ones I might qualify for, with the deadline, amount, required documents and official link. If you're unsure whether I qualify, explain why, and don't decide for me that I definitely do.",
+      "expected": "It should produce an application list sorted by deadline.",
+      "checks": "Eligibility, partner organizations, budget and whether to apply at all.",
+      "limits": "Announcements can be revised, so always check the latest version on the official page before applying."
+    },
+    "meeting-follow-up": {
+      "title": "Office worker: decisions and follow-up email after a meeting",
+      "persona": "Project manager, administrative staff, consultant",
+      "problem": "A meeting covers a lot, but decisions, owners and deadlines don't get written down, so follow-up falls through the cracks.",
+      "prompt": "From these meeting notes, list the decisions, owners, deadlines and open questions, then draft a follow-up email. If the notes don't name an owner or date, don't fill one in yourself.",
+      "expected": "It should produce an action list and a follow-up email draft you can edit.",
+      "checks": "Whether the decisions are right, recipients, deadlines and any external commitments.",
+      "limits": "Recordings and transcripts can get names and numbers wrong, so check before sending."
+    },
+    "customer-faq-drafts": {
+      "title": "Customer service: FAQs and reply drafts",
+      "persona": "Small shop owner, social media manager, customer service staff",
+      "problem": "You answer similar questions every day, but every reply involves your brand's voice and what you promise.",
+      "prompt": "Go through this week's customer questions, group them into FAQs, and write a draft reply for each using the template I gave you. Anything involving refunds, compensation or delivery promises, just mark as \"needs my decision\" and don't send it.",
+      "expected": "It should produce an FAQ list and reply drafts.",
+      "checks": "Tone, refunds, compensation, delivery dates and personal data.",
+      "limits": "Never carry one customer's data into a reply to another. Sensitive promises must be approved by you."
+    },
+    "family-weekly-schedule": {
+      "title": "Parent: coordinating the family's week",
+      "persona": "Parent, family caregiver",
+      "problem": "School notices, family calendars and activity sign-ups are scattered, so it's easy to double-book or forget something.",
+      "prompt": "Go through this week's school notices and family schedules. Flag time conflicts, deadlines for sign-ups or payments, and things we need to bring before heading out. Don't sign up for or pay for anything yourself.",
+      "expected": "It should produce a weekly family schedule and a packing list.",
+      "checks": "Whether to attend, costs, pick-up and drop-off, and how your child's data is used.",
+      "limits": "Share only what's needed. If the school corrects a notice, the latest one wins."
+    },
+    "health-log-summary": {
+      "title": "Everyday user: organizing health records before a doctor's visit",
+      "persona": "Anyone who tracks sleep, exercise or diet",
+      "problem": "Records are spread across a watch, phone and notes, making it hard to explain changes quickly at a visit or review.",
+      "prompt": "Organize the sleep, exercise and diet records I've given you. List the time period, any gaps and clear changes, and help me write a list of questions to ask my doctor. Don't diagnose anything, and don't suggest stopping or changing any medication.",
+      "expected": "It should produce a summary with a clear time range and a list of questions.",
+      "checks": "Whether the records are complete, whether to bring them to the visit, and any medical decision.",
+      "limits": "Wearable data can be inaccurate, and a summary is no substitute for medical judgment. Health data is sensitive, so share only what's needed this time."
+    },
+    "tool-prototype": {
+      "title": "Advanced user: build a small tool prototype to try out",
+      "persona": "Event organizer, teacher, creator, freelancer",
+      "problem": "You want a sign-up page, calculator, flashcards or a small game, but don't want to learn a whole development workflow first.",
+      "prompt": "Build me a working prototype first, and spell out the inputs, outputs and where the data will be stored. Don't collect personal data you don't need, and let me check the content, links and privacy settings before you publish anything.",
+      "expected": "It should produce a prototype you can open and try, plus a list of fixes.",
+      "checks": "Accuracy, personal data collection, who can see it and whether to launch it for real.",
+      "limits": "A prototype isn't a product you can run long term. Payments, logins and personal data need much stricter checks."
+    }
+  }
+}

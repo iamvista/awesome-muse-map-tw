@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 04 信件與行事曆
 
 每天早上的信件分類、需要回的先寫草稿、下週會議撞期與該準備的東西，一次整理好。

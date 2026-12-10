@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 社群經營者與小店老闆的 Muse 路線
 
 要顧粉專、Instagram、Threads 或網路小店。用它整理選題、追同業、排內容，品牌發聲還是自己來。
@@ -27,16 +27,16 @@
 
 IG 收藏變選題庫、內容行事曆、同業追蹤、Shopify 訂單整理。代表品牌發聲的事，要想清楚再交給它。
 
-- ⭐ [學術 AI 講師：在 Threads 找正在問論文問題的人](../cases/threads-thesis-patrol.md)  
-  學術 AI 講師、研究生社群經營者：想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。
 - ⭐ [講師：把演講錄音變成逐字稿與內容素材](../cases/talk-recording-to-transcript.md)  
   講師、作家：Teams 線上演講結束後，需要逐字稿、摘要，還有後續可以發文的內容素材。
-- [一人公司：推新產品前，先驗證需求與價格](../cases/offer-validation.md)  
-  一人公司經營者：12 月想推出新產品，但不確定有沒有需求、價格該怎麼訂。
+- ⭐ [學術 AI 講師：在 Threads 找正在問論文問題的人](../cases/threads-thesis-patrol.md)  
+  學術 AI 講師、研究生社群經營者：想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。
 - [內容創作者：一篇文章，改寫成 Threads、Facebook、Instagram 三種版本](../cases/cross-platform-publish.md)  
   部落格作者、電子報作者：一篇文章要發到 Threads、Facebook、Instagram，各平臺的語氣和連結位置都不一樣。
 - [手冊作者：同一批商品，在塗鴉牆、專頁、社團錯開推廣](../cases/handbook-promo-schedule.md)  
   數位手冊作者、Facebook 專頁與社團管理者：八本研究者手冊要在個人塗鴉牆、粉絲專頁、社團推廣，文案要依渠道改寫，時間也要錯開。
+- [一人公司：推新產品前，先驗證需求與價格](../cases/offer-validation.md)  
+  一人公司經營者：12 月想推出新產品，但不確定有沒有需求、價格該怎麼訂。
 - 🧪 [小店老闆：每天的訂單與待回覆清單](../scenarios/shop-orders-todo.md)  
   網路小店、團購或手作賣家：訂單來自表單、訊息與電商平臺，容易漏掉待出貨、缺貨與客人的問題。
 - 🧪 [客服人員：整理常見問題與回覆草稿](../scenarios/customer-faq-drafts.md)  
@@ -54,10 +54,10 @@ IG 收藏變選題庫、內容行事曆、同業追蹤、Shopify 訂單整理。
 
 每天整理你指定主題的新聞、巡補助公告、把散落各處的心得彙整成一份，不受動態消息演算法左右。
 
-- ⭐ [學術 AI 講師：在 Threads 找正在問論文問題的人](../cases/threads-thesis-patrol.md)  
-  學術 AI 講師、研究生社群經營者：想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。
 - ⭐ [講師：把演講錄音變成逐字稿與內容素材](../cases/talk-recording-to-transcript.md)  
   講師、作家：Teams 線上演講結束後，需要逐字稿、摘要，還有後續可以發文的內容素材。
+- ⭐ [學術 AI 講師：在 Threads 找正在問論文問題的人](../cases/threads-thesis-patrol.md)  
+  學術 AI 講師、研究生社群經營者：想找到正在問寫論文、找文獻、構思研究方法的人，但不想跑去廣告文底下留言。
 - [一人公司：推新產品前，先驗證需求與價格](../cases/offer-validation.md)  
   一人公司經營者：12 月想推出新產品，但不確定有沒有需求、價格該怎麼訂。
 - 🧪 [申請者：每週巡補助公告](../scenarios/grant-notice-patrol.md)  

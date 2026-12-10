@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 讲师与顾问：每晚把信箱里的约定加进行事历
 
 Vista Cheng（郑纬筌） · 2026-12-10　｜　站别：[04 信件与行事历](../stations/04-inbox.md)、[02 权限与安全](../stations/02-safety.md)
@@ -25,4 +25,4 @@ Vista Cheng（郑纬筌） · 2026-12-10　｜　站别：[04 信件与行事历
 
 ---
 
-你也有类似的用法吗？[30 秒投稿](https://tally.so/r/LDb8lj?src=case-inbox-to-calendar)　｜　[全部实战案例](../CASES.md)　｜　[回地图首页](../README.md)
+你也有类似的用法吗？[30 秒投稿](https://tally.so/r/LDb8lj?src=case-inbox-to-calendar-cn)　｜　[全部实战案例](../CASES.md)　｜　[回地图首页](../README.md)

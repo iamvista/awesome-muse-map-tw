@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 08 追踪资讯与学习
 
 每天整理你指定主题的新闻、巡补助公告、把散落各处的心得汇整成一份，不受动态消息演算法左右。
@@ -21,10 +21,10 @@
 
 每则都写清楚身分、问题、交办方式、结果与限制。
 
-- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
-  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
 - ⭐ [讲师：把演讲录音变成逐字稿与内容素材](../cases/talk-recording-to-transcript.md)  
   讲师、作家：Teams 线上演讲结束后，需要逐字稿、摘要，还有后续可以发文的内容素材。
+- ⭐ [学术 AI 讲师：在 Threads 找正在问论文问题的人](../cases/threads-thesis-patrol.md)  
+  学术 AI 讲师、研究生社群经营者：想找到正在问写论文、找文献、构思研究方法的人，但不想跑去广告文底下留言。
 - [一人公司：推新产品前，先验证需求与价格](../cases/offer-validation.md)  
   一人公司经营者：12 月想推出新产品，但不确定有没有需求、价格该怎么订。
 - [博士生：盘点自己的资料，找出可行的论文题目](../cases/phd-topic-scan.md)  
@@ -68,7 +68,7 @@
 
 ## 你有这一站的用法吗？
 
-贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-research)。教学、实测、踩雷心得都欢迎。
+贴一个网址就能投稿：[30 秒投稿表单](https://tally.so/r/LDb8lj?src=station-research-cn)。教学、实测、踩雷心得都欢迎。
 
 ---
 

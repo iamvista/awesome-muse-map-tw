@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 博士生：盤點自己的資料，找出可行的論文題目
 
 Vista Cheng（鄭緯筌） · 2026-12-10　｜　站別：[08 追蹤資訊與學習](../stations/08-research.md)

@@ -1,4 +1,4 @@
-<!-- 本檔由 scripts/build.mjs 產生，請改 data/ 或 templates/ 再執行 build -->
+<!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
 # 想做工具的進階玩家的 Muse 路線
 
 已經會下指令，想讓 Muse 做網頁、小遊戲，或設計子代理分工。先把權限界線想清楚，再放手玩。

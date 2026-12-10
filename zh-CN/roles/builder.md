@@ -1,4 +1,4 @@
-<!-- 本档由 scripts/build.mjs 产生，请改 data/ 或 templates/ 再执行 build -->
+<!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
 # 想做工具的进阶玩家的 Muse 路线
 
 已经会下指令，想让 Muse 做网页、小游戏，或设计子代理分工。先把权限界线想清楚，再放手玩。
@@ -55,4 +55,4 @@ IG 收藏变选题库、内容行事历、同业追踪、Shopify 订单整理。
 
 ---
 
-[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-builder)
+[回地图首页](../README.md)　｜　[投稿你的用法](https://tally.so/r/LDb8lj?src=role-builder-cn)

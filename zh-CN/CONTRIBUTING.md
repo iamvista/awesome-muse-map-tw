@@ -4,7 +4,7 @@
 
 ## 方式一：30 秒投稿表单（推荐）
 
-[填投稿表单](https://tally.so/r/LDb8lj?src=contributing)，必填只有网址和名字，不用登入。适合：
+[填投稿表单](https://tally.so/r/LDb8lj?src=contributing-cn)，必填只有网址和名字，不用登入。适合：
 
 - 你自己写的 Muse 教学、实测心得、影片
 - 你用 Muse 做出来的网页、工具或成品

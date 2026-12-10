@@ -1,10 +1,10 @@
 # 臺灣 Muse 學習資源地圖
 
+{{HEADER}}
+
 Meta 的個人 AI 代理 Muse 在 2026 年 12 月 10 日開放臺灣使用。裝好之後要叫它做什麼？這張地圖把臺灣使用者寫的教學、實測、案例與官方資料，排成從認識、安全設定到進階玩法的十站路線，每一站都附上可以直接照抄的說法。
 
 {{STATS}}
-
-[English](en/README.md) ｜ [日本語](ja/README.md) ｜ [简体中文](zh-CN/README.md)
 
 > 本地圖不是 Meta 官方資源，跟 Meta 沒有合作關係。Muse、Meta 是 Meta Platforms, Inc. 的商標，實際功能與方案以 [muse.ai](https://muse.ai/) 官方說明為準。
 
