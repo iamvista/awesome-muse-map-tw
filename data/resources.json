@@ -29,6 +29,23 @@
     "featured": true
   },
   {
+    "id": "vista-duet-muse-dots-compare",
+    "kind": "article",
+    "title": "訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學",
+    "url": "https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide",
+    "author": "Vista Cheng（鄭緯筌）",
+    "source": "vista.tw",
+    "date": "2026-12-11",
+    "stations": [
+      "meet"
+    ],
+    "roles": [
+      "beginner",
+      "office"
+    ],
+    "takeaway": "文末把 Muse、Claude Duet、ChatGPT Dots 放在一起比：誰能用、要付多少、連得到什麼、各自擅長什麼"
+  },
+  {
     "id": "vista-agent-economy",
     "kind": "article",
     "title": "代理人經濟崛起，翻轉電商行銷",

@@ -9,14 +9,14 @@ Follow the stations in this order:
 
 What Muse is, how it differs from Meta AI, and what the Taiwan version can't do yet. Know its limits first so you don't waste your time.
 
+- [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=en)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-11: The final section compares Muse, Claude Duet and ChatGPT Dots: who can use them, what they cost, what they connect to, and what each does best
 - ⭐ [台灣 Muse 應用案例網](https://muse.atmarketing.tw/)  
   圭話行銷（何佳勳） · muse.atmarketing.tw · 2026-12-10: A wall of real cases from users in Taiwan, each with the exact request they gave Muse, and open to free submissions
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=en)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10: Everything in one article: what Muse is, installing and connecting, the four parts of a good request, eleven copy-and-paste scenarios, permission settings and a first-week trial checklist
 - [大家寫的 Muse 文章彙整](https://muse.atmarketing.tw/articles)  
   圭話行銷（何佳勳） · 台灣 Muse 應用案例網 · 2026-12-10: Muse tests, tutorials and reviews from creators and media in Taiwan, each with a one-line summary
-- [台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理](https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent)  
-  Mia · INSIDE · 2026-12-10: Looks at the free credits, the feature gap between Taiwan and the US, limits on local bookings and security risks
 
 ### 2. [01 Install, sign in, connect](../stations/01-setup.md)
 

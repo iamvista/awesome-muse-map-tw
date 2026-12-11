@@ -15,7 +15,7 @@ What Muse is, how it differs from Meta AI, and what the Taiwan version can't do 
 >
 > Example from this map
 
-## Resources for this station (15)
+## Resources for this station (16)
 
 ### Guides and roundups
 
@@ -39,6 +39,11 @@ What Muse is, how it differs from Meta AI, and what the Taiwan version can't do 
   設計師 Riven · RAR 設計攻略 · 2026-12-10: A designer breaks down Muse's interface design and lists what to try first
 - [終極的商業化 AI 助理 : Meta Muse Agent](https://vocus.cc/article/6aa21b5cfd89780001fd04ad)  
   甘果 · 方格子 · 2026-09-10: Notes from trying it at the US launch, watching it book a hotel on its own with a cloud browser, plus a take on the business model
+
+### Perspectives
+
+- [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=en)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-11: The final section compares Muse, Claude Duet and ChatGPT Dots: who can use them, what they cost, what they connect to, and what each does best
 
 ### Communities and case sites
 

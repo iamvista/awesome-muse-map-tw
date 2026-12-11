@@ -259,6 +259,9 @@
     },
     "chengbar-autocad-area-label": {
       "takeaway": "Handed Muse a set of old AutoLISP samples to pull out the design rules, then iterated through 14 versions in conversation to build an area-labeling routine for AutoCAD / LT 2024 and later that converts to square meters, ping and cai, with the dialog box and a tutorial video done along the way"
+    },
+    "vista-duet-muse-dots-compare": {
+      "takeaway": "The final section compares Muse, Claude Duet and ChatGPT Dots: who can use them, what they cost, what they connect to, and what each does best"
     }
   },
   "cases": {

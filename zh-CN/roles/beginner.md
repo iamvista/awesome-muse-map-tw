@@ -9,14 +9,14 @@
 
 Muse 是什么、跟 Meta AI 差在哪、台湾版还不能做什么。先知道它的边界，才不会白忙。
 
+- [订阅 Claude 就能用的 Claude Duet，现在正式对台湾开放了：上班族、接案者与小老板的上手教学](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
+  Vista Cheng（郑纬筌） · vista.tw · 2026-12-11：文末把 Muse、Claude Duet、ChatGPT Dots 放在一起比：谁能用、要付多少、连得到什么、各自擅长什么
 - ⭐ [台湾 Muse 应用案例网](https://muse.atmarketing.tw/)  
   圭话行销（何佳勋） · muse.atmarketing.tw · 2026-12-10：台湾使用者的真实案例墙，每则附上对 Muse 说的原句，也开放免费投稿
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 - [大家写的 Muse 文章汇整](https://muse.atmarketing.tw/articles)  
   圭话行销（何佳勋） · 台湾 Muse 应用案例网 · 2026-12-10：台湾创作者与媒体的 Muse 实测、教学与心得汇整，每篇附一句话重点
-- [台湾 Meta Muse 开放注册！免费配云端电脑的全能 AI 助理](https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent)  
-  Mia · INSIDE · 2026-12-10：分析免费额度、台美功能落差、在地预约限制与资安风险
 
 ### 2. [01 下载、登入与连接服务](../stations/01-setup.md)
 

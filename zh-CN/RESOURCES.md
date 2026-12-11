@@ -1,5 +1,5 @@
 <!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
-# 全部资源（50）
+# 全部资源（51）
 
 依类型排列，⭐ 是维护者精选。每一则都连回原作者，想撤下或修改请[来信](https://www.vista.tw/contact)。
 
@@ -120,8 +120,11 @@
   老宅男与米格鲁 · YouTube · 2026-10-04：实测订餐厅、写信、排行事历，也记录它没先问就建了行事历活动  
   站别：[04 信件与行事历](stations/04-inbox.md)、[02 权限与安全](stations/02-safety.md)
 
-## 延伸观点（1）
+## 延伸观点（2）
 
+- [订阅 Claude 就能用的 Claude Duet，现在正式对台湾开放了：上班族、接案者与小老板的上手教学](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
+  Vista Cheng（郑纬筌） · vista.tw · 2026-12-11：文末把 Muse、Claude Duet、ChatGPT Dots 放在一起比：谁能用、要付多少、连得到什么、各自擅长什么  
+  站别：[00 认识 Muse](stations/00-meet.md)
 - [代理人经济崛起，翻转电商行销](https://www.vista.tw/blog/agent-economy-ecommerce-marketing?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-10-26：消费者改叫 AI 代理比价下单之后，电商与品牌的行销逻辑要跟着换  
   站别：[07 社群经营与小店](stations/07-social.md)

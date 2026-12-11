@@ -15,7 +15,7 @@ Muse とは何か、Meta AI と何が違うのか、台湾版でまだできな�
 >
 > このマップでまとめた例文
 
-## このステップのリソース（15）
+## このステップのリソース（16）
 
 ### 解説とまとめ
 
@@ -39,6 +39,11 @@ Muse とは何か、Meta AI と何が違うのか、台湾版でまだできな�
   設計師 Riven · RAR 設計攻略 · 2026-12-10：デザイナーの視点で Muse のインターフェースを読み解き、まず試せる使い方を挙げています
 - [終極的商業化 AI 助理 : Meta Muse Agent](https://vocus.cc/article/6aa21b5cfd89780001fd04ad)  
   甘果 · 方格子 · 2026-09-10：米国でリリースされた直後の試用記。クラウドブラウザで自動的にホテルを予約する様子を見て、ビジネスモデルを論評しています
+
+### 関連する視点
+
+- [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=ja)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-11：記事の後半で Muse、Claude Duet、ChatGPT Dots を比較：誰が使えるか、費用、つながるサービス、それぞれの得意分野
 
 ### コミュニティと事例サイト
 

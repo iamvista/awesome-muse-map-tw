@@ -1,5 +1,5 @@
 <!-- このファイルは scripts/build.mjs が生成しています。data/、i18n/、templates/ を編集して build を実行してください -->
-# 全リソース（50）
+# 全リソース（51）
 
 種類別に並べています。⭐ は管理者のおすすめです。すべて作者の元ページにリンクしています。修正や掲載取り下げは[こちら](https://www.vista.tw/ja/contact)からご連絡ください。多くは繁体字中国語のリソースです。
 
@@ -120,8 +120,11 @@
   老宅男與米格魯 · YouTube · 2026-10-04：レストラン予約、メール作成、予定の登録を試し、確認なしでカレンダーの予定を作られたことも記録しています  
   ステップ：[04 メールとカレンダー](stations/04-inbox.md)、[02 権限と安全](stations/02-safety.md)
 
-## 関連する視点（1）
+## 関連する視点（2）
 
+- [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=ja)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-11：記事の後半で Muse、Claude Duet、ChatGPT Dots を比較：誰が使えるか、費用、つながるサービス、それぞれの得意分野  
+  ステップ：[00 Muse を知る](stations/00-meet.md)
 - [代理人經濟崛起，翻轉電商行銷](https://www.vista.tw/blog/agent-economy-ecommerce-marketing?utm_source=github&utm_medium=muse-map&utm_campaign=ja)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-10-26：消費者が AI エージェントに価格比較と注文を任せるようになると、EC とブランドのマーケティングの考え方も変わります  
   ステップ：[07 SNS 運用と小さなお店](stations/07-social.md)

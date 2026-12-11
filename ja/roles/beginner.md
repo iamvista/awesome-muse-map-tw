@@ -9,14 +9,14 @@ ChatGPT と会話したことはあっても、AI に代わりにネットで作
 
 Muse とは何か、Meta AI と何が違うのか、台湾版でまだできないことは何か。できることの範囲を先に知っておけば、無駄な手間がかかりません。
 
+- [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=ja)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-11：記事の後半で Muse、Claude Duet、ChatGPT Dots を比較：誰が使えるか、費用、つながるサービス、それぞれの得意分野
 - ⭐ [台灣 Muse 應用案例網](https://muse.atmarketing.tw/)  
   圭話行銷（何佳勳） · muse.atmarketing.tw · 2026-12-10：台湾のユーザーによる実例を集めたページ。各事例に Muse に伝えた指示文がそのまま載っていて、無料で投稿もできます
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=ja)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：Muse とは何か、ダウンロードと連携、指示の四要素、そのまま使える十一の利用シーン、権限の設定、最初の一週間の試用表まで、一本で通して読めます
 - [大家寫的 Muse 文章彙整](https://muse.atmarketing.tw/articles)  
   圭話行銷（何佳勳） · 台灣 Muse 應用案例網 · 2026-12-10：台湾のクリエイターとメディアによる Muse の実機レビュー、使い方、感想のまとめ。各記事に一行の要点付き
-- [台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理](https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent)  
-  Mia · INSIDE · 2026-12-10：無料枠、台湾版と米国版の機能差、現地での予約の制限、セキュリティ上のリスクを分析しています
 
 ### 2. [01 インストールと連携](../stations/01-setup.md)
 

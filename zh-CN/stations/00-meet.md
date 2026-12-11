@@ -15,7 +15,7 @@ Muse 是什么、跟 Meta AI 差在哪、台湾版还不能做什么。先知道
 >
 > 地图整理的范例句
 
-## 这一站的资源（15）
+## 这一站的资源（16）
 
 ### 教学与整理
 
@@ -39,6 +39,11 @@ Muse 是什么、跟 Meta AI 差在哪、台湾版还不能做什么。先知道
   设计师 Riven · RAR 设计攻略 · 2026-12-10：从设计师角度拆解 Muse 的介面设计，列出可以先试的用法
 - [终极的商业化 AI 助理 : Meta Muse Agent](https://vocus.cc/article/6aa21b5cfd89780001fd04ad)  
   甘果 · 方格子 · 2026-09-10：美国刚推出时的试用观察，看它用云端浏览器自动订饭店，并评论商业模式
+
+### 延伸观点
+
+- [订阅 Claude 就能用的 Claude Duet，现在正式对台湾开放了：上班族、接案者与小老板的上手教学](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
+  Vista Cheng（郑纬筌） · vista.tw · 2026-12-11：文末把 Muse、Claude Duet、ChatGPT Dots 放在一起比：谁能用、要付多少、连得到什么、各自擅长什么
 
 ### 社群与案例站
 

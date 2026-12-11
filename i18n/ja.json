@@ -259,6 +259,9 @@
     },
     "chengbar-autocad-area-label": {
       "takeaway": "自作の古い AutoLISP サンプルを Muse に渡して設計ルールを整理させ、対話で 14 版まで改良。AutoCAD／LT 2024 以降に対応し、平方メートル・坪・才に換算できる面積表記プログラムを完成させ、ダイアログと解説動画も一緒に仕上げた"
+    },
+    "vista-duet-muse-dots-compare": {
+      "takeaway": "記事の後半で Muse、Claude Duet、ChatGPT Dots を比較：誰が使えるか、費用、つながるサービス、それぞれの得意分野"
     }
   },
   "cases": {
