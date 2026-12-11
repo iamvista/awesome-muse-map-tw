@@ -43,7 +43,7 @@ Use Scenarios are requests you could try, but nobody has tested them yet. If you
 - 🧪 [Everyday user: organizing health records before a doctor's visit](../scenarios/health-log-summary.md)  
   Anyone who tracks sleep, exercise or diet: Records are spread across a watch, phone and notes, making it hard to explain changes quickly at a visit or review.
 
-## Resources for this station (7)
+## Resources for this station (8)
 
 ### Guides and roundups
 
@@ -67,6 +67,11 @@ Use Scenarios are requests you could try, but nobody has tested them yet. If you
   李先泰 · 數位時代 · 2026-12-10: Starts with installing and setting its personality, then tests a morning briefing, restock and price drop alerts, and turning saved Instagram posts into a trip plan
 - [Meta Muse 怎麼用？台灣下載、免費額度、價格與 3 個任務實測](https://abmedia.io/meta-muse-guide)  
   Elponcrab · 鏈新聞 ABMedia · 2026-12-03: Tests three tasks: Taiwan stock market closing prices, a Xinyi District restaurant booking and a one-day itinerary, and notes where it got things wrong
+
+### Perspectives
+
+- [研究生的三個 AI 研究助理：用 Claude Duet、Muse 和 ChatGPT Dots 讀論文、做研究的行動藍圖](https://researcher.tw/articles/duet-muse-dots-research-assistants/)  
+  Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-11: For graduate students: use Muse Goals as a thesis progress coach, Duet for advisor meetings and follow-up emails, and ChatGPT Dots to sort literature alerts, with a twelve-week rollout plan and research-ethics boundaries
 
 ## Have a use for this station?
 

@@ -949,5 +949,21 @@
     ],
     "takeaway": "把自己舊的 AutoLISP 範例交給 Muse 整理出設計規則，再用對話改了 14 個版本，做出支援 AutoCAD／LT 2024 以上的面積標註程式，可換算平方公尺、坪與才，連對話方塊和教學影片也一起完成",
     "featured": false
+  },
+  {
+    "id": "researcher-duet-muse-dots-grad",
+    "kind": "article",
+    "title": "研究生的三個 AI 研究助理：用 Claude Duet、Muse 和 ChatGPT Dots 讀論文、做研究的行動藍圖",
+    "url": "https://researcher.tw/articles/duet-muse-dots-research-assistants/",
+    "author": "Vista Cheng（鄭緯筌）",
+    "source": "researcher.tw",
+    "date": "2026-12-11",
+    "stations": [
+      "research"
+    ],
+    "roles": [
+      "beginner"
+    ],
+    "takeaway": "寫給研究生的分工法：Muse 的 Goals 當論文進度教練，Duet 管指導會議與追信，ChatGPT Dots 整理文獻通知，附十二週上手藍圖與研究倫理界線"
   }
 ]

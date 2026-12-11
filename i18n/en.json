@@ -262,6 +262,9 @@
     },
     "vista-duet-muse-dots-compare": {
       "takeaway": "The final section compares Muse, Claude Duet and ChatGPT Dots: who can use them, what they cost, what they connect to, and what each does best"
+    },
+    "researcher-duet-muse-dots-grad": {
+      "takeaway": "For graduate students: use Muse Goals as a thesis progress coach, Duet for advisor meetings and follow-up emails, and ChatGPT Dots to sort literature alerts, with a twelve-week rollout plan and research-ethics boundaries"
     }
   },
   "cases": {

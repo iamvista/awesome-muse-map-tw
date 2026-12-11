@@ -43,7 +43,7 @@
 - 🧪 [一般使用者：看诊前整理健康纪录](../scenarios/health-log-summary.md)  
   重视睡眠、运动或饮食纪录的人：纪录散在手表、手机与笔记里，看诊或回顾时很难快速说明变化。
 
-## 这一站的资源（7）
+## 这一站的资源（8）
 
 ### 教学与整理
 
@@ -67,6 +67,11 @@
   李先泰 · 数位时代 · 2026-12-10：从下载与个性设定讲起，实测晨间简报、缺货降价追踪、IG 收藏转行程
 - [Meta Muse 怎么用？台湾下载、免费额度、价格与 3 个任务实测](https://abmedia.io/meta-muse-guide)  
   Elponcrab · 链新闻 ABMedia · 2026-12-03：用台股收盘、信义区订位、一日行程三个任务实测，也记下它答错的地方
+
+### 延伸观点
+
+- [研究生的三个 AI 研究助理：用 Claude Duet、Muse 和 ChatGPT Dots 读论文、做研究的行动蓝图](https://researcher.tw/articles/duet-muse-dots-research-assistants/)  
+  Vista Cheng（郑纬筌） · researcher.tw · 2026-12-11：写给研究生的分工法：Muse 的 Goals 当论文进度教练，Duet 管指导会议与追信，ChatGPT Dots 整理文献通知，附十二周上手蓝图与研究伦理界线
 
 ## 你有这一站的用法吗？
 

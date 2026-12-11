@@ -262,6 +262,9 @@
     },
     "vista-duet-muse-dots-compare": {
       "takeaway": "記事の後半で Muse、Claude Duet、ChatGPT Dots を比較：誰が使えるか、費用、つながるサービス、それぞれの得意分野"
+    },
+    "researcher-duet-muse-dots-grad": {
+      "takeaway": "大学院生向けの役割分担：Muse の Goals を論文の進捗コーチに、Duet で指導教員との面談準備と催促メール、ChatGPT Dots で文献アラートを整理。12 週間の導入プランと研究倫理の線引きつき"
     }
   },
   "cases": {

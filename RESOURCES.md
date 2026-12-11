@@ -1,5 +1,5 @@
 <!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
-# 全部資源（51）
+# 全部資源（52）
 
 依類型排列，⭐ 是維護者精選。每一則都連回原作者，想撤下或修改請[來信](https://www.vista.tw/contact)。
 
@@ -120,8 +120,11 @@
   老宅男與米格魯 · YouTube · 2026-10-04：實測訂餐廳、寫信、排行事曆，也記錄它沒先問就建了行事曆活動  
   站別：[04 信件與行事曆](stations/04-inbox.md)、[02 權限與安全](stations/02-safety.md)
 
-## 延伸觀點（2）
+## 延伸觀點（3）
 
+- [研究生的三個 AI 研究助理：用 Claude Duet、Muse 和 ChatGPT Dots 讀論文、做研究的行動藍圖](https://researcher.tw/articles/duet-muse-dots-research-assistants/)  
+  Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-11：寫給研究生的分工法：Muse 的 Goals 當論文進度教練，Duet 管指導會議與追信，ChatGPT Dots 整理文獻通知，附十二週上手藍圖與研究倫理界線  
+  站別：[08 追蹤資訊與學習](stations/08-research.md)
 - [訂閱 Claude 就能用的 Claude Duet，現在正式對臺灣開放了：上班族、接案者與小老闆的上手教學](https://www.vista.tw/blog/claude-duet-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-11：文末把 Muse、Claude Duet、ChatGPT Dots 放在一起比：誰能用、要付多少、連得到什麼、各自擅長什麼  
   站別：[00 認識 Muse](stations/00-meet.md)
