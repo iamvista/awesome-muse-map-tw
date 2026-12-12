@@ -265,6 +265,9 @@
     },
     "researcher-duet-muse-dots-grad": {
       "takeaway": "大学院生向けの役割分担：Muse の Goals を論文の進捗コーチに、Duet で指導教員との面談準備と催促メール、ChatGPT Dots で文献アラートを整理。12 週間の導入プランと研究倫理の線引きつき"
+    },
+    "researcher-daily-papers-obsidian": {
+      "takeaway": "Muse に毎日 5 本の学術論文を集めてもらい、書誌情報を確認して 10 の固定項目で Obsidian に保存。日曜日に 2〜3 本を選んで精読する。選定ルール、フォルダー構成、そのまま使える指示テンプレートつき"
     }
   },
   "cases": {

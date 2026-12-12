@@ -1,5 +1,5 @@
 <!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
-# 全部資源（52）
+# 全部資源（53）
 
 依類型排列，⭐ 是維護者精選。每一則都連回原作者，想撤下或修改請[來信](https://www.vista.tw/contact)。
 
@@ -120,8 +120,11 @@
   老宅男與米格魯 · YouTube · 2026-10-04：實測訂餐廳、寫信、排行事曆，也記錄它沒先問就建了行事曆活動  
   站別：[04 信件與行事曆](stations/04-inbox.md)、[02 權限與安全](stations/02-safety.md)
 
-## 延伸觀點（3）
+## 延伸觀點（4）
 
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)  
+  Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-12：讓 Muse 每天搜集 5 篇期刊論文、查證書目並整理成十個固定欄位存進 Obsidian，週日再挑 2 至 3 篇精讀綜整，附選文規則、資料夾安排與可照抄的指示範本  
+  站別：[08 追蹤資訊與學習](stations/08-research.md)
 - [研究生的三個 AI 研究助理：用 Claude Duet、Muse 和 ChatGPT Dots 讀論文、做研究的行動藍圖](https://researcher.tw/articles/duet-muse-dots-research-assistants/)  
   Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-11：寫給研究生的分工法：Muse 的 Goals 當論文進度教練，Duet 管指導會議與追信，ChatGPT Dots 整理文獻通知，附十二週上手藍圖與研究倫理界線  
   站別：[08 追蹤資訊與學習](stations/08-research.md)

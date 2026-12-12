@@ -12,7 +12,7 @@ Meta's personal AI agent Muse opened to users in Taiwan on December 10, 2026. Th
 
 Most linked resources are in Traditional Chinese.
 
-10 stations · 8 real cases · 10 Use Scenarios · 52 resources · 25 prompts you can copy · 39 authors and organizations
+10 stations · 8 real cases · 10 Use Scenarios · 53 resources · 25 prompts you can copy · 39 authors and organizations
 
 > This map is not an official Meta resource and has no affiliation with Meta. Muse and Meta are trademarks of Meta Platforms, Inc. See [muse.ai](https://muse.ai/) for current features and plans.
 
@@ -38,7 +38,7 @@ Why the map is laid out this way, and how to contribute: [On the first day Muse 
 | [05 Shopping and bookings](stations/05-shopping.md) | Compare prices across momo, PChome and Shopee, track price drops, and find and book restaurants. It always checks with you before placing an order or paying. | 0 | 1 | 9 |
 | [06 Travel and business trips](stations/06-travel.md) | Keep flights, hotels and daily plans in one Space that updates itself. It can also catch places where your bookings and your itinerary don't match. | 0 | 1 | 7 |
 | [07 Social media and small shops](stations/07-social.md) | Turn your saved Instagram posts into a content idea bank, plan a content calendar, keep an eye on competitors, and sort out Shopify orders. Think carefully before handing it anything that speaks for your brand. | 6 | 2 | 12 |
-| [08 Following news and learning](stations/08-research.md) | Get a daily briefing on the topics you choose, check grant announcements, and pull scattered notes into one summary, without relying on a feed algorithm. | 5 | 3 | 8 |
+| [08 Following news and learning](stations/08-research.md) | Get a daily briefing on the topics you choose, check grant announcements, and pull scattered notes into one summary, without relying on a feed algorithm. | 5 | 3 | 9 |
 | [09 Web pages, tools and advanced use](stations/09-build.md) | Have it build event pages, small games and effects tools, design sub-agent setups, or set up a dedicated inbox for Muse. Come here once you're comfortable with the first eight stations. | 0 | 1 | 12 |
 
 Also see the [real cases](CASES.md) (tested by real users, each with the persona, problem, request, result and limits), the [Use Scenarios](SCENARIOS.md) (🧪 ready-to-try requests nobody has tested yet; send us your results), the [prompt library](PROMPTS.md) and the [full resource list](RESOURCES.md).

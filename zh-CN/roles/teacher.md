@@ -51,6 +51,8 @@
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完
 - ⭐ [Muse 台湾开放！免费交办 AI 代理，老师 3 个情境与 5 项安全设定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
   施云心 · 翻转教育 · 2026-12-10：写给老师的上手指南：教具比价、整理周行事历、巡补助公告，加上五项安全设定
+- [我如何让 Muse 每天帮我搜集期刊文献，并收进 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)  
+  Vista Cheng（郑纬筌） · researcher.tw · 2026-12-12：让 Muse 每天搜集 5 篇期刊论文、查证书目并整理成十个固定栏位存进 Obsidian，周日再挑 2 至 3 篇精读综整，附选文规则、资料夹安排与可照抄的指示范本
 
 ### 4. [05 购物比价与订位](../stations/05-shopping.md)
 

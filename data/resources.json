@@ -965,5 +965,23 @@
       "beginner"
     ],
     "takeaway": "寫給研究生的分工法：Muse 的 Goals 當論文進度教練，Duet 管指導會議與追信，ChatGPT Dots 整理文獻通知，附十二週上手藍圖與研究倫理界線"
+  },
+  {
+    "id": "researcher-daily-papers-obsidian",
+    "kind": "article",
+    "title": "我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian",
+    "url": "https://researcher.tw/articles/daily-academic-papers-obsidian/",
+    "author": "Vista Cheng（鄭緯筌）",
+    "source": "researcher.tw",
+    "date": "2026-12-12",
+    "stations": [
+      "research"
+    ],
+    "roles": [
+      "beginner",
+      "teacher"
+    ],
+    "takeaway": "讓 Muse 每天搜集 5 篇期刊論文、查證書目並整理成十個固定欄位存進 Obsidian，週日再挑 2 至 3 篇精讀綜整，附選文規則、資料夾安排與可照抄的指示範本",
+    "featured": false
   }
 ]

@@ -43,7 +43,7 @@ Use Scenarios are requests you could try, but nobody has tested them yet. If you
 - 🧪 [Everyday user: organizing health records before a doctor's visit](../scenarios/health-log-summary.md)  
   Anyone who tracks sleep, exercise or diet: Records are spread across a watch, phone and notes, making it hard to explain changes quickly at a visit or review.
 
-## Resources for this station (8)
+## Resources for this station (9)
 
 ### Guides and roundups
 
@@ -72,6 +72,8 @@ Use Scenarios are requests you could try, but nobody has tested them yet. If you
 
 - [研究生的三個 AI 研究助理：用 Claude Duet、Muse 和 ChatGPT Dots 讀論文、做研究的行動藍圖](https://researcher.tw/articles/duet-muse-dots-research-assistants/)  
   Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-11: For graduate students: use Muse Goals as a thesis progress coach, Duet for advisor meetings and follow-up emails, and ChatGPT Dots to sort literature alerts, with a twelve-week rollout plan and research-ethics boundaries
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)  
+  Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-12: Have Muse collect 5 journal articles a day, verify the bibliographic details and save them to Obsidian in ten fixed fields, then pick 2 to 3 for close reading every Sunday; includes selection rules, folder layout and a copy-ready prompt template
 
 ## Have a use for this station?
 

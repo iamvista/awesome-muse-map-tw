@@ -43,7 +43,7 @@
 - 🧪 [一般使用者：看診前整理健康紀錄](../scenarios/health-log-summary.md)  
   重視睡眠、運動或飲食紀錄的人：紀錄散在手錶、手機與筆記裡，看診或回顧時很難快速說明變化。
 
-## 這一站的資源（8）
+## 這一站的資源（9）
 
 ### 教學與整理
 
@@ -72,6 +72,8 @@
 
 - [研究生的三個 AI 研究助理：用 Claude Duet、Muse 和 ChatGPT Dots 讀論文、做研究的行動藍圖](https://researcher.tw/articles/duet-muse-dots-research-assistants/)  
   Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-11：寫給研究生的分工法：Muse 的 Goals 當論文進度教練，Duet 管指導會議與追信，ChatGPT Dots 整理文獻通知，附十二週上手藍圖與研究倫理界線
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)  
+  Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-12：讓 Muse 每天搜集 5 篇期刊論文、查證書目並整理成十個固定欄位存進 Obsidian，週日再挑 2 至 3 篇精讀綜整，附選文規則、資料夾安排與可照抄的指示範本
 
 ## 你有這一站的用法嗎？
 

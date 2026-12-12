@@ -51,6 +51,8 @@ Get a daily briefing on the topics you choose, check grant announcements, and pu
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10: Everything in one article: what Muse is, installing and connecting, the four parts of a good request, eleven copy-and-paste scenarios, permission settings and a first-week trial checklist
 - ⭐ [Muse 台灣開放！免費交辦 AI 代理，老師 3 個情境與 5 項安全設定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
   施雲心 · 翻轉教育 · 2026-12-10: A getting-started guide for teachers: comparing prices on teaching supplies, organizing the weekly calendar and checking grant announcements, plus five safety settings
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)  
+  Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-12: Have Muse collect 5 journal articles a day, verify the bibliographic details and save them to Obsidian in ten fixed fields, then pick 2 to 3 for close reading every Sunday; includes selection rules, folder layout and a copy-ready prompt template
 
 ### 4. [05 Shopping and bookings](../stations/05-shopping.md)
 

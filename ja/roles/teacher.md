@@ -51,6 +51,8 @@ AI 学習をオフにし、読み取り権限だけを渡し、重要な操作�
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：Muse とは何か、ダウンロードと連携、指示の四要素、そのまま使える十一の利用シーン、権限の設定、最初の一週間の試用表まで、一本で通して読めます
 - ⭐ [Muse 台灣開放！免費交辦 AI 代理，老師 3 個情境與 5 項安全設定一次看懂](https://flipedu.parenting.com.tw/article/011267)  
   施雲心 · 翻轉教育 · 2026-12-10：教師向けの入門ガイド：教材の価格比較、週の予定の整理、補助金の公募チェック、そして五つの安全設定
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)  
+  Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-12：Muse に毎日 5 本の学術論文を集めてもらい、書誌情報を確認して 10 の固定項目で Obsidian に保存。日曜日に 2〜3 本を選んで精読する。選定ルール、フォルダー構成、そのまま使える指示テンプレートつき
 
 ### 4. [05 買い物の比較と予約](../stations/05-shopping.md)
 

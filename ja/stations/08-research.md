@@ -43,7 +43,7 @@
 - 🧪 [一般ユーザー：受診前に健康記録を整理](../scenarios/health-log-summary.md)  
   睡眠、運動、食事の記録を大切にしている人：記録がスマートウォッチ、スマートフォン、メモに散らばっていて、受診や振り返りのときに変化をすぐ説明できません。
 
-## このステップのリソース（8）
+## このステップのリソース（9）
 
 ### 解説とまとめ
 
@@ -72,6 +72,8 @@
 
 - [研究生的三個 AI 研究助理：用 Claude Duet、Muse 和 ChatGPT Dots 讀論文、做研究的行動藍圖](https://researcher.tw/articles/duet-muse-dots-research-assistants/)  
   Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-11：大学院生向けの役割分担：Muse の Goals を論文の進捗コーチに、Duet で指導教員との面談準備と催促メール、ChatGPT Dots で文献アラートを整理。12 週間の導入プランと研究倫理の線引きつき
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)  
+  Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-12：Muse に毎日 5 本の学術論文を集めてもらい、書誌情報を確認して 10 の固定項目で Obsidian に保存。日曜日に 2〜3 本を選んで精読する。選定ルール、フォルダー構成、そのまま使える指示テンプレートつき
 
 ## このステップの使い方を知っていますか？
 

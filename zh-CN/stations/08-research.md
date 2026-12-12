@@ -43,7 +43,7 @@
 - 🧪 [一般使用者：看诊前整理健康纪录](../scenarios/health-log-summary.md)  
   重视睡眠、运动或饮食纪录的人：纪录散在手表、手机与笔记里，看诊或回顾时很难快速说明变化。
 
-## 这一站的资源（8）
+## 这一站的资源（9）
 
 ### 教学与整理
 
@@ -72,6 +72,8 @@
 
 - [研究生的三个 AI 研究助理：用 Claude Duet、Muse 和 ChatGPT Dots 读论文、做研究的行动蓝图](https://researcher.tw/articles/duet-muse-dots-research-assistants/)  
   Vista Cheng（郑纬筌） · researcher.tw · 2026-12-11：写给研究生的分工法：Muse 的 Goals 当论文进度教练，Duet 管指导会议与追信，ChatGPT Dots 整理文献通知，附十二周上手蓝图与研究伦理界线
+- [我如何让 Muse 每天帮我搜集期刊文献，并收进 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)  
+  Vista Cheng（郑纬筌） · researcher.tw · 2026-12-12：让 Muse 每天搜集 5 篇期刊论文、查证书目并整理成十个固定栏位存进 Obsidian，周日再挑 2 至 3 篇精读综整，附选文规则、资料夹安排与可照抄的指示范本
 
 ## 你有这一站的用法吗？
 

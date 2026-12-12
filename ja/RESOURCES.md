@@ -1,5 +1,5 @@
 <!-- このファイルは scripts/build.mjs が生成しています。data/、i18n/、templates/ を編集して build を実行してください -->
-# 全リソース（52）
+# 全リソース（53）
 
 種類別に並べています。⭐ は管理者のおすすめです。すべて作者の元ページにリンクしています。修正や掲載取り下げは[こちら](https://www.vista.tw/ja/contact)からご連絡ください。多くは繁体字中国語のリソースです。
 
@@ -120,8 +120,11 @@
   老宅男與米格魯 · YouTube · 2026-10-04：レストラン予約、メール作成、予定の登録を試し、確認なしでカレンダーの予定を作られたことも記録しています  
   ステップ：[04 メールとカレンダー](stations/04-inbox.md)、[02 権限と安全](stations/02-safety.md)
 
-## 関連する視点（3）
+## 関連する視点（4）
 
+- [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)  
+  Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-12：Muse に毎日 5 本の学術論文を集めてもらい、書誌情報を確認して 10 の固定項目で Obsidian に保存。日曜日に 2〜3 本を選んで精読する。選定ルール、フォルダー構成、そのまま使える指示テンプレートつき  
+  ステップ：[08 情報収集と学び](stations/08-research.md)
 - [研究生的三個 AI 研究助理：用 Claude Duet、Muse 和 ChatGPT Dots 讀論文、做研究的行動藍圖](https://researcher.tw/articles/duet-muse-dots-research-assistants/)  
   Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-11：大学院生向けの役割分担：Muse の Goals を論文の進捗コーチに、Duet で指導教員との面談準備と催促メール、ChatGPT Dots で文献アラートを整理。12 週間の導入プランと研究倫理の線引きつき  
   ステップ：[08 情報収集と学び](stations/08-research.md)
