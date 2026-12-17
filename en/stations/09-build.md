@@ -20,10 +20,12 @@ Use Scenarios are requests you could try, but nobody has tested them yet. If you
 - 🧪 [Advanced user: build a small tool prototype to try out](../scenarios/tool-prototype.md)  
   Event organizer, teacher, creator, freelancer: You want a sign-up page, calculator, flashcards or a small game, but don't want to learn a whole development workflow first.
 
-## Resources for this station (12)
+## Resources for this station (13)
 
 ### Guides and roundups
 
+- [Muse 電子寵物教學｜把喜歡的角色養在手機裡！](https://tokenloop.orbitfoundry.workers.dev/muse-virtual-pet)  
+  TokenLoop · 2026-12-12: Raise a favorite character as a virtual pet with Muse Spaces: three ways to start, copy-ready prompts for tweaking it, and a hands-on test log with Nori the Ragdoll cat
 - [Meta Muse 台灣開放了！免 VPN 註冊教學、邀請碼與 4 個實測用法](https://gretatsai.com/meta-muse/)  
   蔡明淳 · 明淳說 · 2026-12-10: A sign-up guide plus four tests: a Tainan itinerary, dehumidifier price comparison, a weekly meal plan and an event page
 - [教學：Meta Muse「小龍蝦」超實用範例 WhatsApp 叫 AI 操作電腦、AI 自己搵料出 Threads 帖文](https://unwire.hk/2026/10/02/meta-muse/ai/)  

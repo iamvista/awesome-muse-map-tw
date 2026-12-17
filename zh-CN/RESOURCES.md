@@ -1,9 +1,9 @@
 <!-- 本档由 scripts/build.mjs 产生，请改 data/、i18n/ 或 templates/ 再执行 build -->
-# 全部资源（53）
+# 全部资源（54）
 
 依类型排列，⭐ 是维护者精选。每一则都连回原作者，想撤下或修改请[来信](https://www.vista.tw/contact)。
 
-## 教学与整理（9）
+## 教学与整理（10）
 
 - ⭐ [用脸书帐号就能登入的 Meta Muse 开放台湾了：上班族与社群经营者的上手教学](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
   Vista Cheng（郑纬筌） · vista.tw · 2026-12-10：从 Muse 是什么、下载连接、下指令四要素、十一个照抄情境、权限开法，到第一周试用表，一篇走完  
@@ -14,6 +14,9 @@
 - ⭐ [Muse 怎么关掉 AI 训练：3 步骤截图教学](https://muse.atmarketing.tw/guide/ai-training)  
   圭话行销（何佳勋） · 台湾 Muse 应用案例网 · 2026-12-10：「协助改善我们的 AI 模型」预设是开的，碰到信件、订单这类个资之前先照着关掉  
   站别：[02 权限与安全](stations/02-safety.md)
+- [Muse 电子宠物教学｜把喜欢的角色养在手机里！](https://tokenloop.orbitfoundry.workers.dev/muse-virtual-pet)  
+  TokenLoop · 2026-12-12：用 Muse Spaces 把喜欢的角色养成电子宠物，提供三种开始方式与可照抄的修改指令，并附布偶猫 Nori 的实测纪录  
+  站别：[09 做网页、小工具与进阶玩法](stations/09-build.md)
 - [图解》Meta Muse登陆台湾！免费AI助理关掉App也能工作，下载、注册、中文设定一次看](https://www.storm.mg/lifestyle/11189564)  
   魏甫丞 · 风传媒 · 2026-12-10：图解下载与中文设定，示范比较搬家公司、每日新闻摘要、东京行程的交办方式  
   站别：[01 下载、登入与连接服务](stations/01-setup.md)、[08 追踪资讯与学习](stations/08-research.md)、[06 旅行与出差](stations/06-travel.md)

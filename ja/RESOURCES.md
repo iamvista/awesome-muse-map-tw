@@ -1,9 +1,9 @@
 <!-- このファイルは scripts/build.mjs が生成しています。data/、i18n/、templates/ を編集して build を実行してください -->
-# 全リソース（53）
+# 全リソース（54）
 
 種類別に並べています。⭐ は管理者のおすすめです。すべて作者の元ページにリンクしています。修正や掲載取り下げは[こちら](https://www.vista.tw/ja/contact)からご連絡ください。多くは繁体字中国語のリソースです。
 
-## 解説とまとめ（9）
+## 解説とまとめ（10）
 
 - ⭐ [用臉書帳號就能登入的 Meta Muse 開放臺灣了：上班族與社群經營者的上手教學](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide?utm_source=github&utm_medium=muse-map&utm_campaign=ja)  
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：Muse とは何か、ダウンロードと連携、指示の四要素、そのまま使える十一の利用シーン、権限の設定、最初の一週間の試用表まで、一本で通して読めます  
@@ -14,6 +14,9 @@
 - ⭐ [Muse 怎麼關掉 AI 訓練：3 步驟截圖教學](https://muse.atmarketing.tw/guide/ai-training)  
   圭話行銷（何佳勳） · 台灣 Muse 應用案例網 · 2026-12-10：「AI モデルの改善に協力する」は初期設定でオンです。メールや注文などの個人情報に触れさせる前に、手順どおりオフにしましょう  
   ステップ：[02 権限と安全](stations/02-safety.md)
+- [Muse 電子寵物教學｜把喜歡的角色養在手機裡！](https://tokenloop.orbitfoundry.workers.dev/muse-virtual-pet)  
+  TokenLoop · 2026-12-12：Muse Spaces で好きなキャラクターを電子ペットとして育てる方法。3 つの始め方とそのまま使える修正用の指示、ラグドール猫 Nori の実機テスト記録つき  
+  ステップ：[09 Web ページ、ツール、応用](stations/09-build.md)
 - [圖解》Meta Muse登陸台灣！免費AI助理關掉App也能工作，下載、註冊、中文設定一次看](https://www.storm.mg/lifestyle/11189564)  
   魏甫丞 · 風傳媒 · 2026-12-10：ダウンロードと中国語設定を図解し、引っ越し業者の比較、毎日のニュース要約、東京の旅程の頼み方を紹介しています  
   ステップ：[01 インストールと連携](stations/01-setup.md)、[08 情報収集と学び](stations/08-research.md)、[06 旅行と出張](stations/06-travel.md)

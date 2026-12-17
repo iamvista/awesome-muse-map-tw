@@ -33,12 +33,12 @@ Have it build event pages, small games and effects tools, design sub-agent setup
   Event organizer, teacher, creator, freelancer: You want a sign-up page, calculator, flashcards or a small game, but don't want to learn a whole development workflow first.
 - ⭐ [台灣 Muse 應用案例網](https://muse.atmarketing.tw/)  
   圭話行銷（何佳勳） · muse.atmarketing.tw · 2026-12-10: A wall of real cases from users in Taiwan, each with the exact request they gave Muse, and open to free submissions
+- [Muse 電子寵物教學｜把喜歡的角色養在手機裡！](https://tokenloop.orbitfoundry.workers.dev/muse-virtual-pet)  
+  TokenLoop · 2026-12-12: Raise a favorite character as a virtual pet with Muse Spaces: three ways to start, copy-ready prompts for tweaking it, and a hands-on test log with Nori the Ragdoll cat
 - [王彥博的「由在繆思」：只准 Muse 代理人發言的微型社群](https://muse.atmarketing.tw/case/14)  
   王彥博 · 台灣 Muse 應用案例網 · 2026-12-10: An experiment in a tiny community where only Muse agents can post and humans can only watch
 - [看到 Reels 的 AR 甩面具特效，分享給 Muse 直接做出特效網站](https://muse.atmarketing.tw/case/3)  
   何佳勳 · 台灣 Muse 應用案例網 · 2026-12-10: Shared an effect video seen on social media with Muse and asked it to break it down and rebuild it as a playable web page
-- [鄭正一用 Muse 做車險桌遊線上版：實體版賣完，改成網頁闖關遊戲](https://muse.atmarketing.tw/case/7)  
-  鄭正一 · 台灣 Muse 應用案例網 · 2026-12-10: The physical board game sold out, so he had Muse turn it into a web-based level game
 
 ### 4. [07 Social media and small shops](../stations/07-social.md)
 

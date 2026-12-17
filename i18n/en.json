@@ -268,6 +268,9 @@
     },
     "researcher-daily-papers-obsidian": {
       "takeaway": "Have Muse collect 5 journal articles a day, verify the bibliographic details and save them to Obsidian in ten fixed fields, then pick 2 to 3 for close reading every Sunday; includes selection rules, folder layout and a copy-ready prompt template"
+    },
+    "tokenloop-muse-virtual-pet": {
+      "takeaway": "Raise a favorite character as a virtual pet with Muse Spaces: three ways to start, copy-ready prompts for tweaking it, and a hands-on test log with Nori the Ragdoll cat"
     }
   },
   "cases": {

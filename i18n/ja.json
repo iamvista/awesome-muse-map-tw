@@ -268,6 +268,9 @@
     },
     "researcher-daily-papers-obsidian": {
       "takeaway": "Muse に毎日 5 本の学術論文を集めてもらい、書誌情報を確認して 10 の固定項目で Obsidian に保存。日曜日に 2〜3 本を選んで精読する。選定ルール、フォルダー構成、そのまま使える指示テンプレートつき"
+    },
+    "tokenloop-muse-virtual-pet": {
+      "takeaway": "Muse Spaces で好きなキャラクターを電子ペットとして育てる方法。3 つの始め方とそのまま使える修正用の指示、ラグドール猫 Nori の実機テスト記録つき"
     }
   },
   "cases": {

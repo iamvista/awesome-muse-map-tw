@@ -20,10 +20,12 @@
 - 🧪 [進階玩家：先做一個可以試用的小工具原型](../scenarios/tool-prototype.md)  
   活動主辦者、老師、創作者、自由工作者：想做報名頁、計算機、學習卡或小遊戲，但不想先學完整套開發流程。
 
-## 這一站的資源（12）
+## 這一站的資源（13）
 
 ### 教學與整理
 
+- [Muse 電子寵物教學｜把喜歡的角色養在手機裡！](https://tokenloop.orbitfoundry.workers.dev/muse-virtual-pet)  
+  TokenLoop · 2026-12-12：用 Muse Spaces 把喜歡的角色養成電子寵物，提供三種開始方式與可照抄的修改指令，並附布偶貓 Nori 的實測紀錄
 - [Meta Muse 台灣開放了！免 VPN 註冊教學、邀請碼與 4 個實測用法](https://gretatsai.com/meta-muse/)  
   蔡明淳 · 明淳說 · 2026-12-10：註冊教學加四個實測：臺南行程、除濕機比價、一週菜單與活動網頁
 - [教學：Meta Muse「小龍蝦」超實用範例 WhatsApp 叫 AI 操作電腦、AI 自己搵料出 Threads 帖文](https://unwire.hk/2026/10/02/meta-muse/ai/)  

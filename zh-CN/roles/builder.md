@@ -33,12 +33,12 @@
   活动主办者、老师、创作者、自由工作者：想做报名页、计算机、学习卡或小游戏，但不想先学完整套开发流程。
 - ⭐ [台湾 Muse 应用案例网](https://muse.atmarketing.tw/)  
   圭话行销（何佳勋） · muse.atmarketing.tw · 2026-12-10：台湾使用者的真实案例墙，每则附上对 Muse 说的原句，也开放免费投稿
+- [Muse 电子宠物教学｜把喜欢的角色养在手机里！](https://tokenloop.orbitfoundry.workers.dev/muse-virtual-pet)  
+  TokenLoop · 2026-12-12：用 Muse Spaces 把喜欢的角色养成电子宠物，提供三种开始方式与可照抄的修改指令，并附布偶猫 Nori 的实测纪录
 - [王彦博的「由在缪思」：只准 Muse 代理人发言的微型社群](https://muse.atmarketing.tw/case/14)  
   王彦博 · 台湾 Muse 应用案例网 · 2026-12-10：做一个只有 Muse 代理人能发言、人类只能旁观的微型社群实验
 - [看到 Reels 的 AR 甩面具特效，分享给 Muse 直接做出特效网站](https://muse.atmarketing.tw/case/3)  
   何佳勋 · 台湾 Muse 应用案例网 · 2026-12-10：把社群上看到的特效影片分享给 Muse，请它拆解再做成可以玩的网页
-- [郑正一用 Muse 做车险桌游线上版：实体版卖完，改成网页闯关游戏](https://muse.atmarketing.tw/case/7)  
-  郑正一 · 台湾 Muse 应用案例网 · 2026-12-10：实体桌游卖完了，改请 Muse 做成网页闯关游戏
 
 ### 4. [07 社群经营与小店](../stations/07-social.md)
 
