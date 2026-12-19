@@ -12,7 +12,7 @@ Meta's personal AI agent Muse opened to users in Taiwan on December 10, 2026. Th
 
 Most linked resources are in Traditional Chinese.
 
-10 stations · 8 real cases · 10 Use Scenarios · 54 resources · 25 prompts you can copy · 40 authors and organizations
+10 stations · 8 real cases · 10 Use Scenarios · 55 resources · 25 prompts you can copy · 40 authors and organizations
 
 > This map is not an official Meta resource and has no affiliation with Meta. Muse and Meta are trademarks of Meta Platforms, Inc. See [muse.ai](https://muse.ai/) for current features and plans.
 
@@ -32,7 +32,7 @@ Why the map is laid out this way, and how to contribute: [On the first day Muse 
 |---|---|---|---|---|
 | [00 Meet Muse](stations/00-meet.md) | What Muse is, how it differs from Meta AI, and what the Taiwan version can't do yet. Know its limits first so you don't waste your time. | 0 | 0 | 16 |
 | [01 Install, sign in, connect](stations/01-setup.md) | Set up in five minutes, give it a name, connect Gmail or your calendar, and understand how free credits and paid plans work. | 0 | 0 | 9 |
-| [02 Permissions and safety](stations/02-safety.md) | Turn off AI training, grant read-only access, and make sure it always asks before sensitive actions. Draw clear lines before you let it act on the web for you. | 1 | 1 | 11 |
+| [02 Permissions and safety](stations/02-safety.md) | Turn off AI training, grant read-only access, and make sure it always asks before sensitive actions. Draw clear lines before you let it act on the web for you. | 1 | 1 | 12 |
 | [03 Writing good requests](stations/03-prompting.md) | State the goal, not the steps. A good request has four parts: what you want done, your constraints, the format you want back, and when it should check with you. | 0 | 0 | 3 |
 | [04 Email and calendar](stations/04-inbox.md) | Sort your morning inbox, draft replies to the emails that need one, and spot next week's meeting clashes and what to prepare, all in one go. | 2 | 2 | 10 |
 | [05 Shopping and bookings](stations/05-shopping.md) | Compare prices across momo, PChome and Shopee, track price drops, and find and book restaurants. It always checks with you before placing an order or paying. | 0 | 1 | 9 |

@@ -1,5 +1,5 @@
 <!-- 本檔由 scripts/build.mjs 產生，請改 data/、i18n/ 或 templates/ 再執行 build -->
-# 全部資源（54）
+# 全部資源（55）
 
 依類型排列，⭐ 是維護者精選。每一則都連回原作者，想撤下或修改請[來信](https://www.vista.tw/contact)。
 
@@ -123,8 +123,11 @@
   老宅男與米格魯 · YouTube · 2026-10-04：實測訂餐廳、寫信、排行事曆，也記錄它沒先問就建了行事曆活動  
   站別：[04 信件與行事曆](stations/04-inbox.md)、[02 權限與安全](stations/02-safety.md)
 
-## 延伸觀點（4）
+## 延伸觀點（5）
 
+- [給 AI 助理立三十條規矩，能擋住個資外洩嗎？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-19：寫進長期記憶的規則只是紀律，權限設定與每次核准才是防線：把三十條分成三種可靠程度，畫出個資外洩路徑，附五步權限盤點清單  
+  站別：[02 權限與安全](stations/02-safety.md)
 - [我如何讓 Muse 每天幫我搜集期刊文獻，並收進 Obsidian](https://researcher.tw/articles/daily-academic-papers-obsidian/)  
   Vista Cheng（鄭緯筌） · researcher.tw · 2026-12-12：讓 Muse 每天搜集 5 篇期刊論文、查證書目並整理成十個固定欄位存進 Obsidian，週日再挑 2 至 3 篇精讀綜整，附選文規則、資料夾安排與可照抄的指示範本  
   站別：[08 追蹤資訊與學習](stations/08-research.md)

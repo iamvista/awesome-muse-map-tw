@@ -41,10 +41,10 @@ AI 学習をオフにし、読み取り権限だけを渡し、重要な操作�
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：Muse とは何か、ダウンロードと連携、指示の四要素、そのまま使える十一の利用シーン、権限の設定、最初の一週間の試用表まで、一本で通して読めます
 - ⭐ [Muse 怎麼關掉 AI 訓練：3 步驟截圖教學](https://muse.atmarketing.tw/guide/ai-training)  
   圭話行銷（何佳勳） · 台灣 Muse 應用案例網 · 2026-12-10：「AI モデルの改善に協力する」は初期設定でオンです。メールや注文などの個人情報に触れさせる前に、手順どおりオフにしましょう
+- [給 AI 助理立三十條規矩，能擋住個資外洩嗎？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=muse-map&utm_campaign=ja)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-19：長期記憶に書き込んだルールは規律にすぎず、本当の防御線は権限設定と毎回の承認。30か条を3段階の信頼性に分け、個人情報の漏えい経路を図解し、5ステップの権限チェックリストつき
 - [台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理](https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent)  
   Mia · INSIDE · 2026-12-10：無料枠、台湾版と米国版の機能差、現地での予約の制限、セキュリティ上のリスクを分析しています
-- [Meta Muse 是什麼？Meta 的 AI 代理，功能、價格與隱私疑慮](https://terryl.in/zh-tw/blog/meta-muse)  
-  Terry L · 個人部落格 · 2026-11-28：海外メディアの実機レビューと公式情報をまとめ、機能、プラン料金、プライバシーをめぐる議論を解説しています
 
 ### 4. [03 指示の出し方](../stations/03-prompting.md)
 

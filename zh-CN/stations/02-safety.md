@@ -27,7 +27,7 @@
 - 🧪 [一般使用者：看诊前整理健康纪录](../scenarios/health-log-summary.md)  
   重视睡眠、运动或饮食纪录的人：纪录散在手表、手机与笔记里，看诊或回顾时很难快速说明变化。
 
-## 这一站的资源（11）
+## 这一站的资源（12）
 
 ### 教学与整理
 
@@ -58,6 +58,11 @@
 
 - [\[ Meta Muse AI 第一集 \] 申请 与 实测](https://www.youtube.com/watch?v=Y-6MBABkKn4)  
   老宅男与米格鲁 · YouTube · 2026-10-04：实测订餐厅、写信、排行事历，也记录它没先问就建了行事历活动
+
+### 延伸观点
+
+- [给 AI 助理立三十条规矩，能挡住个资外泄吗？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=muse-map&utm_campaign=zh-cn)  
+  Vista Cheng（郑纬筌） · vista.tw · 2026-12-19：写进长期记忆的规则只是纪律，权限设定与每次核准才是防线：把三十条分成三种可靠程度，画出个资外泄路径，附五步权限盘点清单
 
 ### 官方资料
 

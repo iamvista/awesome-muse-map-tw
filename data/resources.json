@@ -1001,5 +1001,23 @@
     ],
     "takeaway": "用 Muse Spaces 把喜歡的角色養成電子寵物，提供三種開始方式與可照抄的修改指令，並附布偶貓 Nori 的實測紀錄",
     "featured": false
+  },
+  {
+    "id": "vista-ai-assistant-30-rules",
+    "kind": "article",
+    "title": "給 AI 助理立三十條規矩，能擋住個資外洩嗎？",
+    "url": "https://www.vista.tw/blog/ai-assistant-30-rules-privacy",
+    "author": "Vista Cheng（鄭緯筌）",
+    "source": "vista.tw",
+    "date": "2026-12-19",
+    "stations": [
+      "safety"
+    ],
+    "roles": [
+      "beginner",
+      "office"
+    ],
+    "takeaway": "寫進長期記憶的規則只是紀律，權限設定與每次核准才是防線：把三十條分成三種可靠程度，畫出個資外洩路徑，附五步權限盤點清單",
+    "featured": false
   }
 ]

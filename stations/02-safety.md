@@ -27,7 +27,7 @@
 - 🧪 [一般使用者：看診前整理健康紀錄](../scenarios/health-log-summary.md)  
   重視睡眠、運動或飲食紀錄的人：紀錄散在手錶、手機與筆記裡，看診或回顧時很難快速說明變化。
 
-## 這一站的資源（11）
+## 這一站的資源（12）
 
 ### 教學與整理
 
@@ -58,6 +58,11 @@
 
 - [\[ Meta Muse AI 第一集 \] 申請 與 實測](https://www.youtube.com/watch?v=Y-6MBABkKn4)  
   老宅男與米格魯 · YouTube · 2026-10-04：實測訂餐廳、寫信、排行事曆，也記錄它沒先問就建了行事曆活動
+
+### 延伸觀點
+
+- [給 AI 助理立三十條規矩，能擋住個資外洩嗎？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-19：寫進長期記憶的規則只是紀律，權限設定與每次核准才是防線：把三十條分成三種可靠程度，畫出個資外洩路徑，附五步權限盤點清單
 
 ### 官方資料
 

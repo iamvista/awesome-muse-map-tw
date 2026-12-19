@@ -27,7 +27,7 @@ Use Scenarios are requests you could try, but nobody has tested them yet. If you
 - 🧪 [Everyday user: organizing health records before a doctor's visit](../scenarios/health-log-summary.md)  
   Anyone who tracks sleep, exercise or diet: Records are spread across a watch, phone and notes, making it hard to explain changes quickly at a visit or review.
 
-## Resources for this station (11)
+## Resources for this station (12)
 
 ### Guides and roundups
 
@@ -58,6 +58,11 @@ Use Scenarios are requests you could try, but nobody has tested them yet. If you
 
 - [\[ Meta Muse AI 第一集 \] 申請 與 實測](https://www.youtube.com/watch?v=Y-6MBABkKn4)  
   老宅男與米格魯 · YouTube · 2026-10-04: Tests restaurant bookings, writing emails and scheduling, and records that it created a calendar event without asking first
+
+### Perspectives
+
+- [給 AI 助理立三十條規矩，能擋住個資外洩嗎？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=muse-map&utm_campaign=en)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-19: Rules saved to long-term memory are only discipline; permission settings and per-action approval are the real defense. Sorts a popular 30-rule code into three levels of reliability, maps where personal data leaks, and ends with a five-step permission checklist
 
 ### Official material
 

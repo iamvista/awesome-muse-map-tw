@@ -41,10 +41,10 @@ Muse 是什麼、跟 Meta AI 差在哪、臺灣版還不能做什麼。先知道
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10：從 Muse 是什麼、下載連接、下指令四要素、十一個照抄情境、權限開法，到第一週試用表，一篇走完
 - ⭐ [Muse 怎麼關掉 AI 訓練：3 步驟截圖教學](https://muse.atmarketing.tw/guide/ai-training)  
   圭話行銷（何佳勳） · 台灣 Muse 應用案例網 · 2026-12-10：「協助改善我們的 AI 模型」預設是開的，碰到信件、訂單這類個資之前先照著關掉
+- [給 AI 助理立三十條規矩，能擋住個資外洩嗎？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=muse-map&utm_campaign=zh)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-19：寫進長期記憶的規則只是紀律，權限設定與每次核准才是防線：把三十條分成三種可靠程度，畫出個資外洩路徑，附五步權限盤點清單
 - [台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理](https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent)  
   Mia · INSIDE · 2026-12-10：分析免費額度、臺美功能落差、在地預約限制與資安風險
-- [Meta Muse 是什麼？Meta 的 AI 代理，功能、價格與隱私疑慮](https://terryl.in/zh-tw/blog/meta-muse)  
-  Terry L · 個人部落格 · 2026-11-28：彙整外媒實測與官方資訊，說明功能、方案價格與隱私爭議
 
 ### 4. [03 下指令的訣竅](../stations/03-prompting.md)
 

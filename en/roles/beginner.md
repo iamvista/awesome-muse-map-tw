@@ -41,10 +41,10 @@ Turn off AI training, grant read-only access, and make sure it always asks befor
   Vista Cheng（鄭緯筌） · vista.tw · 2026-12-10: Everything in one article: what Muse is, installing and connecting, the four parts of a good request, eleven copy-and-paste scenarios, permission settings and a first-week trial checklist
 - ⭐ [Muse 怎麼關掉 AI 訓練：3 步驟截圖教學](https://muse.atmarketing.tw/guide/ai-training)  
   圭話行銷（何佳勳） · 台灣 Muse 應用案例網 · 2026-12-10: "Help improve our AI models" is on by default. Follow these steps to turn it off before Muse touches personal data like emails and orders
+- [給 AI 助理立三十條規矩，能擋住個資外洩嗎？](https://www.vista.tw/blog/ai-assistant-30-rules-privacy?utm_source=github&utm_medium=muse-map&utm_campaign=en)  
+  Vista Cheng（鄭緯筌） · vista.tw · 2026-12-19: Rules saved to long-term memory are only discipline; permission settings and per-action approval are the real defense. Sorts a popular 30-rule code into three levels of reliability, maps where personal data leaks, and ends with a five-step permission checklist
 - [台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理](https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent)  
   Mia · INSIDE · 2026-12-10: Looks at the free credits, the feature gap between Taiwan and the US, limits on local bookings and security risks
-- [Meta Muse 是什麼？Meta 的 AI 代理，功能、價格與隱私疑慮](https://terryl.in/zh-tw/blog/meta-muse)  
-  Terry L · 個人部落格 · 2026-11-28: Pulls together international media tests and official information on features, plan pricing and privacy concerns
 
 ### 4. [03 Writing good requests](../stations/03-prompting.md)
 
