@@ -4,7 +4,7 @@ This map is maintained by Vista Cheng (鄭緯筌).
 
 ## About me
 
-I'm an author, trainer and one-person business owner. I published my first book, *Internet 全球資訊網完全手冊* (a complete guide to the World Wide Web), in 1995, then worked as a software product manager and producer, and in tech media as editor-in-chief of *Business Next* (數位時代), product director at The Storm Media and website director at APP01. As of 2026 I've published 21 books, covering the internet, digital marketing, copywriting, applied AI and personal branding.
+I'm an author, trainer and one-person business owner. I published my first book, *Internet 全球資訊網完全手冊* (a complete guide to the World Wide Web), in 1995, then worked as a software product manager and producer, and in tech media as editor-in-chief of *Business Next* (數位時代), product director at The Storm Media and website director at APP01. As of 2026 I've published 22 books, covering the internet, digital marketing, copywriting, applied AI and personal branding.
 
 Since 2023 I've focused on generative AI. Today I run my whole company on my own with a team of AI agents, and I wrote about how in *AI 無人公司* (The AI-Run Company; 布克文化, 2027).
 
